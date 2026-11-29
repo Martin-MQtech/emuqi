@@ -1627,9 +1627,8 @@ footer {
   }
 }
 </style>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap">
+
+<link rel="stylesheet" href="/assets/css/fonts.css?v=20261129">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -1651,7 +1650,7 @@ footer {
  ]
 }
 </script>
-<link rel="preload" as="image" href="/assets/images/hero-bg.png" fetchpriority="high">
+<link rel="preload" as="image" href="/assets/images/hero-bg.webp" type="image/webp" fetchpriority="high">
 <style>
 a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, [tabindex]:focus-visible {
   outline: 3px solid #00d4ff;
@@ -1738,7 +1737,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
     <!-- Right 3D Monograph Showcase (Enlarged, Interactive & Majestic) -->
     <div class="hero-visual" id="hero-visual-box">
       <div class="book-mockup-wrapper" id="book-mockup-wrap" onclick="openLightbox('assets/covers/cover_en.webp', '2026 China Hydrogen Health Industry Research Report')" role="button" tabindex="0" aria-label="Open full-resolution preview">
-        <img width="1240" height="1754" src="assets/covers/cover_en.webp" alt="China Hydrogen Report 3D Cover" class="book-cover-3d" id="hero-book-img">
+        <img src="assets/covers/cover_en.webp" alt="China Hydrogen Report 3D Cover" width="1240" height="1754" decoding="async" fetchpriority="high" class="book-cover-3d" id="hero-book-img">
         <div class="book-sheen-sweep"></div>
         <div class="book-badge-subtle">
           <span class="badge-dot-live"></span>
@@ -1796,7 +1795,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
     <!-- Card 1 -->
     <div class="card">
       <div class="card-chart-wrap" id="card1-wrap" onclick="openLightbox('assets/charts/chart_pubmed_hydrogen_literature_en.webp', 'Fig 1-2: PubMed Global Literature (5,120 papers) & China 22.3% Share')" role="button" tabindex="0" aria-label="Open full-resolution preview">
-        <img width="3600" height="2025" id="card1-img" src="assets/charts/chart_pubmed_hydrogen_literature_en.webp" alt="PubMed Literature Trend" class="card-chart-img">
+        <img src="assets/charts/chart_pubmed_hydrogen_literature_en-w1600.webp" alt="PubMed Literature Trend" width="3600" height="2025" loading="lazy" decoding="async" id="card1-img" class="card-chart-img">
         <span class="card-chart-zoom-badge"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Zoom</span>
       </div>
       <div class="card-chart-caption" id="card1-chart-cap">Fig 1-2: 5,120 Global Papers & Clinical Gap</div>
@@ -1810,7 +1809,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
     <!-- Card 2 -->
     <div class="card">
       <div class="card-chart-wrap" id="card2-wrap" onclick="openLightbox('assets/charts/chart_unit_economics_hardware_vs_consumable_trim_en.webp', 'Fig 4-1: Unit Economics: Hardware vs Consumables')" role="button" tabindex="0" aria-label="Open full-resolution preview">
-        <img width="3498" height="1981" id="card2-img" src="assets/charts/chart_unit_economics_hardware_vs_consumable_trim_en.webp" alt="Hardware vs Consumables Economics" class="card-chart-img">
+        <img src="assets/charts/chart_unit_economics_hardware_vs_consumable_trim_en-w1600.webp" alt="Hardware vs Consumables Economics" width="3498" height="1981" loading="lazy" decoding="async" id="card2-img" class="card-chart-img">
         <span class="card-chart-zoom-badge"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Zoom</span>
       </div>
       <div class="card-chart-caption" id="card2-chart-cap">Fig 4-1: Hardware vs Consumable Unit Economics</div>
@@ -1824,7 +1823,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
     <!-- Card 3 -->
     <div class="card">
       <div class="card-chart-wrap" id="card3-wrap" onclick="openLightbox('assets/charts/emuqi_product_wheel_en.webp', 'Fig 5-2: E-MUQI Hydrogen Consumer Product Matrix')" role="button" tabindex="0" aria-label="Open full-resolution preview">
-        <img width="1712" height="1616" id="card3-img" src="assets/charts/emuqi_product_wheel_en.webp" alt="Hydrogen Consumer Product Wheel" class="card-chart-img">
+        <img src="assets/charts/emuqi_product_wheel_en.webp" alt="Hydrogen Consumer Product Wheel" width="1712" height="1616" loading="lazy" decoding="async" id="card3-img" class="card-chart-img">
         <span class="card-chart-zoom-badge"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Zoom</span>
       </div>
       <div class="card-chart-caption" id="card3-chart-cap">Fig 5-2: FMCG Product & Application Wheel</div>
@@ -1838,7 +1837,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
     <!-- Card 4 -->
     <div class="card">
       <div class="card-chart-wrap" id="card4-wrap" onclick="openLightbox('assets/charts/chart_market_size_tam_sam_som_light_trim_en.webp', 'Fig 3-1: Market Size & Regulatory Benchmarks')" role="button" tabindex="0" aria-label="Open full-resolution preview">
-        <img width="3538" height="1841" id="card4-img" src="assets/charts/chart_market_size_tam_sam_som_light_trim_en.webp" alt="TAM SAM SOM Market Size" class="card-chart-img">
+        <img src="assets/charts/chart_market_size_tam_sam_som_light_trim_en-w1600.webp" alt="TAM SAM SOM Market Size" width="3538" height="1841" loading="lazy" decoding="async" id="card4-img" class="card-chart-img">
         <span class="card-chart-zoom-badge"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Zoom</span>
       </div>
       <div class="card-chart-caption" id="card4-chart-cap">Fig 3-1: Market Size TAM/SAM/SOM Projection</div>
@@ -1862,7 +1861,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
       <!-- Chapter 1 -->
       <div class="chapter-card">
         <div class="chapter-media" onclick="openLightbox('assets/chapter_art/03_mechanism.webp', 'Chapter 1: Academic Science & Mitochondrial Mechanism')" role="button" tabindex="0" aria-label="Open full-resolution preview">
-          <img width="1500" height="720" src="assets/chapter_art/03_mechanism.webp" alt="Chapter 1 Art">
+          <img src="assets/chapter_art/03_mechanism.webp" alt="Chapter 1 Art" width="1500" height="720" loading="lazy" decoding="async">
           <span class="chapter-tag-pill">CH-01 // EVIDENCE</span>
         </div>
         <div class="chapter-body">
@@ -1880,7 +1879,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
       <!-- Chapter 2 -->
       <div class="chapter-card">
         <div class="chapter-media" onclick="openLightbox('assets/chapter_art/04_lattice.webp', 'Chapter 2: Solid-State Lattice & Microporous Engineering')" role="button" tabindex="0" aria-label="Open full-resolution preview">
-          <img width="1500" height="720" src="assets/chapter_art/04_lattice.webp" alt="Chapter 2 Art">
+          <img src="assets/chapter_art/04_lattice.webp" alt="Chapter 2 Art" width="1500" height="720" loading="lazy" decoding="async">
           <span class="chapter-tag-pill">CH-02 // MATERIALS</span>
         </div>
         <div class="chapter-body">
@@ -1898,7 +1897,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
       <!-- Chapter 3 -->
       <div class="chapter-card">
         <div class="chapter-media" onclick="openLightbox('assets/chapter_art/05_molecule.webp', 'Chapter 3: Consumer Demand & FMCG Expansion')" role="button" tabindex="0" aria-label="Open full-resolution preview">
-          <img width="1500" height="720" src="assets/chapter_art/05_molecule.webp" alt="Chapter 3 Art">
+          <img src="assets/chapter_art/05_molecule.webp" alt="Chapter 3 Art" width="1500" height="720" loading="lazy" decoding="async">
           <span class="chapter-tag-pill">CH-03 // FMCG</span>
         </div>
         <div class="chapter-body">
@@ -1916,7 +1915,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
       <!-- Chapter 4 -->
       <div class="chapter-card">
         <div class="chapter-media" onclick="openLightbox('assets/chapter_art/06_ceramic.webp', 'Chapter 4: Enterprise Benchmark & Value Creation')" role="button" tabindex="0" aria-label="Open full-resolution preview">
-          <img width="1500" height="720" src="assets/chapter_art/06_ceramic.webp" alt="Chapter 4 Art">
+          <img src="assets/chapter_art/06_ceramic.webp" alt="Chapter 4 Art" width="1500" height="720" loading="lazy" decoding="async">
           <span class="chapter-tag-pill">CH-04 // BENCHMARKS</span>
         </div>
         <div class="chapter-body">
@@ -1934,7 +1933,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
       <!-- Chapter 5 -->
       <div class="chapter-card">
         <div class="chapter-media" onclick="openLightbox('assets/chapter_art/07_strata.webp', 'Chapter 5: Full Supply Chain Ecosystem & Strata')" role="button" tabindex="0" aria-label="Open full-resolution preview">
-          <img width="1500" height="720" src="assets/chapter_art/07_strata.webp" alt="Chapter 5 Art">
+          <img src="assets/chapter_art/07_strata.webp" alt="Chapter 5 Art" width="1500" height="720" loading="lazy" decoding="async">
           <span class="chapter-tag-pill">CH-05 // SUPPLY CHAIN</span>
         </div>
         <div class="chapter-body">
@@ -1952,7 +1951,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
       <!-- Chapter 6 -->
       <div class="chapter-card">
         <div class="chapter-media" onclick="openLightbox('assets/chapter_art/08_contrast.webp', 'Chapter 6: Competitive Matrix: Hardware vs Consumables')" role="button" tabindex="0" aria-label="Open full-resolution preview">
-          <img width="1500" height="720" src="assets/chapter_art/08_contrast.webp" alt="Chapter 6 Art">
+          <img src="assets/chapter_art/08_contrast.webp" alt="Chapter 6 Art" width="1500" height="720" loading="lazy" decoding="async">
           <span class="chapter-tag-pill">CH-06 // COMPETITION</span>
         </div>
         <div class="chapter-body">
@@ -1970,7 +1969,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
       <!-- Chapter 7 -->
       <div class="chapter-card">
         <div class="chapter-media" onclick="openLightbox('assets/chapter_art/09_interface.webp', 'Chapter 7: Regulatory Interface, NMPA & Insurance Codes')" role="button" tabindex="0" aria-label="Open full-resolution preview">
-          <img width="1500" height="720" src="assets/chapter_art/09_interface.webp" alt="Chapter 7 Art">
+          <img src="assets/chapter_art/09_interface.webp" alt="Chapter 7 Art" width="1500" height="720" loading="lazy" decoding="async">
           <span class="chapter-tag-pill">CH-07 // REGULATION</span>
         </div>
         <div class="chapter-body">
@@ -1988,7 +1987,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
       <!-- Chapter 8 -->
       <div class="chapter-card">
         <div class="chapter-media" onclick="openLightbox('assets/chapter_art/10_vortex.webp', 'Chapter 8: 2026-2030 Strategic Horizons')" role="button" tabindex="0" aria-label="Open full-resolution preview">
-          <img width="1500" height="720" src="assets/chapter_art/10_vortex.webp" alt="Chapter 8 Art">
+          <img src="assets/chapter_art/10_vortex.webp" alt="Chapter 8 Art" width="1500" height="720" loading="lazy" decoding="async">
           <span class="chapter-tag-pill">CH-08 // HORIZONS</span>
         </div>
         <div class="chapter-body">
@@ -2009,7 +2008,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   <div class="panoramic-banner">
     <div class="panoramic-grid">
       <div class="panoramic-media" onclick="openLightbox('assets/charts/industry_product_cases_grid.webp', 'China Hydrogen Health Supply Chain & Enterprise Product Cases (200+ Enterprise Audits)')" role="button" tabindex="0" aria-label="Open full-resolution preview">
-        <img width="1506" height="966" src="assets/charts/industry_product_cases_grid.webp" alt="Enterprise Products & Supply Chain Case Matrix" id="pano-img">
+        <img src="assets/charts/industry_product_cases_grid.webp" alt="Enterprise Products & Supply Chain Case Matrix" width="1506" height="966" loading="lazy" decoding="async" id="pano-img">
         <div class="panoramic-media-caption">
           <span id="pano-img-caption">Representative Enterprise Products & Supply Chain Cases: Core Electrolyzers, Ceramic Media Cartridges, FMCG Hydrogen Drinks & Beauty Care</span>
           <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Zoom</span>
@@ -2050,7 +2049,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
       <div class="card-download featured">
         <div class="badge-edition en" id="badge-en">ENGLISH MASTER</div>
         <div class="card-download-preview" onclick="openLightbox('assets/covers/cover_en.webp', 'English Master Edition Cover')" role="button" tabindex="0" aria-label="Open full-resolution preview">
-          <img width="1240" height="1754" src="assets/covers/cover_en.webp" alt="English Master Cover" class="dl-card-thumb">
+          <img src="assets/covers/cover_en.webp" alt="English Master Cover" width="1240" height="1754" loading="lazy" decoding="async" class="dl-card-thumb">
         </div>
         <h4 id="dl-en-title">English Master Monograph</h4>
         <div class="specs-mono">
@@ -2076,7 +2075,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
       <div class="card-download">
         <div class="badge-edition ja" id="badge-ja">JAPANESE COMPLETE</div>
         <div class="card-download-preview" onclick="openLightbox('assets/covers/cover_ja.webp', 'Japanese Edition Cover')" role="button" tabindex="0" aria-label="Open full-resolution preview">
-          <img width="1240" height="1754" src="assets/covers/cover_ja.webp" alt="Japanese Edition Cover" class="dl-card-thumb">
+          <img src="assets/covers/cover_ja.webp" alt="Japanese Edition Cover" width="1240" height="1754" loading="lazy" decoding="async" class="dl-card-thumb">
         </div>
         <h4 id="dl-ja-title">Japanese Complete Monograph (日本語版)</h4>
         <div class="specs-mono">
@@ -2102,7 +2101,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
       <div class="card-download">
         <div class="badge-edition ko" id="badge-ko">SOUTH KOREA EDITION</div>
         <div class="card-download-preview" onclick="openLightbox('assets/covers/cover_kr.webp', 'Korean Edition Cover')" role="button" tabindex="0" aria-label="Open full-resolution preview">
-          <img width="1240" height="1752" src="assets/covers/cover_kr.webp" alt="Korean Edition Cover" class="dl-card-thumb">
+          <img src="assets/covers/cover_kr.webp" alt="Korean Edition Cover" width="1240" height="1752" loading="lazy" decoding="async" class="dl-card-thumb">
         </div>
         <h4 id="dl-ko-title">Korean Complete Monograph (한국어판)</h4>
         <div class="specs-mono">
@@ -2128,7 +2127,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
       <div class="card-download">
         <div class="badge-edition zh" id="badge-zh">CHINA DOMESTIC EDITION</div>
         <div class="card-download-preview" onclick="openLightbox('assets/covers/cover_zh.webp', 'Chinese Edition Cover')" role="button" tabindex="0" aria-label="Open full-resolution preview">
-          <img width="1240" height="1754" src="assets/covers/cover_zh.webp" alt="Chinese Edition Cover" class="dl-card-thumb">
+          <img src="assets/covers/cover_zh.webp" alt="Chinese Edition Cover" width="1240" height="1754" loading="lazy" decoding="async" class="dl-card-thumb">
         </div>
         <h4 id="dl-zh-title">Chinese Complete Monograph (中文版)</h4>
         <div class="specs-mono">
@@ -2209,7 +2208,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   <div class="share-section">
     <div class="share-box">
       <div class="share-qr-wrap">
-        <img width="370" height="370" src="assets/qr-h2report-share.png" alt="H2 Report QR Code" id="share-qr-img">
+        <img src="assets/qr-h2report-share.png" alt="H2 Report QR Code" width="370" height="370" loading="lazy" decoding="async" id="share-qr-img">
       </div>
       <div class="share-info">
         <h4 id="share-box-title">Share This Intelligence Dossier</h4>
@@ -2250,7 +2249,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 <div class="lightbox-modal" id="lightbox-modal" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" tabindex="-1" onclick="closeLightbox(event)">
   <div class="lightbox-content" onclick="event.stopPropagation()">
     <button type="button" class="lightbox-close" aria-label="Close image preview" onclick="closeLightbox(event)" title="Close">&times;</button>
-    <img src="" alt="High Resolution Figure" class="lightbox-img" id="lightbox-img">
+    <img src="" alt="High Resolution Figure" loading="lazy" decoding="async" class="lightbox-img" id="lightbox-img">
     <div class="lightbox-caption" id="lightbox-caption"></div>
   </div>
 </div>

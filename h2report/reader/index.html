@@ -15,10 +15,10 @@
 <link rel="icon" type="image/jpeg" href="/assets/images/logo.jpg">
 
 <!-- Include Chapter Data -->
-<script src="data/chapters_zh.js"></script>
-<script src="data/chapters_en.js"></script>
-<script src="data/chapters_ko.js"></script>
-<script src="data/chapters_ja.js"></script>
+<script src="data/chapters_zh.js?v=20261129"></script>
+<script src="data/chapters_en.js?v=20261129"></script>
+<script src="data/chapters_ko.js?v=20261129"></script>
+<script src="data/chapters_ja.js?v=20261129"></script>
 
 <style>
 :root {
@@ -298,6 +298,39 @@ body {
 .toc-item.active .toc-num {
   background: var(--accent);
   color: #ffffff;
+}
+
+/* 可访问性基础设施 */
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -3rem;
+  z-index: 120;
+  padding: .6rem 1rem;
+  background: var(--primary);
+  color: #ffffff;
+  border-radius: 0 0 8px 8px;
+  text-decoration: none;
+  font-size: .9rem;
+  transition: top .18s ease;
+}
+.skip-link:focus,
+.skip-link:focus-visible {
+  top: 0;
+  outline: 2px solid var(--accent-light);
+  outline-offset: 2px;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
 }
 
 /* Main Content Canvas */
@@ -668,9 +701,8 @@ body.theme-dark .article-wrapper h2 {
   }
 }
 </style>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap">
+
+<link rel="stylesheet" href="/assets/css/fonts.css?v=20261129">
 <style>
 a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, [tabindex]:focus-visible {
   outline: 3px solid #00d4ff;
@@ -750,7 +782,10 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   </aside>
 
   <!-- Center Reading Canvas -->
-  <main class="content-canvas" id="canvas"><div id="main-content" tabindex="-1"></div> onclick="closeSidebarOnMobile()">
+  <main class="content-canvas" id="canvas" onclick="closeSidebarOnMobile()">
+    <div id="main-content" tabindex="-1"></div>
+    <!-- 文档级标题：JS 渲染章节后由 renderChapter() 移除，避免与章节自身 h1 重复 -->
+    <h1 class="sr-only" id="reader-doc-title">2026 China Hydrogen Health Industry Development Research Report — Interactive Reader</h1>
     <article class="article-wrapper" id="article-content">
       <!-- Chapter Content Rendered Here -->
     </article>
@@ -911,6 +946,10 @@ function loadChapter(idx, smoothScroll = true) {
   `;
 
   article.innerHTML = chapterHtml + pagerHtml;
+
+  // 章节自带 h1：「文档级 sr-only h1」已完成使命，移除以免出现双 h1
+  const docTitle = document.getElementById('reader-doc-title');
+  if (docTitle) docTitle.remove();
 
   // Scroll to top
   const canvas = document.getElementById('canvas');
