@@ -56,7 +56,7 @@
     <h3 style="font-size:18px; font-weight:700; color:#0f172a; margin:0 0 6px;">微信扫一扫分享</h3>
     <p style="font-size:13px; color:#64748b; margin:0 0 18px; line-height:1.5;">用微信「扫一扫」即可在手机端浏览，并可点击右上角分享给好友或朋友圈</p>
     <div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:12px; padding:16px; display:inline-block; margin-bottom:18px;">
-      <img id="mq-wechat-qrcode" src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data={PAGE_URL}" alt="微信扫码分享" width="180" height="180" style="display:block; border-radius:6px;">
+      <img id="mq-wechat-qrcode" src="{QR_IMAGE}" alt="微信扫码分享" width="180" height="180" loading="lazy" decoding="async" style="display:block; border-radius:6px;">
     </div>
     <div style="display:flex; gap:10px;">
       <button type="button" onclick="mqCopyArticleLink('{PAGE_TITLE}', '{PAGE_URL}')" style="flex:1; padding:10px; border-radius:8px; background:#0f172a; color:#ffffff; font-size:13px; font-weight:600; border:none; cursor:pointer; transition:background 0.2s;">复制文章链接</button>

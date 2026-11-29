@@ -1,6 +1,22 @@
 import glob
 import os
 import re
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from make_qr import url_to_name  # noqa: E402  二维码文件名公式的唯一出处
+
+
+def qr_src(url):
+    """页面 URL -> 站内自托管二维码路径（不再走 api.qrserver.com）。"""
+    return '/assets/images/qr/' + url_to_name(url)
+
+
+def fill_share(tpl_share, url, title):
+    return (tpl_share.replace('{PAGE_URL}', url)
+                     .replace('{PAGE_TITLE}', title)
+                     .replace('{QR_IMAGE}', qr_src(url)))
+
 
 def clean_title(title):
     t = re.sub(r'<[^>]+>', '', title).strip()
@@ -16,7 +32,7 @@ def get_share_block_en(tpl_share, fname, content):
         title = clean_title(m_t.group(1)) if m_t else fname[:-5]
     
     url = f"https://www.emuqi.com/blog/{fname}"
-    return tpl_share.replace('{PAGE_URL}', url).replace('{PAGE_TITLE}', title)
+    return fill_share(tpl_share, url, title)
 
 def replace_or_insert_en(content, share_block):
     # If already has canonical English share modal, replace it
@@ -142,7 +158,7 @@ def run():
             m_h1 = re.search(r'<h1[^>]*>(.*?)</h1>', c, re.DOTALL)
             title = clean_title(m_h1.group(1)) if m_h1 else fname[:-5]
             url = f"https://www.emuqi.com/blog/{fname}"
-            share_block = tpl_share_zh.replace('{PAGE_URL}', url).replace('{PAGE_TITLE}', title)
+            share_block = fill_share(tpl_share_zh, url, title)
             
             # replace legacy share block
             pos_share = c.find('<!-- SHARE -->')

@@ -35,6 +35,14 @@ jobs:
       - name: Run SEO/GEO and bilingual static audit
         run: |
           python3 research/seo-geo-audit-2026-11-04/audit.py .
+      - name: Verify self-hosted QR assets and template placeholders
+        run: |
+          # 二维码必须自托管：缺失/与页面 canonical 不符/模板占位符漏进生产页，任一命中即阻断上线
+          python3 scripts/make_qr.py --check
+          if git grep -n 'api.qrserver.com' -- '*.html'; then
+            echo "外部二维码服务残留：请改用 /assets/images/qr/ 下的自托管 PNG"
+            exit 1
+          fi
       - name: Reject committed API credentials
         run: |
           if git grep -n -E "(DEVTO_API_KEY|BAIDU_PUSH_TOKEN)[[:space:]]*=[[:space:]]*['\"][^'\"]+" -- scripts; then

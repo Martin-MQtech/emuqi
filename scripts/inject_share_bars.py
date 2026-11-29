@@ -1,6 +1,16 @@
 import glob
 import os
 import re
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from make_qr import url_to_name  # noqa: E402  二维码文件名公式的唯一出处
+
+
+def qr_src(url):
+    """页面 URL -> 站内自托管二维码路径（不再走 api.qrserver.com）。"""
+    return '/assets/images/qr/' + url_to_name(url)
+
 
 def run():
     script_dir = os.path.dirname(os.path.abspath(__file__))
@@ -28,7 +38,9 @@ def run():
 
         url = f'https://www.emuqi.com/zh/blog/{fname}'
         clean_title = title.replace('"', '&quot;').replace("'", "\\'")
-        share_block = tpl_share.replace('{PAGE_URL}', url).replace('{PAGE_TITLE}', clean_title)
+        share_block = (tpl_share.replace('{PAGE_URL}', url)
+                               .replace('{PAGE_TITLE}', clean_title)
+                               .replace('{QR_IMAGE}', qr_src(url)))
 
         if 'mqOpenWechatShareModal' in c:
             print(f'{fname}: already has new share bar')

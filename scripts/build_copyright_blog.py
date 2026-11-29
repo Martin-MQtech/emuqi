@@ -1,5 +1,15 @@
 import os
 import re
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from make_qr import url_to_name  # noqa: E402  二维码文件名公式的唯一出处
+
+
+def qr_src(url):
+    """页面 URL -> 站内自托管二维码路径（不再走 api.qrserver.com）。"""
+    return '/assets/images/qr/' + url_to_name(url)
+
 
 def build():
     script_dir = os.path.dirname(os.path.abspath(__file__))
@@ -35,8 +45,12 @@ def build():
     title_zh = "国家级直审与省级多维版权确权落地！木齐科技构建“ICR™智控释溶”与“固态氢实验室”核心IP矩阵"
     title_en = "Multitier IP Protection Secured: MUQI Tech Granted National-Level Copyright for ICR™ Technical Work Alongside Certified Artworks"
 
-    share_zh = tpl_share_zh.replace('{PAGE_URL}', url_zh).replace('{PAGE_TITLE}', title_zh.replace('"', '&quot;').replace("'", "\\'"))
-    share_en = tpl_share_en.replace('{PAGE_URL}', url_en).replace('{PAGE_TITLE}', title_en.replace('"', '&quot;').replace("'", "\\'"))
+    share_zh = (tpl_share_zh.replace('{PAGE_URL}', url_zh)
+                            .replace('{PAGE_TITLE}', title_zh.replace('"', '&quot;').replace("'", "\\'"))
+                            .replace('{QR_IMAGE}', qr_src(url_zh)))
+    share_en = (tpl_share_en.replace('{PAGE_URL}', url_en)
+                            .replace('{PAGE_TITLE}', title_en.replace('"', '&quot;').replace("'", "\\'"))
+                            .replace('{QR_IMAGE}', qr_src(url_en)))
 
     # ==========================================
     # 1. BUILD CHINESE ARTICLE

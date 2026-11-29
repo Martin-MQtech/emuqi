@@ -1,0 +1,302 @@
+{
+ "generated": 44,
+ "rewrites": [
+  {
+   "page": "about-functional-ceramic-ball-water-media-manufacturer.html",
+   "old": "assets/images/company-team-events.webp",
+   "new": "assets/images/company-team-events-w1600.webp",
+   "srcset": "",
+   "sizes": ""
+  },
+  {
+   "page": "blog/community-hydrogen-water-station.html",
+   "old": "../assets/images/community-water-station-hero.webp",
+   "new": "../assets/images/community-water-station-hero.webp",
+   "srcset": "../assets/images/community-water-station-hero-w480.webp 480w, ../assets/images/community-water-station-hero-w800.webp 800w, ../assets/images/community-water-station-hero.webp 1376w",
+   "sizes": "(max-width: 900px) 92vw, 860px"
+  },
+  {
+   "page": "blog/community-hydrogen-water-station.html",
+   "old": "../assets/images/community-water-station-vending.webp",
+   "new": "../assets/images/community-water-station-vending.webp",
+   "srcset": "../assets/images/community-water-station-vending-w480.webp 480w, ../assets/images/community-water-station-vending-w800.webp 800w, ../assets/images/community-water-station-vending.webp 1200w",
+   "sizes": "(max-width: 900px) 92vw, 860px"
+  },
+  {
+   "page": "blog/deepseek-ceramics.html",
+   "old": "../assets/images/blog/covers/deepseek-ceramics.webp",
+   "new": "../assets/images/blog/covers/deepseek-ceramics-w1600.webp",
+   "srcset": "../assets/images/blog/covers/deepseek-ceramics-w480.webp 480w, ../assets/images/blog/covers/deepseek-ceramics-w800.webp 800w, ../assets/images/blog/covers/deepseek-ceramics-w1600.webp 1600w",
+   "sizes": "(max-width: 900px) 92vw, 860px"
+  },
+  {
+   "page": "blog/deepseek-ceramics.html",
+   "old": "../assets/images/blog/covers/deepseek-ceramics-tech.webp",
+   "new": "../assets/images/blog/covers/deepseek-ceramics-tech.webp",
+   "srcset": "../assets/images/blog/covers/deepseek-ceramics-tech-w480.webp 480w, ../assets/images/blog/covers/deepseek-ceramics-tech-w800.webp 800w, ../assets/images/blog/covers/deepseek-ceramics-tech.webp 1024w",
+   "sizes": "(max-width: 900px) 92vw, 860px"
+  },
+  {
+   "page": "blog/european-hydrogen-water-cases-en.html",
+   "old": "/assets/images/blog/european-hydrogen-water-cases/fig2-four-endpoints-grid-en.webp",
+   "new": "/assets/images/blog/european-hydrogen-water-cases/fig2-four-endpoints-grid-en-w1600.webp",
+   "srcset": "/assets/images/blog/european-hydrogen-water-cases/fig2-four-endpoints-grid-en-w480.webp 480w, /assets/images/blog/european-hydrogen-water-cases/fig2-four-endpoints-grid-en-w800.webp 800w, /assets/images/blog/european-hydrogen-water-cases/fig2-four-endpoints-grid-en-w1600.webp 1600w",
+   "sizes": "(max-width: 900px) 92vw, 860px"
+  },
+  {
+   "page": "blog/european-hydrogen-water-cases-en.html",
+   "old": "/assets/images/blog/european-hydrogen-water-cases/case_b_palacky_university.webp",
+   "new": "/assets/images/blog/european-hydrogen-water-cases/case_b_palacky_university.webp",
+   "srcset": "/assets/images/blog/european-hydrogen-water-cases/case_b_palacky_university-w480.webp 480w, /assets/images/blog/european-hydrogen-water-cases/case_b_palacky_university-w800.webp 800w, /assets/images/blog/european-hydrogen-water-cases/case_b_palacky_university.webp 1200w",
+   "sizes": "(max-width: 900px) 92vw, 860px"
+  },
+  {
+   "page": "blog/european-hydrogen-water-cases-en.html",
+   "old": "/assets/images/blog/european-hydrogen-water-cases/fig1-case-comparison-table-en.webp",
+   "new": "/assets/images/blog/european-hydrogen-water-cases/fig1-case-comparison-table-en-w1600.webp",
+   "srcset": "/assets/images/blog/european-hydrogen-water-cases/fig1-case-comparison-table-en-w480.webp 480w, /assets/images/blog/european-hydrogen-water-cases/fig1-case-comparison-table-en-w800.webp 800w, /assets/images/blog/european-hydrogen-water-cases/fig1-case-comparison-table-en-w1600.webp 1600w",
+   "sizes": "(max-width: 900px) 92vw, 860px"
+  },
+  {
+   "page": "blog/european-hydrogen-water-cases-en.html",
+   "old": "/assets/images/blog/european-hydrogen-water-cases/fig4-two-cases-timeline-en.webp",
+   "new": "/assets/images/blog/european-hydrogen-water-cases/fig4-two-cases-timeline-en-w1600.webp",
+   "srcset": "/assets/images/blog/european-hydrogen-water-cases/fig4-two-cases-timeline-en-w480.webp 480w, /assets/images/blog/european-hydrogen-water-cases/fig4-two-cases-timeline-en-w800.webp 800w, /assets/images/blog/european-hydrogen-water-cases/fig4-two-cases-timeline-en-w1600.webp 1600w",
+   "sizes": "(max-width: 900px) 92vw, 860px"
+  },
+  {
+   "page": "blog/hydrogen-anti-tumor.html",
+   "old": "../assets/images/blog/covers/hydrogen-anti-tumor.webp",
+   "new": "../assets/images/blog/covers/hydrogen-anti-tumor.webp",
+   "srcset": "../assets/images/blog/covers/hydrogen-anti-tumor-w480.webp 480w, ../assets/images/blog/covers/hydrogen-anti-tumor-w800.webp 800w, ../assets/images/blog/covers/hydrogen-anti-tumor.webp 1600w",
+   "sizes": "(max-width: 900px) 92vw, 860px"
+  },
+  {
+   "page": "blog/hydrogen-industry-standardization-metrology-quality-symposium-en.html",
+   "old": "../assets/images/blog/standards-symposium/center-exhibition-tasks.webp?v=20261016b",
+   "new": "../assets/images/blog/standards-symposium/center-exhibition-tasks-w1600.webp",
+   "srcset": "../assets/images/blog/standards-symposium/center-exhibition-tasks-w480.webp 480w, ../assets/images/blog/standards-symposium/center-exhibition-tasks-w800.webp 800w, ../assets/images/blog/standards-symposium/center-exhibition-tasks-w1600.webp 1600w",
+   "sizes": "(max-width: 900px) 92vw, 860px"
+  },
+  {
+   "page": "blog/hydrogen-industry-standardization-metrology-quality-symposium-en.html",
+   "old": "../assets/images/blog/standards-symposium/muqi-table-card-symposium.webp",
+   "new": "../assets/images/blog/standards-symposium/muqi-table-card-symposium-w1600.webp",
+   "srcset": "../assets/images/blog/standards-symposium/muqi-table-card-symposium-w480.webp 480w, ../assets/images/blog/standards-symposium/muqi-table-card-symposium-w800.webp 800w, ../assets/images/blog/standards-symposium/muqi-table-card-symposium-w1600.webp 1600w",
+   "sizes": "(max-width: 900px) 92vw, 860px"
+  },
+  {
+   "page": "blog/hydrogen-industry-standardization-metrology-quality-symposium-en.html",
+   "old": "../assets/images/blog/standards-symposium/pem-standard-revision-board.webp?v=20261016b",
+   "new": "../assets/images/blog/standards-symposium/pem-standard-revision-board-w1600.webp",
+   "srcset": "../assets/images/blog/standards-symposium/pem-standard-revision-board-w480.webp 480w, ../assets/images/blog/standards-symposium/pem-standard-revision-board-w800.webp 800w, ../assets/images/blog/standards-symposium/pem-standard-revision-board-w1600.webp 1600w",
+   "sizes": "(max-width: 900px) 92vw, 860px"
+  },
+  {
+   "page": "blog/hydrogen-water-plant-protein-green-modification-en.html",
+   "old": "../assets/images/blog/hydrogen-water-protein/hero-research-paper.webp",
+   "new": "../assets/images/blog/hydrogen-water-protein/hero-research-paper.webp",
+   "srcset": "../assets/images/blog/hydrogen-water-protein/hero-research-paper-w480.webp 480w, ../assets/images/blog/hydrogen-water-protein/hero-research-paper-w800.webp 800w, ../assets/images/blog/hydrogen-water-protein/hero-research-paper.webp 1024w",
+   "sizes": "(max-width: 900px) 92vw, 860px"
+  },
+  {
+   "page": "blog/muqi-hydrogen-geo-facts-20-qa-en.html",
+   "old": "/h2report/assets/charts/chart_clinical_evidence_hierarchy_trim.webp",
+   "new": "/h2report/assets/charts/chart_clinical_evidence_hierarchy_trim-w1600.webp",
+   "srcset": "/h2report/assets/charts/chart_clinical_evidence_hierarchy_trim-w480.webp 480w, /h2report/assets/charts/chart_clinical_evidence_hierarchy_trim-w800.webp 800w, /h2report/assets/charts/chart_clinical_evidence_hierarchy_trim-w1600.webp 1600w",
+   "sizes": "(max-width: 900px) 92vw, 860px"
+  },
+  {
+   "page": "blog/muqi-solid-hydrogen-lab-icr-copyright-certificates-en.html",
+   "old": "/assets/images/blog/copyright-certificates/cert-icr-technology-national-text.webp",
+   "new": "/assets/images/blog/copyright-certificates/cert-icr-technology-national-text.webp",
+   "srcset": "/assets/images/blog/copyright-certificates/cert-icr-technology-national-text-w480.webp 480w, /assets/images/blog/copyright-certificates/cert-icr-technology-national-text-w800.webp 800w, /assets/images/blog/copyright-certificates/cert-icr-technology-national-text.webp 1260w",
+   "sizes": "(max-width: 900px) 92vw, 860px"
+  },
+  {
+   "page": "blog/muqi-solid-hydrogen-lab-icr-copyright-certificates-en.html",
+   "old": "/assets/images/blog/copyright-certificates/cert-solid-hydrogen-lab.webp",
+   "new": "/assets/images/blog/copyright-certificates/cert-solid-hydrogen-lab.webp",
+   "srcset": "/assets/images/blog/copyright-certificates/cert-solid-hydrogen-lab-w480.webp 480w, /assets/images/blog/copyright-certificates/cert-solid-hydrogen-lab-w800.webp 800w, /assets/images/blog/copyright-certificates/cert-solid-hydrogen-lab.webp 1388w",
+   "sizes": "(max-width: 900px) 92vw, 860px"
+  },
+  {
+   "page": "blog/solid-state-hydrogen-facial-steamer-upgrade-en.html",
+   "old": "../assets/images/blog/steamer/steamer-competitor-matrix.webp",
+   "new": "../assets/images/blog/steamer/steamer-competitor-matrix-w1600.webp",
+   "srcset": "../assets/images/blog/steamer/steamer-competitor-matrix-w480.webp 480w, ../assets/images/blog/steamer/steamer-competitor-matrix-w800.webp 800w, ../assets/images/blog/steamer/steamer-competitor-matrix-w1600.webp 1600w",
+   "sizes": "(max-width: 900px) 92vw, 860px"
+  },
+  {
+   "page": "h2report/index.html",
+   "old": "assets/charts/chart_pubmed_hydrogen_literature_en.webp",
+   "new": "assets/charts/chart_pubmed_hydrogen_literature_en-w1600.webp",
+   "srcset": "",
+   "sizes": ""
+  },
+  {
+   "page": "h2report/index.html",
+   "old": "assets/charts/chart_unit_economics_hardware_vs_consumable_trim_en.webp",
+   "new": "assets/charts/chart_unit_economics_hardware_vs_consumable_trim_en-w1600.webp",
+   "srcset": "",
+   "sizes": ""
+  },
+  {
+   "page": "h2report/index.html",
+   "old": "assets/charts/chart_market_size_tam_sam_som_light_trim_en.webp",
+   "new": "assets/charts/chart_market_size_tam_sam_som_light_trim_en-w1600.webp",
+   "srcset": "",
+   "sizes": ""
+  },
+  {
+   "page": "index.html",
+   "old": "assets/images/product-wheel.webp",
+   "new": "assets/images/product-wheel-w1600.webp",
+   "srcset": "",
+   "sizes": ""
+  },
+  {
+   "page": "zh/blog/community-hydrogen-water-station.html",
+   "old": "../../assets/images/community-water-station-hero.webp",
+   "new": "../../assets/images/community-water-station-hero.webp",
+   "srcset": "../../assets/images/community-water-station-hero-w480.webp 480w, ../../assets/images/community-water-station-hero-w800.webp 800w, ../../assets/images/community-water-station-hero.webp 1376w",
+   "sizes": "(max-width: 900px) 92vw, 860px"
+  },
+  {
+   "page": "zh/blog/community-hydrogen-water-station.html",
+   "old": "../../assets/images/community-water-station-vending.webp",
+   "new": "../../assets/images/community-water-station-vending.webp",
+   "srcset": "../../assets/images/community-water-station-vending-w480.webp 480w, ../../assets/images/community-water-station-vending-w800.webp 800w, ../../assets/images/community-water-station-vending.webp 1200w",
+   "sizes": "(max-width: 900px) 92vw, 860px"
+  },
+  {
+   "page": "zh/blog/deepseek-ceramics.html",
+   "old": "../../assets/images/blog/covers/deepseek-ceramics.webp",
+   "new": "../../assets/images/blog/covers/deepseek-ceramics-w1600.webp",
+   "srcset": "../../assets/images/blog/covers/deepseek-ceramics-w480.webp 480w, ../../assets/images/blog/covers/deepseek-ceramics-w800.webp 800w, ../../assets/images/blog/covers/deepseek-ceramics-w1600.webp 1600w",
+   "sizes": "(max-width: 900px) 92vw, 860px"
+  },
+  {
+   "page": "zh/blog/deepseek-ceramics.html",
+   "old": "../../assets/images/blog/covers/deepseek-ceramics-tech.webp",
+   "new": "../../assets/images/blog/covers/deepseek-ceramics-tech.webp",
+   "srcset": "../../assets/images/blog/covers/deepseek-ceramics-tech-w480.webp 480w, ../../assets/images/blog/covers/deepseek-ceramics-tech-w800.webp 800w, ../../assets/images/blog/covers/deepseek-ceramics-tech.webp 1024w",
+   "sizes": "(max-width: 900px) 92vw, 860px"
+  },
+  {
+   "page": "zh/blog/european-hydrogen-water-cases.html",
+   "old": "/assets/images/blog/european-hydrogen-water-cases/case_b_palacky_university.webp",
+   "new": "/assets/images/blog/european-hydrogen-water-cases/case_b_palacky_university.webp",
+   "srcset": "/assets/images/blog/european-hydrogen-water-cases/case_b_palacky_university-w480.webp 480w, /assets/images/blog/european-hydrogen-water-cases/case_b_palacky_university-w800.webp 800w, /assets/images/blog/european-hydrogen-water-cases/case_b_palacky_university.webp 1200w",
+   "sizes": "(max-width: 900px) 92vw, 860px"
+  },
+  {
+   "page": "zh/blog/european-hydrogen-water-cases.html",
+   "old": "/assets/images/blog/european-hydrogen-water-cases/fig1-case-comparison-table.webp",
+   "new": "/assets/images/blog/european-hydrogen-water-cases/fig1-case-comparison-table-w1600.webp",
+   "srcset": "/assets/images/blog/european-hydrogen-water-cases/fig1-case-comparison-table-w480.webp 480w, /assets/images/blog/european-hydrogen-water-cases/fig1-case-comparison-table-w800.webp 800w, /assets/images/blog/european-hydrogen-water-cases/fig1-case-comparison-table-w1600.webp 1600w",
+   "sizes": "(max-width: 900px) 92vw, 860px"
+  },
+  {
+   "page": "zh/blog/european-hydrogen-water-cases.html",
+   "old": "/assets/images/blog/european-hydrogen-water-cases/fig4-two-cases-timeline.webp",
+   "new": "/assets/images/blog/european-hydrogen-water-cases/fig4-two-cases-timeline-w1600.webp",
+   "srcset": "/assets/images/blog/european-hydrogen-water-cases/fig4-two-cases-timeline-w480.webp 480w, /assets/images/blog/european-hydrogen-water-cases/fig4-two-cases-timeline-w800.webp 800w, /assets/images/blog/european-hydrogen-water-cases/fig4-two-cases-timeline-w1600.webp 1600w",
+   "sizes": "(max-width: 900px) 92vw, 860px"
+  },
+  {
+   "page": "zh/blog/hydrogen-anti-tumor.html",
+   "old": "../../assets/images/blog/covers/hydrogen-anti-tumor.webp",
+   "new": "../../assets/images/blog/covers/hydrogen-anti-tumor.webp",
+   "srcset": "../../assets/images/blog/covers/hydrogen-anti-tumor-w480.webp 480w, ../../assets/images/blog/covers/hydrogen-anti-tumor-w800.webp 800w, ../../assets/images/blog/covers/hydrogen-anti-tumor.webp 1600w",
+   "sizes": "(max-width: 900px) 92vw, 860px"
+  },
+  {
+   "page": "zh/blog/hydrogen-industry-standardization-metrology-quality-symposium.html",
+   "old": "../../assets/images/blog/standards-symposium/center-exhibition-tasks.webp?v=20261016b",
+   "new": "../../assets/images/blog/standards-symposium/center-exhibition-tasks-w1600.webp",
+   "srcset": "../../assets/images/blog/standards-symposium/center-exhibition-tasks-w480.webp 480w, ../../assets/images/blog/standards-symposium/center-exhibition-tasks-w800.webp 800w, ../../assets/images/blog/standards-symposium/center-exhibition-tasks-w1600.webp 1600w",
+   "sizes": "(max-width: 900px) 92vw, 860px"
+  },
+  {
+   "page": "zh/blog/hydrogen-industry-standardization-metrology-quality-symposium.html",
+   "old": "../../assets/images/blog/standards-symposium/muqi-table-card-symposium.webp",
+   "new": "../../assets/images/blog/standards-symposium/muqi-table-card-symposium-w1600.webp",
+   "srcset": "../../assets/images/blog/standards-symposium/muqi-table-card-symposium-w480.webp 480w, ../../assets/images/blog/standards-symposium/muqi-table-card-symposium-w800.webp 800w, ../../assets/images/blog/standards-symposium/muqi-table-card-symposium-w1600.webp 1600w",
+   "sizes": "(max-width: 900px) 92vw, 860px"
+  },
+  {
+   "page": "zh/blog/hydrogen-industry-standardization-metrology-quality-symposium.html",
+   "old": "../../assets/images/blog/standards-symposium/pem-standard-revision-board.webp?v=20261016b",
+   "new": "../../assets/images/blog/standards-symposium/pem-standard-revision-board-w1600.webp",
+   "srcset": "../../assets/images/blog/standards-symposium/pem-standard-revision-board-w480.webp 480w, ../../assets/images/blog/standards-symposium/pem-standard-revision-board-w800.webp 800w, ../../assets/images/blog/standards-symposium/pem-standard-revision-board-w1600.webp 1600w",
+   "sizes": "(max-width: 900px) 92vw, 860px"
+  },
+  {
+   "page": "zh/blog/hydrogen-patch-opportunity.html",
+   "old": "../../assets/images/blog/covers/hydrogen-patch-hero.webp",
+   "new": "../../assets/images/blog/covers/hydrogen-patch-hero-w1600.webp",
+   "srcset": "../../assets/images/blog/covers/hydrogen-patch-hero-w480.webp 480w, ../../assets/images/blog/covers/hydrogen-patch-hero-w800.webp 800w, ../../assets/images/blog/covers/hydrogen-patch-hero-w1600.webp 1600w",
+   "sizes": "(max-width: 900px) 92vw, 860px"
+  },
+  {
+   "page": "zh/blog/hydrogen-water-plant-protein-green-modification.html",
+   "old": "../../assets/images/blog/hydrogen-water-protein/hero-research-paper.webp",
+   "new": "../../assets/images/blog/hydrogen-water-protein/hero-research-paper.webp",
+   "srcset": "../../assets/images/blog/hydrogen-water-protein/hero-research-paper-w480.webp 480w, ../../assets/images/blog/hydrogen-water-protein/hero-research-paper-w800.webp 800w, ../../assets/images/blog/hydrogen-water-protein/hero-research-paper.webp 1024w",
+   "sizes": "(max-width: 900px) 92vw, 860px"
+  },
+  {
+   "page": "zh/blog/muqi-hydrogen-geo-facts-20-qa.html",
+   "old": "/h2report/assets/charts/chart_clinical_evidence_hierarchy_trim.webp",
+   "new": "/h2report/assets/charts/chart_clinical_evidence_hierarchy_trim-w1600.webp",
+   "srcset": "/h2report/assets/charts/chart_clinical_evidence_hierarchy_trim-w480.webp 480w, /h2report/assets/charts/chart_clinical_evidence_hierarchy_trim-w800.webp 800w, /h2report/assets/charts/chart_clinical_evidence_hierarchy_trim-w1600.webp 1600w",
+   "sizes": "(max-width: 900px) 92vw, 860px"
+  },
+  {
+   "page": "zh/blog/muqi-solid-hydrogen-lab-icr-copyright-certificates.html",
+   "old": "/assets/images/blog/copyright-certificates/cert-icr-technology-national-text.webp",
+   "new": "/assets/images/blog/copyright-certificates/cert-icr-technology-national-text.webp",
+   "srcset": "/assets/images/blog/copyright-certificates/cert-icr-technology-national-text-w480.webp 480w, /assets/images/blog/copyright-certificates/cert-icr-technology-national-text-w800.webp 800w, /assets/images/blog/copyright-certificates/cert-icr-technology-national-text.webp 1260w",
+   "sizes": "(max-width: 900px) 92vw, 860px"
+  },
+  {
+   "page": "zh/blog/muqi-solid-hydrogen-lab-icr-copyright-certificates.html",
+   "old": "/assets/images/blog/copyright-certificates/cert-solid-hydrogen-lab.webp",
+   "new": "/assets/images/blog/copyright-certificates/cert-solid-hydrogen-lab.webp",
+   "srcset": "/assets/images/blog/copyright-certificates/cert-solid-hydrogen-lab-w480.webp 480w, /assets/images/blog/copyright-certificates/cert-solid-hydrogen-lab-w800.webp 800w, /assets/images/blog/copyright-certificates/cert-solid-hydrogen-lab.webp 1388w",
+   "sizes": "(max-width: 900px) 92vw, 860px"
+  },
+  {
+   "page": "zh/blog/solid-state-hydrogen-facial-steamer-upgrade.html",
+   "old": "../../assets/images/blog/steamer/steamer-competitor-matrix.webp",
+   "new": "../../assets/images/blog/steamer/steamer-competitor-matrix-w1600.webp",
+   "srcset": "../../assets/images/blog/steamer/steamer-competitor-matrix-w480.webp 480w, ../../assets/images/blog/steamer/steamer-competitor-matrix-w800.webp 800w, ../../assets/images/blog/steamer/steamer-competitor-matrix-w1600.webp 1600w",
+   "sizes": "(max-width: 900px) 92vw, 860px"
+  }
+ ],
+ "eager": {
+  "about-functional-ceramic-ball-water-media-manufacturer.html": "assets/images/about-company-photo.webp",
+  "blog/community-hydrogen-water-station.html": "../assets/images/community-water-station-hero.webp",
+  "blog/deepseek-ceramics.html": "../assets/images/blog/covers/deepseek-ceramics-w1600.webp",
+  "blog/hydrogen-anti-tumor.html": "../assets/images/blog/covers/hydrogen-anti-tumor.webp",
+  "blog/hydrogen-industry-standardization-metrology-quality-symposium-en.html": "../assets/images/blog/standards-symposium/center-exhibition-tasks-w1600.webp",
+  "blog/hydrogen-water-plant-protein-green-modification-en.html": "../assets/images/blog/hydrogen-water-protein/hero-research-paper.webp",
+  "blog/muqi-hydrogen-geo-facts-20-qa-en.html": "/h2report/assets/charts/chart_clinical_evidence_hierarchy_trim-w1600.webp",
+  "blog/solid-state-hydrogen-facial-steamer-upgrade-en.html": "../assets/images/blog/steamer/steamer-competitor-matrix-w1600.webp",
+  "h2-wellness-hub/cases/ohy-meijer-retail.html": "/assets/images/hub/cases/ohy-hydrogen-sparkling-water/retail-shelf.webp",
+  "h2-wellness-hub/zh/cases/ohy-meijer-retail.html": "/assets/images/hub/cases/ohy-hydrogen-sparkling-water/retail-shelf.webp",
+  "h2report/index.html": "assets/covers/cover_en.webp",
+  "hydrogen-healthceramic-hydrogen-tablet.html": "assets/images/ceramic-tablet-hero.webp",
+  "index.html": "h2report/assets/covers/cover_en.webp",
+  "zh/blog/community-hydrogen-water-station.html": "../../assets/images/community-water-station-hero.webp",
+  "zh/blog/deepseek-ceramics.html": "../../assets/images/blog/covers/deepseek-ceramics-w1600.webp",
+  "zh/blog/hydrogen-anti-tumor.html": "../../assets/images/blog/covers/hydrogen-anti-tumor.webp",
+  "zh/blog/hydrogen-industry-standardization-metrology-quality-symposium.html": "../../assets/images/blog/standards-symposium/center-exhibition-tasks-w1600.webp",
+  "zh/blog/hydrogen-patch-opportunity.html": "../../assets/images/blog/covers/hydrogen-patch-hero-w1600.webp",
+  "zh/blog/hydrogen-water-plant-protein-green-modification.html": "../../assets/images/blog/hydrogen-water-protein/hero-research-paper.webp",
+  "zh/blog/muqi-hydrogen-geo-facts-20-qa.html": "/h2report/assets/charts/chart_clinical_evidence_hierarchy_trim-w1600.webp",
+  "zh/blog/solid-state-hydrogen-facial-steamer-upgrade.html": "../../assets/images/blog/steamer/steamer-competitor-matrix-w1600.webp",
+  "zh/index.html": "../h2report/assets/covers/cover_zh.webp"
+ }
+}
