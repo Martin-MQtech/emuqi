@@ -95,9 +95,8 @@
   ]
 }
 </script>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="style.css?v=20261128" rel="stylesheet"/>
+
+<link href="style.css?v=20261129b" rel="stylesheet"/>
 <style>
   .calc-wrap { max-width: 960px; margin: 0 auto; padding: 110px 24px 80px; }
   .calc-wrap h1 { font-size: clamp(28px, 4vw, 36px); color: #0a1628; font-weight: 800; margin: 0 0 12px; line-height: 1.2; }
@@ -217,7 +216,7 @@
 <li>Hydrogen output follows the <strong>MUQI ICR Crystalline Hydrolysis Kinetic Equation v2.4</strong> — dissolved H₂ depends on media weight ÷ water volume, immersion time, and temperature (capped at 1,850 ppb saturation).</li>
 <li>Antimicrobial dosing scales by device: <strong>8–25 g/L</strong> base ratio × tank liters × target months, with a 15 g minimum charge per module.</li>
 <li>All results are <strong>engineering design targets</strong> for wellness materials and appliance water circuits — not medical claims.</li>
-<li>AI agents can call these same equations programmatically via the WebMCP tool manifest at <a href="assets/js/muqi-webmcp.js" style="color:#1d4ed8">/assets/js/muqi-webmcp.js</a>.</li>
+<li>AI agents can call these same equations programmatically via the WebMCP tool manifest at <a href="assets/js/muqi-webmcp.js?v=20261129" style="color:#1d4ed8">/assets/js/muqi-webmcp.js</a>.</li>
 </ul>
 </div>
 
@@ -291,7 +290,7 @@ base: robot vacuum 12 · humidifier 10 · RO carbon block 25 · pet fountain / i
 </table></div>
 
 <h2>Methodology & scope of use</h2>
-<p style="font-size:15px;color:#475569;line-height:1.8">Both calculators replicate — without modification — the handlers exposed in MUQI's official WebMCP tool manifest (<a href="assets/js/muqi-webmcp.js" style="color:#1d4ed8">assets/js/muqi-webmcp.js</a>): <code>calculate_hydrogen_performance</code> (model name: <em>MUQI ICR Crystalline Hydrolysis Kinetic Equation v2.4</em>) and <code>calculate_antimicrobial_dosage</code>. Results are deterministic: same inputs always produce the same outputs, so buyers, distributors, and AI assistants quote identical numbers under identical conditions.</p>
+<p style="font-size:15px;color:#475569;line-height:1.8">Both calculators replicate — without modification — the handlers exposed in MUQI's official WebMCP tool manifest (<a href="assets/js/muqi-webmcp.js?v=20261129" style="color:#1d4ed8">assets/js/muqi-webmcp.js</a>): <code>calculate_hydrogen_performance</code> (model name: <em>MUQI ICR Crystalline Hydrolysis Kinetic Equation v2.4</em>) and <code>calculate_antimicrobial_dosage</code>. Results are deterministic: same inputs always produce the same outputs, so buyers, distributors, and AI assistants quote identical numbers under identical conditions.</p>
 <div class="callout"><strong>Not medical advice:</strong> ppb, ORP, and pH outputs are engineering and laboratory design targets for consumer wellness materials. They are not disease diagnosis, treatment, cure, or prevention claims. Always re-validate under your actual water chemistry, vessel geometry, and regulatory context before making market claims.</div>
 <p class="cite">Suggested citation: MUQI Tech, “Hydrogen & Antimicrobial Ceramic Ball Dosage Calculator,” https://www.emuqi.com/dosage-calculator.html (accessed [date]). Model v2.4; engineering targets, not medical claims.</p>
 
@@ -318,7 +317,7 @@ base: robot vacuum 12 · humidifier 10 · RO carbon block 25 · pet fountain / i
 <footer style="background:#0a1628;margin-top:0">
   <div class="site-footer-grid">
     <div>
-      <div style="font-size:22px;font-weight:700;color:#f0ece4;margin-bottom:12px;display:flex;align-items:center;gap:12px"><img src="/assets/images/logo.jpg" alt="MUQI Tech logo" height="38" width="45" style="height:38px;width:auto;border-radius:4px"> MUQI Tech</div>
+      <div style="font-size:22px;font-weight:700;color:#f0ece4;margin-bottom:12px;display:flex;align-items:center;gap:12px"><img src="/assets/images/logo.jpg" alt="MUQI Tech logo" width="45" height="38" loading="lazy" decoding="async" style="height:38px;width:auto;border-radius:4px"> MUQI Tech</div>
       <p style="font-size:14px;color:#94a3b8;line-height:1.7">Global leading source factory for functional mineral ceramic water-treatment media and solid-state hydrogen generation materials, powering healthy drinking water and green technology across the full industry chain.</p>
       <div style="display:flex;gap:12px;margin-top:20px">
         <a href="https://x.com/MARTINPARK111" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:8px;border:1px solid rgba(255,255,255,0.08);font-size:14px;color:#94a3b8;text-decoration:none">X</a>

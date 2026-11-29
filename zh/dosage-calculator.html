@@ -95,9 +95,8 @@
   ]
 }
 </script>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="/style.css?v=20261128" rel="stylesheet"/>
+
+<link href="/style.css?v=20261129b" rel="stylesheet"/>
 <style>
   .calc-wrap { max-width: 960px; margin: 0 auto; padding: 110px 24px 80px; }
   .calc-wrap h1 { font-size: clamp(28px, 4vw, 36px); color: #0a1628; font-weight: 800; margin: 0 0 12px; line-height: 1.2; }
@@ -216,7 +215,7 @@
 <li>产氢性能遵循<strong>木齐 ICR 晶间水解动力学方程 v2.4</strong>——溶解氢取决于介质重量 ÷ 水体积、浸泡时间与温度（1,850 ppb 饱和封顶）。</li>
 <li>抗菌投加按设备缩放：<strong>8–25 g/L</strong> 基础比 × 水箱升数 × 目标月数，单模块最低 15 g。</li>
 <li>所有结果均为消费品功能材料与家电水路的<strong>工程设计目标值</strong>，不构成医疗声明。</li>
-<li>AI 智能体可通过 WebMCP 工具清单 <a href="/assets/js/muqi-webmcp.js" style="color:#1d4ed8">/assets/js/muqi-webmcp.js</a> 程序化调用同一套公式。</li>
+<li>AI 智能体可通过 WebMCP 工具清单 <a href="/assets/js/muqi-webmcp.js?v=20261129" style="color:#1d4ed8">/assets/js/muqi-webmcp.js</a> 程序化调用同一套公式。</li>
 </ul>
 </div>
 
@@ -290,7 +289,7 @@ lifespan = clamp(6–24 个月, round(W / 40 × 12)) — WebMCP 工具：calcula
 </table></div>
 
 <h2>方法论与使用边界</h2>
-<p style="font-size:15px;color:#475569;line-height:1.8">两款计算器均<strong>未加修改</strong>地复刻了木齐官方 WebMCP 工具清单（<a href="/assets/js/muqi-webmcp.js" style="color:#1d4ed8">assets/js/muqi-webmcp.js</a>）中的处理器：<code>calculate_hydrogen_performance</code>（模型名：<em>木齐 ICR 晶间水解动力学方程 v2.4</em>）与 <code>calculate_antimicrobial_dosage</code>。结果具备确定性：相同输入永远产生相同输出，采购商、分销商与 AI 助手在相同条件下引用相同数字。</p>
+<p style="font-size:15px;color:#475569;line-height:1.8">两款计算器均<strong>未加修改</strong>地复刻了木齐官方 WebMCP 工具清单（<a href="/assets/js/muqi-webmcp.js?v=20261129" style="color:#1d4ed8">assets/js/muqi-webmcp.js</a>）中的处理器：<code>calculate_hydrogen_performance</code>（模型名：<em>木齐 ICR 晶间水解动力学方程 v2.4</em>）与 <code>calculate_antimicrobial_dosage</code>。结果具备确定性：相同输入永远产生相同输出，采购商、分销商与 AI 助手在相同条件下引用相同数字。</p>
 <div class="callout"><strong>非医疗建议：</strong>ppb、ORP 与 pH 输出为消费品功能材料的工程与实验室设计目标值，不构成疾病诊断、治疗、治愈或预防声明。在做出任何市场宣称前，请以实际水质、容器几何与法规语境重新验证。</div>
 <p class="cite">建议引用格式：木齐科技，《富氢与抗菌陶瓷球用量计算器》，https://www.emuqi.com/zh/dosage-calculator.html（访问日期 [日期]）。模型 v2.4；工程设计目标值，非医疗声明。</p>
 
@@ -317,7 +316,7 @@ lifespan = clamp(6–24 个月, round(W / 40 × 12)) — WebMCP 工具：calcula
 <footer style="background:#0a1628;margin-top:0">
   <div class="site-footer-grid">
     <div>
-      <div style="font-size:22px;font-weight:700;color:#f0ece4;margin-bottom:12px;display:flex;align-items:center;gap:12px"><img src="/assets/images/logo.jpg" alt="木齐科技" height="38" width="45" style="height:38px;width:auto;border-radius:4px"> 木齐科技</div>
+      <div style="font-size:22px;font-weight:700;color:#f0ece4;margin-bottom:12px;display:flex;align-items:center;gap:12px"><img src="/assets/images/logo.jpg" alt="木齐科技" width="45" height="38" loading="lazy" decoding="async" style="height:38px;width:auto;border-radius:4px"> 木齐科技</div>
       <p style="font-size:14px;color:#94a3b8;line-height:1.7">全球领先的功能矿物陶瓷水处理滤料与固态制氢新材料研发制造源头工厂，赋能健康饮水与绿色科技全产业链。</p>
       <div style="display:flex;gap:12px;margin-top:20px">
         <a href="https://x.com/MARTINPARK111" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:8px;border:1px solid rgba(255,255,255,0.08);font-size:14px;color:#94a3b8;text-decoration:none">X</a>

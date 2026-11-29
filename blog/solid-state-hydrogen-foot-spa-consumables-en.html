@@ -23,10 +23,9 @@
 <meta content="Beyond Commoditized Foot Baths: Solid-State Hydrogen Consumables × Hardware Ecosystem" name="twitter:title"/>
 <meta content="Zero electrical modification, verifiable dissolved H2 ppb, and the Razor &amp; Blades business model for wellness appliance brands." name="twitter:description"/>
 <meta content="https://www.emuqi.com/assets/images/blog/foot-spa/hero-foot-spa-concept-en.jpg" name="twitter:image"/>
-<link href="../style.css?v=20261128" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="../style.css?v=20261129b" rel="stylesheet"/>
+
+<link rel="stylesheet" href="/assets/css/fonts.css?v=20261129">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -159,11 +158,11 @@
 <style>
     *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
     body { font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f5f6f8; color: #1a1a2e; -webkit-font-smoothing: antialiased; }
-    .hero { 
-      background: linear-gradient(135deg, rgba(10,22,40,0.88) 0%, rgba(18,48,94,0.82) 60%, rgba(10,22,40,0.92) 100%), 
-                  url('../assets/images/blog/foot-spa/hero-foot-spa-concept-en.jpg') center/cover no-repeat; 
-      padding: 160px 40px 100px; 
-      text-align: center; 
+    .hero {
+      background: linear-gradient(135deg, rgba(10,22,40,0.88) 0%, rgba(18,48,94,0.82) 60%, rgba(10,22,40,0.92) 100%),
+                  url('../assets/images/blog/foot-spa/hero-foot-spa-concept-en-w1600.webp') center/cover no-repeat;
+      padding: 160px 40px 100px;
+      text-align: center;
     }
     .hero .badge { display: inline-block; padding: 5px 16px; background: rgba(244,123,32,0.25); border: 1px solid rgba(244,123,32,0.6); color: #f47b20; border-radius: 999px; font-size: 13px; font-weight: 700; letter-spacing: 1px; margin-bottom: 18px; text-transform: uppercase; }
     .hero h1 { font-size: 33px; font-weight: 700; color: #fff; letter-spacing: -0.5px; line-height: 1.35; margin-bottom: 18px; text-shadow: 0 2px 12px rgba(0,0,0,0.5); max-width: 980px; margin-left: auto; margin-right: auto; }
@@ -172,7 +171,7 @@
     .hero .sub { font-size: 16.5px; color: rgba(255,255,255,0.92); max-width: 840px; margin: 0 auto; line-height: 1.75; font-weight: 300; text-shadow: 0 1px 8px rgba(0,0,0,0.4); }
     .hero .lang-pill { display: inline-flex; align-items: center; gap: 6px; padding: 7px 18px; background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.35); color: #fff; border-radius: 999px; text-decoration: none; font-size: 13px; font-weight: 600; margin-top: 26px; transition: all 0.2s; }
     .hero .lang-pill:hover { background: #f47b20; border-color: #f47b20; }
-    
+
     .wrap { max-width: 860px; margin: -48px auto 80px; padding: 0 24px; }
     .card { background: #fff; border-radius: 18px; padding: 56px 48px; box-shadow: 0 4px 24px rgba(0,0,0,0.05); }
     .card h2 { font-size: 23px; color: #1a3a6e; font-weight: 700; margin: 48px 0 20px; line-height: 1.35; border-left: 4px solid #f47b20; padding-left: 14px; }
@@ -180,44 +179,44 @@
     .card p { font-size: 16px; line-height: 1.85; color: #334155; margin-bottom: 22px; }
     .card ul, .card ol { margin: 0 0 24px 24px; color: #334155; line-height: 1.85; font-size: 15.5px; }
     .card li { margin-bottom: 10px; }
-    
+
     .card img { width: 100%; border-radius: 12px; margin: 32px 0 10px; box-shadow: 0 4px 18px rgba(0,0,0,0.08); display: block; }
     .card .img-caption { font-size: 13px; color: #64748b; text-align: center; margin: 0 0 32px; font-weight: 500; }
-    
+
     .takeaway-box { background: #EFF6FF; border: 1px solid #BFDBFE; border-left: 5px solid #2563eb; border-radius: 12px; padding: 24px 28px; margin-bottom: 36px; }
     .takeaway-box h4 { font-size: 16px; color: #1e40af; font-weight: 700; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
     .takeaway-box p { font-size: 15px; color: #1e3a8a; line-height: 1.8; margin: 0; }
-    
+
     .alert-box { background: #FFFBEB; border: 1px solid #FDE68A; border-left: 5px solid #D97706; border-radius: 12px; padding: 20px 24px; margin: 28px 0; }
     .alert-box p { font-size: 14.5px; color: #92400E; margin: 0; line-height: 1.75; }
-    
+
     .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin: 28px 0 36px; }
     .stat-card { background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 12px; padding: 20px 16px; text-align: center; }
     .stat-card .num { font-size: 26px; font-weight: 800; color: #1d4ed8; margin-bottom: 4px; }
     .stat-card .label { font-size: 12.5px; color: #64748b; font-weight: 600; text-transform: uppercase; }
-    
+
     .table-container { overflow-x: auto; margin: 24px 0 32px; }
     .card table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
     .card table th { padding: 12px 14px; border: 1px solid #E2E8F0; background: #1E3A8A; color: #fff; font-weight: 600; text-align: left; }
     .card table td { padding: 11px 14px; border: 1px solid #E2E8F0; color: #334155; }
     .card table tr:nth-child(even) td { background: #F8FAFC; }
     .card table tr:hover td { background: #F1F5F9; }
-    
+
     .cta-box { background: #0A1628; border-radius: 14px; padding: 44px 36px; text-align: center; margin: 48px 0; color: #fff; }
     .cta-box h3 { color: #F47B20; font-size: 20px; font-weight: 700; margin-bottom: 12px; }
     .cta-box p { color: #94A3B8; font-size: 15px; margin-bottom: 24px; max-width: 600px; margin-left: auto; margin-right: auto; line-height: 1.7; }
     .cta-box .btn-cta { display: inline-block; padding: 13px 36px; background: #F47B20; color: #fff; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 15px; transition: all 0.2s; box-shadow: 0 4px 14px rgba(244,123,32,0.3); }
     .cta-box .btn-cta:hover { background: #EA580C; transform: translateY(-2px); }
-    
+
     .faq-section { margin-top: 48px; border-top: 2px solid #E2E8F0; padding-top: 36px; }
     .faq-item { padding: 20px 0; border-bottom: 1px solid #F1F5F9; }
     .faq-item h4 { font-size: 16.5px; color: #1E3A8A; font-weight: 700; margin-bottom: 10px; }
     .faq-item p { font-size: 15px; color: #475569; margin: 0; line-height: 1.8; }
-    
+
     .tags-cloud { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 36px; padding-top: 24px; border-top: 1px dashed #E2E8F0; }
     .tag-pill { display: inline-block; padding: 5px 12px; background: #F1F5F9; color: #475569; border-radius: 6px; font-size: 12.5px; text-decoration: none; font-weight: 500; }
     .tag-pill:hover { background: #E2E8F0; color: #1E293B; }
-    
+
     /* Footer */
     .footer { background: #0a1628; margin-top: 80px; }
     .footer-in { max-width: 1200px; margin: 0 auto; padding: 60px 40px 0; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr 1fr; gap: 36px; }
@@ -228,7 +227,7 @@
     .footer-in .brand { font-size: 18px; font-weight: 700; color: #f0ece4; margin-bottom: 12px; display: flex; align-items: center; gap: 12px; }
     .footer-in .brand img { border-radius: 4px; }
     .footer-b { border-top: 1px solid rgba(255,255,255,0.06); text-align: center; padding: 24px; font-size: 13px; color: #475569; margin-top: 48px; }
-    
+
     @media (max-width: 768px) {
       .hero { padding: 120px 20px 80px; }
       .hero h1 { font-size: 26px; }
@@ -280,7 +279,7 @@
   line-height: 1.75 !important;
 }
 </style>
-<link rel="preload" as="image" href="/assets/images/hero-bg.png" fetchpriority="high">
+<link rel="preload" as="image" href="../assets/images/blog/foot-spa/hero-foot-spa-concept-en-w1600.webp" type="image/webp" fetchpriority="high">
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to content</a>
@@ -395,7 +394,7 @@
 <h2>1. Prelude: The Hardware Deadlock &amp; The 3·15 Hygiene Wake-Up Call</h2>
 <p>In recent consumer electronics and e-commerce shopping festivals, the global foot bath and home spa category witnessed an intense wave of feature escalation. Product specification sheets have expanded relentlessly: from primitive single-stage heating elements to microcomputer PID temperature control, 3D biomimetic motorized kneading rollers, high-output circulation pumps, dual-band UV sterilization, and smart home application synchronization.</p>
 <p>Yet, mainstream market transaction prices remain rigidly compressed between <strong>$35 and $80 (RMB 259 to 599)</strong>. For hardware manufacturers and brand aggregators, this has devolved into a punishing one-time transaction: <strong>escalating BOM costs, razor-thin operating margins, and zero subsequent commercial connection once the box leaves the warehouse</strong>.</p>
-<img width="900" height="1200" alt="Modern smart foot spa bucket in daily operation" src="../assets/images/blog/foot-spa/foot-spa-daily-usage.jpg"/>
+<img src="../assets/images/blog/foot-spa/foot-spa-daily-usage.webp" alt="Modern smart foot spa bucket in daily operation" width="900" height="1200" decoding="async" fetchpriority="high" />
 <div class="img-caption">Figure 1: Contemporary smart foot spa appliances add features yearly, yet brands forfeit ongoing customer connection once the initial hardware is sold.</div>
 <p>To incentivize checkout conversion, most appliance brands bundle complimentary non-woven herbal foot soak bags inside the packaging carton. However, an exhaustive undercover investigation jointly conducted by major investigative media (The Paper / 澎湃新闻) and independent testing lab "Daddy Lab" on nine best-selling e-commerce foot soak bags delivered a shockwave to the industry:</p>
 <ul>
@@ -414,9 +413,9 @@
 <p>When consumers submerge their feet into warm water, their sensory perception is immediate and unforgiving. The reason traditional herbal foot soak bags face escalating consumer backlash lies in three systemic structural cracks across the supply chain.</p>
 <h3>2.1 Crack 1: The Hygiene &amp; Quality Trust Shock</h3>
 <p>Undercover investigative reporting across major OEM processing belts (such as Bozhou, Anhui and Nanyang, Henan) exposed that contract manufacturing prices for traditional foot soak bags had been ruthlessly compressed to <strong>$0.70–$1.10 (RMB 5–8) per 30-bag pack</strong>. Under such brutal cost pressures, automated sterilization, dust-free cleanrooms, and microbial monitoring are entirely discarded.</p>
-<img width="1200" height="730" alt="Undercover investigation showing crushed herbal debris and impurities" src="../assets/images/blog/foot-spa/315-investigation-herbal-debris.jpg"/>
+<img src="../assets/images/blog/foot-spa/315-investigation-herbal-debris.webp" alt="Undercover investigation showing crushed herbal debris and impurities" width="1200" height="730" loading="lazy" decoding="async" />
 <div class="img-caption">Figure 2: Investigative footage revealing irregular botanical remnants, crushed impurities, and inconsistent raw materials in low-cost herbal foot bath bags.</div>
-<img width="1840" height="1074" alt="Test card of nine sampled foot soak bags showing severe fungal contamination" src="../assets/images/blog/foot-spa/315-nine-samples-test-card.png"/>
+<img src="../assets/images/blog/foot-spa/315-nine-samples-test-card.webp" alt="Test card of nine sampled foot soak bags showing severe fungal contamination" width="1840" height="1074" loading="lazy" decoding="async" />
 <div class="img-caption">Figure 3: Laboratory test summary from media investigative sampling: 100% of tested popular herbal soak bags contained high fungal contamination.</div>
 <div class="alert-box">
 <p><strong>Data Context Note:</strong> The above findings originate from investigative sampling conducted by independent media and testing laboratories on select commercial batches, rather than a nationwide mandatory government regulatory recall. Nevertheless, the underlying supply chain reality serves as an urgent alert: continuing to bundle low-quality herbal bags as complimentary gifts poses severe collateral damage to the host hardware brand's reputation.</p>
@@ -424,7 +423,7 @@
 <p>When consumers cut open a traditional herbal bag, they are confronted with murky residue, floating dust, and the lingering threat of mold. After soaking, they must scrub stubborn botanical stains from the tub walls and clear clogged drainage filters. This poor user experience terminates any impulse for repeat replenishment.</p>
 <h3>2.2 Crack 2: The Regulatory Vacuum of Category Standards</h3>
 <p>A critical industry reality often overlooked is that many major markets, including China, <strong>currently lack a dedicated, mandatory National Standard (GB) specifically governing "Foot Bath Consumables / Soak Powders."</strong></p>
-<img width="1200" height="687" alt="Manual packaging in unsterilized workshop without cleanroom protocols" src="../assets/images/blog/foot-spa/315-unsterilized-workshop.jpg"/>
+<img src="../assets/images/blog/foot-spa/315-unsterilized-workshop.webp" alt="Manual packaging in unsterilized workshop without cleanroom protocols" width="1200" height="687" loading="lazy" decoding="async" />
 <div class="img-caption">Figure 4: Manual filling of crushed botanicals in uncertified workshops lacking sterile packaging protocols (Source: The Paper).</div>
 <p>In product disputes, regulatory oversight currently relies on indirect benchmarks such as general Product Quality Laws, cosmetic microbial limits, or advertising statutes. In the absence of strict category-entry criteria, inferior products frequently undercut quality formulations. For forward-looking hardware brands, however, <strong>the absence of a rigid standard is a prime first-mover opportunity: the first brand to deliver consumables backed by registered Enterprise Standards, ISO compliance, and comprehensive third-party SGS toxicology testing will capture category leadership</strong>.</p>
 <h3>2.3 Crack 3: The Value Chain Disconnect Between Hardware &amp; Consumables</h3>
@@ -474,7 +473,7 @@
 <p>Global wellness brand operators understand an immutable commercial rule: <strong>the foot tub is a one-time purchase, but the active compounds infused into the water represent continuous, high-margin consumable demand</strong>. After purchasing a $40 to $80 foot bath, consumers routinely allocate $15 to $30 monthly to replenish specialized therapeutic salts and effervescent tablets.</p>
 <h3>3.2 Molecular Hydrogen Consumables Have Left the Laboratory</h3>
 <p>A search on Amazon for "Hydrogen Foot Bath" reveals that next-generation effervescent hydrogen foot soak tablets, typified by brands like H2RICH, are already actively marketed. Product specifications explicitly highlight single-tablet dissolved molecular hydrogen outputs exceeding <strong>1200 ppb</strong>, utilizing individual aluminum foil hermetic blister packaging infused with botanical aromatherapeutic extracts.</p>
-<img width="900" height="1200" alt="Commercial H2RICH solid-state hydrogen foot bath tablet packaging and physical product" src="../assets/images/blog/foot-spa/amazon-h2rich-tablet-closeup.jpg"/>
+<img src="../assets/images/blog/foot-spa/amazon-h2rich-tablet-closeup.webp" alt="Commercial H2RICH solid-state hydrogen foot bath tablet packaging and physical product" width="900" height="1200" loading="lazy" decoding="async" />
 <div class="img-caption">Figure 5: Commercially available solid-state hydrogen foot bath tablets on Amazon, demonstrating consumer willingness to pay for verifiable ppb concentrations.</div>
 <div class="alert-box">
 <p><strong>Reading Disclosure:</strong> The "1200 ppb hydrogen concentration" is derived from brand marketing disclosures on public product pages and has not been verified by independent regulatory sampling. Nonetheless, it broadcasts an unequivocal industry signal: <strong>tablet-form hydrogen consumables with measurable concentrations have already achieved commercial viability in sophisticated retail channels.</strong></p>
@@ -528,7 +527,7 @@
 <p>For appliance manufacturers equipped with mature injection tooling and assembly lines, <strong>adopting solid-state hydrogen consumables means adding an advanced technological selling proposition without spending a single dollar on line retrofitting or tooling overhaul</strong>.</p>
 <h3>4.3 Sensory Experience: Cleanliness &amp; Objectively Measurable PPB</h3>
 <p>Traditional herbal bags rely on opaque brown water and medicinal odors for psychological reassurance. In contrast, solid-state hydrogen delivers an unmatched, transparent sensory upgrade:</p>
-<img width="1376" height="768" alt="Pure white solid-state hydrogen tablet dissolving into micro-nano bubbles in clear water" src="../assets/images/blog/foot-spa/h2-microbubbles-dissolution.jpg"/>
+<img src="../assets/images/blog/foot-spa/h2-microbubbles-dissolution.webp" alt="Pure white solid-state hydrogen tablet dissolving into micro-nano bubbles in clear water" width="1376" height="768" loading="lazy" decoding="async" />
 <div class="img-caption">Figure 6: Pristine solid-state hydrogen tablet effervescing rapidly in warm water, generating dense micro-nano bubbles with zero sediment or residue.</div>
 <p>When dropped into warm water, the pristine white tablet effervesces within seconds, releasing tens of thousands of silky micro-nano hydrogen bubbles. The bath water remains crystal-clear, soft, and pristine, leaving zero stains on appliance walls and zero particulates to choke drainage valves.</p>
 <p>Crucially, <strong>dissolved hydrogen concentration (ppb) is an exact physical parameter measurable on-site with calibrated dissolved hydrogen meters or gas chromatography</strong>. It can be independently verified by third-party testing agencies and demonstrated to consumers live. This data-driven certainty forms an impenetrable moat against skepticism.</p>
@@ -536,7 +535,7 @@
 <p>Leveraging solid-state hydrogen chemistry, MUQI Tech has engineered four commercialization concepts designed to deliver visual impact and business viability:</p>
 <h3>5.1 Concept 1: The Modular Consumable Capsule Chamber</h3>
 <p>To anchor the consumable as an indispensable, integrated component of the appliance, we created the <strong>"Drawer/Magnetic Hydrogen Active Capsule Chamber"</strong>:</p>
-<img width="1376" height="768" alt="Modular capsule chamber concept integrated into the top rim of a next-generation foot spa" src="../assets/images/blog/foot-spa/modular-capsule-chamber-structure.jpg"/>
+<img src="../assets/images/blog/foot-spa/modular-capsule-chamber-structure.webp" alt="Modular capsule chamber concept integrated into the top rim of a next-generation foot spa" width="1376" height="768" loading="lazy" decoding="async" />
 <div class="img-caption">Figure 7: Conceptual schematic of a dedicated hydrogen capsule chamber integrated into next-gen foot bath appliances for proprietary consumable retention.</div>
 <ul>
 <li><strong>Ritualistic Interaction</strong>: A push-to-eject micro-chamber integrated along the top rim. After filling the tub with warm water, the user inserts a solid-state hydrogen capsule into the chamber;</li>
@@ -547,7 +546,7 @@
 <p>For existing market inventory (requiring zero modifications to current hardware), we developed standardized, rapid-dissolving high-purity hydrogen tablets. A single tablet in 10 to 15 liters of warm water sustainably releases <strong>1200+ ppb</strong> of dissolved molecular hydrogen within 3 to 5 minutes, producing an eye-catching "hydrogen milk bath" effervescent texture.</p>
 <h3>5.3 Concept 3: Dual-Layer Herbal &amp; Hydrogen Hybrid Tablets</h3>
 <p>Recognizing the deep-rooted consumer affinity for traditional botanical care, our second-generation formulation utilizes <strong>dual-layer co-compression technology</strong>:</p>
-<img width="1376" height="768" alt="Dual-layer dual-color herbal and solid-state hydrogen composite tablet" src="../assets/images/blog/foot-spa/dual-layer-herbal-hydrogen-tablet.jpg"/>
+<img src="../assets/images/blog/foot-spa/dual-layer-herbal-hydrogen-tablet.webp" alt="Dual-layer dual-color herbal and solid-state hydrogen composite tablet" width="1376" height="768" loading="lazy" decoding="async" />
 <div class="img-caption">Figure 8: Dual-layer hybrid tablet: upper pure-white solid-state hydrogen layer paired with lower refined botanical extract layer for residue-free hydrotherapy.</div>
 <ul>
 <li><strong>Upper Layer (Pure White Hydrogen Storage Layer)</strong>: High-purity microcrystalline hydrogen substrate, dedicated to the sustained release of dissolved H₂;</li>
@@ -556,7 +555,7 @@
 <p>Both layers dissociate simultaneously: micro-bubbles churn above while subtle botanical hues and natural aromas disperse below—fulfilling traditional aroma preferences while eliminating mold, debris, and cleaning hassles.</p>
 <h3>5.4 Concept 4: 4-Tier Consumable Product Line Matrix</h3>
 <p>We advise appliance brands not to launch a single isolated SKU, but to deploy a structured consumable matrix across price points and demographics:</p>
-<img width="1840" height="1170" alt="Four-tier stepped consumable product line matrix for foot spa equipment brands" src="../assets/images/blog/foot-spa/consumables-4tier-matrix.png"/>
+<img src="../assets/images/blog/foot-spa/consumables-4tier-matrix.webp" alt="Four-tier stepped consumable product line matrix for foot spa equipment brands" width="1840" height="1170" loading="lazy" decoding="async" />
 <div class="img-caption">Figure 9: Four-tier consumable product line matrix spanning introductory pure tablets, hybrid botanicals, clinical sets, and emotional wellness bath bombs.</div>
 <ol>
 <li><strong>Minimalist Tech Line (In-Box Acquisition · Months 0–3)</strong>:
@@ -599,7 +598,7 @@
 <p>Consequently, MUQI Tech established its core doctrine: <strong>MUQI never competes with appliance brands for consumer traffic; we serve as the unshakeable "Materials Foundation and Quality Hub" behind our brand partners.</strong></p>
 <h3>6.2 15-Year R&amp;D Foundation and Patent Portfolio</h3>
 <p>Established in 2011, MUQI Tech has dedicated over 15 years to functional mineral ceramics and solid-state hydrogen technologies:</p>
-<img width="1200" height="484" alt="MUQI Technology advanced solid-state hydrogen R&amp;D laboratory" src="../assets/images/blog/foot-spa/muqi-rnd-solid-hydrogen-lab.jpg"/>
+<img src="../assets/images/blog/foot-spa/muqi-rnd-solid-hydrogen-lab.webp" alt="MUQI Technology advanced solid-state hydrogen R&amp;D laboratory" width="1200" height="484" loading="lazy" decoding="async" />
 <div class="img-caption">Figure 10: State-of-the-art solid-state hydrogen research laboratory at MUQI Tech headquarters in Zibo, China.</div>
 <ul>
 <li><strong>National Research Facilities</strong>: Home to China's first dedicated solid-state hydrogen materials research facility, backed by <strong>37 authorized national patents</strong>;</li>
@@ -609,7 +608,7 @@
 </ul>
 <h3>6.3 Tripartite Value Allocation &amp; Economic Model</h3>
 <p>The business model is straightforward: <strong>"Hardware serves as the user gateway; consumables deliver continuous cash flow."</strong></p>
-<img width="1840" height="1152" alt="Tripartite value chain allocation diagram between appliance brands and MUQI supply chain" src="../assets/images/blog/foot-spa/tripartite-value-allocation.png"/>
+<img src="../assets/images/blog/foot-spa/tripartite-value-allocation.webp" alt="Tripartite value chain allocation diagram between appliance brands and MUQI supply chain" width="1840" height="1152" loading="lazy" decoding="async" />
 <div class="img-caption">Figure 11: Value chain architecture: appliance brands command marketing and retail touchpoints, while MUQI anchors materials science and sterile production.</div>
 <div class="table-container">
 <div style="overflow-x:auto;-webkit-overflow-scrolling:touch;margin:24px 0"><table>
@@ -760,7 +759,7 @@
 <h3 style="font-size:18px; font-weight:700; color:#0f172a; margin:0 0 6px;">Share on WeChat</h3>
 <p style="font-size:13px; color:#64748b; margin:0 0 18px; line-height:1.5;">Scan this QR code with WeChat to read &amp; share on mobile with friends or Moments.</p>
 <div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:12px; padding:16px; display:inline-block; margin-bottom:18px;">
-<img alt="WeChat QR Code" height="180" src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&amp;data=https://www.emuqi.com/blog/solid-state-hydrogen-foot-spa-consumables-en.html" style="display:block; border-radius:6px;" width="180"/>
+<img src="/assets/images/qr/emuqi-com-blog-solid-state-hydrogen-foot-spa-consumables-en.png" alt="WeChat QR Code" width="180" height="180" loading="lazy" decoding="async" style="display:block; border-radius:6px;" />
 </div>
 <div style="display:flex; gap:10px;">
 <button onclick="mqCopyEnArticleLink('https://www.emuqi.com/blog/solid-state-hydrogen-foot-spa-consumables-en.html')" style="flex:1; padding:10px; border-radius:8px; background:#0f172a; color:#ffffff; font-size:13px; font-weight:600; border:none; cursor:pointer; transition:background 0.2s;" type="button">Copy Link</button>
@@ -873,7 +872,7 @@ function mqShareToEnXhs(title, url) {
 <footer style="background:#0a1628;margin-top:0">
 <div class="site-footer-grid">
 <div>
-<div style="font-size:22px;font-weight:700;color:#f0ece4;margin-bottom:12px;display:flex;align-items:center;gap:12px"><img alt="MUQI Tech logo" height="38" src="/assets/images/logo.jpg" style="height:38px;width:auto;border-radius:4px" width="45"/> MQ <span style="color:#f47b20">·</span> TECH</div>
+<div style="font-size:22px;font-weight:700;color:#f0ece4;margin-bottom:12px;display:flex;align-items:center;gap:12px"><img src="/assets/images/logo.jpg" alt="MUQI Tech logo" width="45" height="38" loading="lazy" decoding="async" style="height:38px;width:auto;border-radius:4px" /> MQ <span style="color:#f47b20">·</span> TECH</div>
 <p style="font-size:14px;color:#94a3b8;line-height:1.7">Leading manufacturer of functional mineral ceramic water media and solid-state hydrogen products for health and eco applications worldwide.</p>
 <div style="display:flex;gap:12px;margin-top:20px">
 <a href="https://x.com/MARTINPARK111" style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:8px;border:1px solid rgba(255,255,255,0.08);font-size:14px;color:#94a3b8;text-decoration:none" target="_blank" rel="noopener noreferrer">X</a>

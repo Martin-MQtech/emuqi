@@ -161,14 +161,13 @@
   ]
 }
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/fonts.css?v=20261129">
 <style>
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
 body { font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #f5f6f8; color: #1a1a2e; }
 
 /* ═══ HERO ═══ */
-.hero { background: linear-gradient(135deg,rgba(10,22,40,0.72) 0%,rgba(26,58,110,0.55) 50%,rgba(10,22,40,0.65) 100%),url('../assets/images/blog/covers/uk-hydrogen-mask.png') center/cover no-repeat; padding: 160px 40px 100px; text-align: center; }
+.hero { background: linear-gradient(135deg,rgba(10,22,40,0.72) 0%,rgba(26,58,110,0.55) 50%,rgba(10,22,40,0.65) 100%),url('../assets/images/blog/covers/uk-hydrogen-mask-w1600.webp') center/cover no-repeat; padding: 160px 40px 100px; text-align: center; }
 .hero h1 { font-size: 44px; font-weight: 600; color: #f0ece4; letter-spacing: -0.5px; line-height: 1.15; margin-bottom: 16px; }
 .hero .meta { color: rgba(240,236,228,0.5); font-size: 14px; margin-bottom: 24px; }
 .hero .meta span { color: #f47b20; }
@@ -220,8 +219,7 @@ body { font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sa
   .nav-l a { font-size: 13px; }
 }
 </style>
-<link rel="stylesheet" href="../style.css?v=20261128">
-
+<link rel="stylesheet" href="../style.css?v=20261129b">
 
 <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/favicon-32.png">
@@ -270,7 +268,7 @@ body { font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sa
 }
 
 </style>
-<link rel="preload" as="image" href="/assets/images/hero-bg.png" fetchpriority="high">
+<link rel="preload" as="image" href="../assets/images/blog/covers/uk-hydrogen-mask-w1600.webp" type="image/webp" fetchpriority="high">
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to content</a>
@@ -350,7 +348,7 @@ body { font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sa
       <p><strong>Case Study: FIT MY SKIN</strong> — A UK-based skincare brand that partnered with MUQI Technology to develop a hydrogen face mask device. The product delivers hydrogen-rich mist to neutralize free radicals, reduce inflammation, and promote skin rejuvenation.</p>
     </div>
 
-    <img width="2464" height="1284" src="../assets/images/blog/covers/uk-hydrogen-mask.png" alt="UK hydrogen face mask">
+    <img src="../assets/images/blog/covers/uk-hydrogen-mask.webp" alt="UK hydrogen face mask" width="2464" height="1284" decoding="async" fetchpriority="high">
 
     <p>This hydrogen face mask is a skincare device designed to deliver hydrogen-rich water or molecules to the skin through a mist or steam. The technology helps neutralize free radicals, reduce inflammation, and promote skin rejuvenation — becoming increasingly popular in the UK and European markets.</p>
 
@@ -444,7 +442,7 @@ body { font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sa
     <h3 style="font-size:18px; font-weight:700; color:#0f172a; margin:0 0 6px;">Share on WeChat</h3>
     <p style="font-size:13px; color:#64748b; margin:0 0 18px; line-height:1.5;">Scan this QR code with WeChat to read & share on mobile with friends or Moments.</p>
     <div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:12px; padding:16px; display:inline-block; margin-bottom:18px;">
-      <img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=https://www.emuqi.com/blog/uk-hydrogen-mask.html" alt="WeChat QR Code" width="180" height="180" style="display:block; border-radius:6px;">
+      <img src="/assets/images/qr/emuqi-com-blog-uk-hydrogen-mask.png" alt="WeChat QR Code" width="180" height="180" loading="lazy" decoding="async" style="display:block; border-radius:6px;">
     </div>
     <div style="display:flex; gap:10px;">
       <button type="button" onclick="mqCopyEnArticleLink('https://www.emuqi.com/blog/uk-hydrogen-mask.html')" style="flex:1; padding:10px; border-radius:8px; background:#0f172a; color:#ffffff; font-size:13px; font-weight:600; border:none; cursor:pointer; transition:background 0.2s;">Copy Link</button>
@@ -554,7 +552,7 @@ function mqShareToEnXhs(title, url) {
 <footer style="background:#0a1628;margin-top:80px">
   <div class="site-footer-grid">
     <div>
-      <div style="font-size:18px;font-weight:700;color:#f0ece4;margin-bottom:12px;display:flex;align-items:center;gap:12px"><img src="../assets/images/logo.jpg" alt="MUQI Tech logo" height="38" style="border-radius:4px" width="45"> MQ <span style='color:#f47b20'>·</span> TECH</div>
+      <div style="font-size:18px;font-weight:700;color:#f0ece4;margin-bottom:12px;display:flex;align-items:center;gap:12px"><img src="../assets/images/logo.jpg" alt="MUQI Tech logo" width="45" height="38" loading="lazy" decoding="async" style="border-radius:4px"> MQ <span style='color:#f47b20'>·</span> TECH</div>
       <p style="font-size:14px;color:#94a3b8;line-height:1.7">Leading manufacturer of functional mineral ceramic water media and solid-state hydrogen products for health and eco applications worldwide.</p>
       <div style="display:flex;gap:12px;margin-top:20px">
         <a href="https://x.com/MARTINPARK111" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:8px;border:1px solid rgba(255,255,255,0.08);font-size:14px;color:#94a3b8;text-decoration:none">X</a>
