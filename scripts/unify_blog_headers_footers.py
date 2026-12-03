@@ -9,6 +9,33 @@ import os
 import glob
 import re
 
+def _alternate_href(content, lang):
+    """Return the href of a rel=alternate hreflang=<lang> link, or None.
+
+    The language switcher must mirror the page's own hreflang declaration so the
+    visible link and the machine-readable alternate never disagree (the site
+    audit flags both sides when they diverge)."""
+    for tag in re.findall(r'<link\b[^>]*>', content, re.I):
+        if not re.search(r'rel=["\']alternate["\']', tag, re.I):
+            continue
+        m = re.search(r'hreflang=["\']' + re.escape(lang) + r'["\']', tag, re.I)
+        if not m:
+            continue
+        h = re.search(r'href=["\']([^"\']+)["\']', tag, re.I)
+        if h:
+            return h.group(1)
+    return None
+
+
+def _is_real_page(path):
+    """True only for a genuine article page (not a meta-refresh redirect stub)."""
+    if not os.path.exists(path):
+        return False
+    with open(path, 'r', encoding='utf-8', errors='ignore') as f:
+        head = f.read(4000)
+    return 'http-equiv="refresh"' not in head and "http-equiv='refresh'" not in head
+
+
 def unify_blogs():
     script_dir = os.path.dirname(os.path.abspath(__file__))
     base_dir = os.path.abspath(os.path.join(script_dir, '..'))
@@ -43,10 +70,17 @@ def unify_blogs():
         content = re.sub(r'href=[\"\']\./?[\"\']', 'href=\"/zh/\"', content)
         content = content.replace('https://www.instagram.com/', 'https://www.linkedin.com/company/72043164')
 
-        # Matching English URL
-        en_target = f'/blog/{slug}-en.html'
-        if not os.path.exists(os.path.join(en_blog_dir, f'{slug}-en.html')):
-            en_target = '/blog/index.html'
+        # Matching English URL: trust the page's own hreflang alternate first,
+        # then fall back to legacy slug conventions (blog/<slug>.html for the
+        # pre-2025 EN articles, blog/<slug>-en.html for the newer ones).
+        en_target = _alternate_href(content, 'en')
+        if not en_target:
+            if _is_real_page(os.path.join(en_blog_dir, f'{slug}-en.html')):
+                en_target = f'/blog/{slug}-en.html'
+            elif _is_real_page(os.path.join(en_blog_dir, f'{slug}.html')):
+                en_target = f'/blog/{slug}.html'
+            else:
+                en_target = '/blog/index.html'
 
         curr_header = tpl_header_zh.replace('{EN_URL}', en_target)
 
@@ -65,9 +99,12 @@ def unify_blogs():
         with open(filepath, 'r', encoding='utf-8') as f:
             content = f.read()
 
-        zh_target = f'/zh/blog/{slug}.html'
-        if not os.path.exists(os.path.join(zh_blog_dir, f'{slug}.html')):
-            zh_target = '/zh/blog/index.html'
+        zh_target = _alternate_href(content, 'zh-cn') or _alternate_href(content, 'zh')
+        if not zh_target:
+            if _is_real_page(os.path.join(zh_blog_dir, f'{slug}.html')):
+                zh_target = f'/zh/blog/{slug}.html'
+            else:
+                zh_target = '/zh/blog/index.html'
 
         content = re.sub(r'href=[\"\']\./?[\"\']', 'href=\"/\"', content)
         content = content.replace('https://www.instagram.com/', 'https://www.linkedin.com/company/72043164')
