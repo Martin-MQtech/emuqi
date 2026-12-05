@@ -3,8 +3,14 @@
 MUQI Tech (emuqi.com) Blog Header & Footer Unification Script
 Ensures all Chinese (zh/blog/*.html) and English (blog/*-en.html) blog posts
 strictly conform to the canonical silver metallic gradient Header and 5-column navy Footer.
+
+Usage
+-----
+    python3 scripts/unify_blog_headers_footers.py           # 把每页 header/footer 换成当前模板
+    python3 scripts/unify_blog_headers_footers.py --check   # 干跑：有任何页会被改写则退出码 1（CI 门禁）
 """
 
+import argparse
 import os
 import glob
 import re
@@ -36,7 +42,24 @@ def _is_real_page(path):
     return 'http-equiv="refresh"' not in head and "http-equiv='refresh'" not in head
 
 
-def unify_blogs():
+def _ensure_chrome(content, header_html, footer_html):
+    """历史残页补齐：缺 <header> 时在 skip-link 之后插入 canonical 版，顺带清掉 <body> 顶部游离的语言胶囊
+    （canonical header 自带语言切换，游离的那颗会与之重复）；缺 <footer> 时补在 </body> 前。"""
+    if not re.search(r'<header.*?</header>', content, re.DOTALL):
+        m = re.search(r'(<body[^>]*>)\s*(?:<a[^>]*class="lang-pill-opt"[^>]*>.*?</a>\s*)?(<a[^>]*class="skip-link"[^>]*>.*?</a>)?\s*', content, re.S | re.I)
+        if m:
+            before_body = content[:m.start()]
+            content = before_body + m.group(1) + '\n' + (m.group(2) or '') + '\n\n' + header_html + '\n' + content[m.end():]
+            if not content.startswith(before_body):  # <body> 之前的整个 <head> 一个字都不能少
+                raise SystemExit(f'<head> would be truncated while inserting header; aborted')
+    if not re.search(r'<footer.*?</footer>', content, re.DOTALL):
+        m = re.search(r'</body>', content, re.I)
+        if m:
+            content = content[:m.start()] + '\n' + footer_html + '\n' + content[m.start():]
+    return content
+
+
+def unify_blogs(check=False):
     script_dir = os.path.dirname(os.path.abspath(__file__))
     base_dir = os.path.abspath(os.path.join(script_dir, '..'))
     zh_blog_dir = os.path.join(base_dir, 'zh', 'blog')
@@ -54,6 +77,22 @@ def unify_blogs():
     with open(os.path.join(base_dir, 'templates', 'canonical_footer_en.html'), 'r', encoding='utf-8') as f:
         tpl_footer_en = f.read()
 
+    # 模板文件以换行结尾，而正则只吞到 </header>/</footer>：不 rstrip 的话每跑一次都会多出一个空行，
+    # 脚本永远不幂等，--check 门禁也就永远红。
+    tpl_header_zh = tpl_header_zh.rstrip('\n')
+    tpl_footer_zh = tpl_footer_zh.rstrip('\n')
+    tpl_header_en = tpl_header_en.rstrip('\n')
+    tpl_footer_en = tpl_footer_en.rstrip('\n')
+
+    stale = []
+
+    def save(filepath, original, content):
+        if content != original:
+            stale.append(os.path.basename(filepath))
+            if not check:
+                with open(filepath, 'w', encoding='utf-8') as f:
+                    f.write(content)
+
     # 1. Process Chinese Blog Articles
     zh_files = glob.glob(os.path.join(zh_blog_dir, '*.html'))
     for filepath in zh_files:
@@ -62,7 +101,8 @@ def unify_blogs():
             continue
         slug = fname[:-5]
         with open(filepath, 'r', encoding='utf-8') as f:
-            content = f.read()
+            original = f.read()
+        content = original
 
         # Fix legacy path deviations (idempotent: skip links that already carry the /zh/blog/ prefix)
         content = re.sub(r'(?<!/zh/blog)/hydrogen-infused-membrane-dressings-womens-health\.html', '/zh/blog/hydrogen-infused-membrane-dressings-womens-health.html', content)
@@ -85,11 +125,11 @@ def unify_blogs():
         curr_header = tpl_header_zh.replace('{EN_URL}', en_target)
 
         # Surgical Header & Footer Replacement
+        content = _ensure_chrome(content, curr_header, tpl_footer_zh)
         content = re.sub(r'<header.*?</header>', curr_header, content, flags=re.DOTALL)
         content = re.sub(r'<footer.*?</footer>', tpl_footer_zh, content, flags=re.DOTALL)
 
-        with open(filepath, 'w', encoding='utf-8') as f:
-            f.write(content)
+        save(filepath, original, content)
 
     # 2. Process English Blog Articles
     en_files = glob.glob(os.path.join(en_blog_dir, '*-en.html'))
@@ -97,7 +137,8 @@ def unify_blogs():
         fname = os.path.basename(filepath)
         slug = fname[:-8]
         with open(filepath, 'r', encoding='utf-8') as f:
-            content = f.read()
+            original = f.read()
+        content = original
 
         zh_target = _alternate_href(content, 'zh-cn') or _alternate_href(content, 'zh')
         if not zh_target:
@@ -111,13 +152,23 @@ def unify_blogs():
 
         curr_header = tpl_header_en.replace('{ZH_URL}', zh_target)
 
+        content = _ensure_chrome(content, curr_header, tpl_footer_en)
         content = re.sub(r'<header.*?</header>', curr_header, content, flags=re.DOTALL)
         content = re.sub(r'<footer.*?</footer>', tpl_footer_en, content, flags=re.DOTALL)
 
-        with open(filepath, 'w', encoding='utf-8') as f:
-            f.write(content)
+        save(filepath, original, content)
+
+    if check:
+        for name in stale:
+            print(f'STALE {name}')
+        print(f'\nCheck mode: {len(stale)} page(s) would change.')
+        return 1 if stale else 0
 
     print("✅ All blog headers and footers synchronized with canonical templates.")
+    return 0
 
 if __name__ == '__main__':
-    unify_blogs()
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument('--check', action='store_true', help='只体检不改盘，有任何页会被改写则退出码 1')
+    args = ap.parse_args()
+    raise SystemExit(unify_blogs(check=args.check))

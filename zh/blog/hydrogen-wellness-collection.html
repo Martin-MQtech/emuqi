@@ -667,42 +667,6 @@
     }
     .cta-btn-secondary:hover { background: rgba(255,255,255,0.2); }
 
-    /* Social Share */
-    .social-share-wrap {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      flex-wrap: wrap;
-      margin: 40px 0;
-      padding: 22px 0;
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-    }
-    .social-share-label {
-      font-size: 14px;
-      font-weight: 700;
-      color: #0f172a;
-      margin-right: 6px;
-    }
-    .share-pill {
-      display: inline-flex;
-      align-items: center;
-      padding: 7px 16px;
-      border-radius: 20px;
-      background: var(--bg-light);
-      color: #334155;
-      text-decoration: none;
-      font-size: 13px;
-      font-weight: 600;
-      border: 1px solid var(--border);
-      transition: all 0.2s;
-    }
-    .share-pill:hover {
-      background: #0f172a;
-      color: #ffffff;
-      border-color: #0f172a;
-    }
-
     /* Tags Cloud */
     .tags-section {
       margin-top: 32px;
@@ -1073,7 +1037,7 @@
   <!-- 国内主流媒体 -->
   <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:12px;">
     <span class="social-share-label" style="font-size:14px; font-weight:700; color:#0f172a; margin-right:4px;">分享本文到：</span>
-    
+
     <!-- 微信 (扫码卡片) -->
     <button type="button" onclick="mqOpenWechatShareModal()" class="share-pill-btn share-pill-wechat" style="cursor:pointer; display:inline-flex; align-items:center; gap:6px; padding:7px 16px; border-radius:20px; background:#07c160; color:#ffffff; font-size:13px; font-weight:600; border:none; transition:all 0.2s; box-shadow:0 2px 6px rgba(7,193,96,0.25);" onmouseover="this.style.opacity='0.9';this.style.transform='translateY(-1px)'" onmouseout="this.style.opacity='1';this.style.transform='translateY(0)'">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 3C4.36 3 1 5.91 1 9.5c0 2.05 1.1 3.88 2.81 5.09-.13.63-.48 2.29-.55 2.65-.09.43.16.42.33.31.25-.16 2.37-1.57 2.76-1.84.67.19 1.4.29 2.15.29.35 0 .69-.02 1.03-.07-.2-.61-.31-1.26-.31-1.93 0-3.87 3.8-7 8.5-7 .35 0 .69.02 1.03.07C18.06 6.06 13.68 3 8.5 3zm-2.25 4a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zm5 0a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM16 11c-3.87 0-7 2.69-7 6 0 1.76.88 3.33 2.27 4.41-.1.49-.38 1.77-.44 2.05-.07.33.12.33.26.24.2-.13 1.86-1.22 2.17-1.43.52.15 1.09.23 1.74.23 3.87 0 7-2.69 7-6s-3.13-6-7-6zm-2 3.5a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm4 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg>
@@ -1117,91 +1081,101 @@
 </div>
 
 <!-- 微信分享扫码弹出层模态框 (WeChat Modal) -->
-<div id="mq-wechat-modal" onclick="if(event.target===this) mqCloseWechatShareModal()" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(10,22,40,0.65); backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px); z-index:99999; align-items:center; justify-content:center; padding:20px; box-sizing:border-box;">
-<div style="background:#ffffff; border-radius:16px; padding:32px 28px; max-width:360px; width:100%; text-align:center; box-shadow:0 25px 50px -12px rgba(0,0,0,0.25); position:relative;">
-<button onclick="mqCloseWechatShareModal()" onmouseout="this.style.background='#f1f5f9';this.style.color='#64748b'" onmouseover="this.style.background='#e2e8f0';this.style.color='#0f172a'" style="position:absolute; top:14px; right:14px; width:30px; height:30px; border-radius:50%; background:#f1f5f9; border:none; cursor:pointer; font-size:18px; line-height:30px; color:#64748b; transition:all 0.2s;" type="button">✕</button>
-<div style="display:inline-flex; align-items:center; justify-content:center; width:48px; height:48px; border-radius:50%; background:rgba(7,193,96,0.12); color:#07c160; margin-bottom:12px;">
-<svg fill="currentColor" height="28" viewbox="0 0 24 24" width="28"><path d="M8.5 3C4.36 3 1 5.91 1 9.5c0 2.05 1.1 3.88 2.81 5.09-.13.63-.48 2.29-.55 2.65-.09.43.16.42.33.31.25-.16 2.37-1.57 2.76-1.84.67.19 1.4.29 2.15.29.35 0 .69-.02 1.03-.07-.2-.61-.31-1.26-.31-1.93 0-3.87 3.8-7 8.5-7 .35 0 .69.02 1.03.07C18.06 6.06 13.68 3 8.5 3zm-2.25 4a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zm5 0a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM16 11c-3.87 0-7 2.69-7 6 0 1.76.88 3.33 2.27 4.41-.1.49-.38 1.77-.44 2.05-.07.33.12.33.26.24.2-.13 1.86-1.22 2.17-1.43.52.15 1.09.23 1.74.23 3.87 0 7-2.69 7-6s-3.13-6-7-6zm-2 3.5a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm4 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"></path></svg>
+<div id="mq-wechat-modal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(10,22,40,0.65); backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px); z-index:99999; align-items:center; justify-content:center; padding:20px; box-sizing:border-box;" onclick="if(event.target===this) mqCloseWechatShareModal()">
+  <div style="background:#ffffff; border-radius:16px; padding:32px 28px; max-width:360px; width:100%; text-align:center; box-shadow:0 25px 50px -12px rgba(0,0,0,0.25); position:relative;">
+    <button type="button" onclick="mqCloseWechatShareModal()" style="position:absolute; top:14px; right:14px; width:30px; height:30px; border-radius:50%; background:#f1f5f9; border:none; cursor:pointer; font-size:18px; line-height:30px; color:#64748b; transition:all 0.2s;" onmouseover="this.style.background='#e2e8f0';this.style.color='#0f172a'" onmouseout="this.style.background='#f1f5f9';this.style.color='#64748b'">✕</button>
+    <div style="display:inline-flex; align-items:center; justify-content:center; width:48px; height:48px; border-radius:50%; background:rgba(7,193,96,0.12); color:#07c160; margin-bottom:12px;">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 3C4.36 3 1 5.91 1 9.5c0 2.05 1.1 3.88 2.81 5.09-.13.63-.48 2.29-.55 2.65-.09.43.16.42.33.31.25-.16 2.37-1.57 2.76-1.84.67.19 1.4.29 2.15.29.35 0 .69-.02 1.03-.07-.2-.61-.31-1.26-.31-1.93 0-3.87 3.8-7 8.5-7 .35 0 .69.02 1.03.07C18.06 6.06 13.68 3 8.5 3zm-2.25 4a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zm5 0a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM16 11c-3.87 0-7 2.69-7 6 0 1.76.88 3.33 2.27 4.41-.1.49-.38 1.77-.44 2.05-.07.33.12.33.26.24.2-.13 1.86-1.22 2.17-1.43.52.15 1.09.23 1.74.23 3.87 0 7-2.69 7-6s-3.13-6-7-6zm-2 3.5a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm4 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg>
+    </div>
+    <h3 style="font-size:18px; font-weight:700; color:#0f172a; margin:0 0 6px;">微信扫一扫分享</h3>
+    <p style="font-size:13px; color:#64748b; margin:0 0 18px; line-height:1.5;">用微信「扫一扫」即可在手机端浏览，并可点击右上角分享给好友或朋友圈</p>
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:12px; padding:16px; display:inline-block; margin-bottom:18px;">
+      <img id="mq-wechat-qrcode" src="/assets/images/qr/emuqi-com-zh-blog-hydrogen-wellness-collection.png" alt="微信扫码分享" width="180" height="180" loading="lazy" decoding="async" style="display:block; border-radius:6px;">
+    </div>
+    <div style="display:flex; gap:10px;">
+      <button type="button" onclick="mqCopyArticleLink('氢健康产品组合：木齐科技八款日常氢健康好物', 'https://www.emuqi.com/zh/blog/hydrogen-wellness-collection.html')" style="flex:1; padding:10px; border-radius:8px; background:#0f172a; color:#ffffff; font-size:13px; font-weight:600; border:none; cursor:pointer; transition:background 0.2s;">复制文章链接</button>
+      <button type="button" onclick="mqCloseWechatShareModal()" style="padding:10px 18px; border-radius:8px; background:#f1f5f9; color:#475569; font-size:13px; font-weight:600; border:1px solid #cbd5e1; cursor:pointer;">关闭</button>
+    </div>
+  </div>
 </div>
-<h3 style="font-size:18px; font-weight:700; color:#0f172a; margin:0 0 6px;">微信扫一扫分享</h3>
-<p style="font-size:13px; color:#64748b; margin:0 0 18px; line-height:1.5;">用微信「扫一扫」即可在手机端浏览，并可点击右上角分享给好友或朋友圈</p>
-<div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:12px; padding:16px; display:inline-block; margin-bottom:18px;">
-<img src="/assets/images/qr/emuqi-com-zh-blog-hydrogen-wellness-collection.png" alt="微信扫码分享" width="180" height="180" loading="lazy" decoding="async" id="mq-wechat-qrcode" style="display:block; border-radius:6px;" />
-</div>
-<div style="display:flex; gap:10px;">
-<button onclick="mqCopyArticleLink('氢健康产品组合：木齐科技八款日常氢健康好物', 'https://www.emuqi.com/zh/blog/hydrogen-wellness-collection.html')" style="flex:1; padding:10px; border-radius:8px; background:#0f172a; color:#ffffff; font-size:13px; font-weight:600; border:none; cursor:pointer; transition:background 0.2s;" type="button">复制文章链接</button>
-<button onclick="mqCloseWechatShareModal()" style="padding:10px 18px; border-radius:8px; background:#f1f5f9; color:#475569; font-size:13px; font-weight:600; border:1px solid #cbd5e1; cursor:pointer;" type="button">关闭</button>
-</div>
-</div>
-</div><!-- 浮动操作提示消息 (Toast) -->
+
+<!-- 浮动操作提示消息 (Toast) -->
 <div id="mq-share-toast" style="display:none; position:fixed; bottom:32px; left:50%; transform:translateX(-50%); background:rgba(15,23,42,0.92); color:#ffffff; padding:12px 24px; border-radius:30px; font-size:13.5px; font-weight:600; box-shadow:0 10px 25px rgba(0,0,0,0.25); backdrop-filter:blur(8px); z-index:999999; align-items:center; gap:8px;">
-<span id="mq-toast-icon">✓</span>
-<span id="mq-toast-text">已复制到剪贴板</span>
+  <span id="mq-toast-icon">✓</span>
+  <span id="mq-toast-text">已复制到剪贴板</span>
 </div>
+
 <script>
 function mqShowToast(text, icon) {
   var toast = document.getElementById('mq-share-toast');
   var txt = document.getElementById('mq-toast-text');
   var ico = document.getElementById('mq-toast-icon');
-  if (!toast) return;
+  if(!toast) return;
   txt.innerText = text;
-  ico.innerText = icon || '\u2713';
+  ico.innerText = icon || '✓';
   toast.style.display = 'inline-flex';
   clearTimeout(window._mqToastTimer);
-  window._mqToastTimer = setTimeout(function () { toast.style.display = 'none'; }, 2400);
+  window._mqToastTimer = setTimeout(function() {
+    toast.style.display = 'none';
+  }, 3200);
 }
+
 function mqCopyArticleLink(title, url) {
-  var payload = title ? (title + '\n' + url) : url;
+  var targetUrl = url || window.location.href;
+  mqFallbackCopy(targetUrl, '文章链接已成功复制，可前往任意社交平台粘贴分享！');
+}
+
+function mqFallbackCopy(text, msg) {
   if (navigator.clipboard && window.isSecureContext) {
-    navigator.clipboard.writeText(payload).then(function () {
-      mqShowToast('已复制链接，可直接粘贴分享', '\u2713');
-    }).catch(function () { mqFallbackCopy(payload); });
+    navigator.clipboard.writeText(text).then(function() {
+      mqShowToast(msg || '已成功复制到剪贴板！', '✓');
+    }).catch(function() {
+      mqExecCopy(text, msg);
+    });
   } else {
-    mqFallbackCopy(payload);
+    mqExecCopy(text, msg);
   }
 }
-function mqFallbackCopy(text) {
-  var ta = document.createElement('textarea');
-  ta.value = text;
-  ta.style.position = 'fixed';
-  ta.style.opacity = '0';
-  document.body.appendChild(ta);
-  ta.select();
-  try { document.execCommand('copy'); mqShowToast('已复制到剪贴板', '\u2713'); }
-  catch (e) { mqShowToast('请手动复制地址栏链接', '\u2139'); }
-  document.body.removeChild(ta);
+
+function mqExecCopy(text, msg) {
+  var textArea = document.createElement("textarea");
+  textArea.value = text;
+  textArea.style.position = "fixed";
+  textArea.style.left = "-999999px";
+  document.body.appendChild(textArea);
+  textArea.focus();
+  textArea.select();
+  try {
+    document.execCommand('copy');
+    mqShowToast(msg || '已成功复制到剪贴板！', '✓');
+  } catch (err) {
+    prompt('请长按复制链接：', text);
+  }
+  document.body.removeChild(textArea);
 }
+
 function mqOpenWechatShareModal() {
-  var m = document.getElementById('mq-wechat-modal');
-  if (m) { m.style.display = 'flex'; document.body.style.overflow = 'hidden'; }
+  var modal = document.getElementById('mq-wechat-modal');
+  if(modal) modal.style.display = 'flex';
 }
+
 function mqCloseWechatShareModal() {
-  var m = document.getElementById('mq-wechat-modal');
-  if (m) { m.style.display = 'none'; document.body.style.overflow = ''; }
+  var modal = document.getElementById('mq-wechat-modal');
+  if(modal) modal.style.display = 'none';
 }
+
 function mqShareToXhs(title, url) {
-  var payload = title + '\n' + url;
-  if (navigator.clipboard && window.isSecureContext) {
-    navigator.clipboard.writeText(payload).then(function () {
-      mqShowToast('标题与链接已复制，可粘贴到小红书', '\u2713');
-    }).catch(function () { mqFallbackCopy(payload); });
-  } else {
-    mqFallbackCopy(payload);
-  }
+  var shareText = '【' + title + '】' + (url || window.location.href) + ' （来自木齐科技官方博客）';
+  mqFallbackCopy(shareText, '✨ 已复制文章标题与链接！打开小红书 App 即可在发笔记或私聊时快速粘贴');
 }
+
 function mqShareToBilibili(title, url) {
-  var payload = title + ' ' + url;
-  if (navigator.clipboard && window.isSecureContext) {
-    navigator.clipboard.writeText(payload).then(function () {
-      mqShowToast('标题与链接已复制，可粘贴到 B 站动态', '\u2713');
-    }).catch(function () { mqFallbackCopy(payload); });
-  } else {
-    mqFallbackCopy(payload);
-  }
+  var shareText = '【' + title + '】' + (url || window.location.href);
+  mqFallbackCopy(shareText, '📺 已复制文案！正在为您前往 Bilibili 动态发布页面...');
+  setTimeout(function() {
+    window.open('https://t.bilibili.com/', '_blank');
+  }, 1000);
 }
-document.addEventListener('keydown', function (e) {
-  if (e.key === 'Escape') mqCloseWechatShareModal();
-});
 </script></main>
 <footer style="background:#0a1628;margin-top:0">
   <div class="site-footer-grid">

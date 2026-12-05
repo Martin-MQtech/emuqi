@@ -1,43 +1,31 @@
+#!/usr/bin/env python3
+"""blog/ 目录分享条注入：整段对齐 templates/canonical_social_share_{en,zh}.html。
+
+用法
+----
+    python3 scripts/inject_en_share_bars.py           # 把每页分享组件整段换成当前模板
+    python3 scripts/inject_en_share_bars.py --check   # 干跑：有任何页会被改写则退出码 1（CI 门禁）
+
+页面已有可识别的分享组件（各代遗留版本皆可）时走 share_region.refresh_page 整段替换；
+没有时才落到 replace_or_insert_en 的历史版式分支插入。
+"""
+import argparse
 import glob
 import os
 import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from make_qr import url_to_name  # noqa: E402  二维码文件名公式的唯一出处
+from share_region import (  # noqa: E402
+    page_lang, refresh_page, render_share_block, strip_stray_share_css)
 
+BASE_URL = 'https://www.emuqi.com/blog/'
 
-def qr_src(url):
-    """页面 URL -> 站内自托管二维码路径（不再走 api.qrserver.com）。"""
-    return '/assets/images/qr/' + url_to_name(url)
-
-
-def fill_share(tpl_share, url, title):
-    return (tpl_share.replace('{PAGE_URL}', url)
-                     .replace('{PAGE_TITLE}', title)
-                     .replace('{QR_IMAGE}', qr_src(url)))
-
-
-def clean_title(title):
-    t = re.sub(r'<[^>]+>', '', title).strip()
-    t = t.split('|')[0].split('·')[0].split(' - ')[0].strip()
-    return t.replace('"', '&quot;').replace("'", "\\'")
-
-def get_share_block_en(tpl_share, fname, content):
-    m_h1 = re.search(r'<h1[^>]*>(.*?)</h1>', content, re.DOTALL)
-    if m_h1:
-        title = clean_title(m_h1.group(1))
-    else:
-        m_t = re.search(r'<title>(.*?)</title>', content)
-        title = clean_title(m_t.group(1)) if m_t else fname[:-5]
-    
-    url = f"https://www.emuqi.com/blog/{fname}"
-    return fill_share(tpl_share, url, title)
 
 def replace_or_insert_en(content, share_block):
-    # If already has canonical English share modal, replace it
+    """页面没有可识别的分享组件时的历史版式处理（保持原有行为）。"""
+    # Case 0: canonical 块但排布特殊（refresh_page 识别不了）——只认带注释标记的完整块
     if 'mqOpenEnWechatModal' in content:
-        # Replace existing canonical block
         m = re.search(r'<!-- Canonical English Social Share Bar -->.*?<!-- English Toast -->\s*<div id="mq-en-share-toast".*?</script>', content, re.DOTALL)
         if m:
             return content[:m.start()] + share_block + content[m.end():], 'replaced canonical English share bar'
@@ -125,20 +113,14 @@ def replace_or_insert_en(content, share_block):
 
     return content, 'no change'
 
-def run():
-    script_dir = os.path.dirname(os.path.abspath(__file__))
-    base_dir = os.path.abspath(os.path.join(script_dir, '..'))
+
+def run(check=False):
+    base_dir = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
     blog_dir = os.path.join(base_dir, 'blog')
 
-    with open(os.path.join(base_dir, 'templates', 'canonical_social_share_en.html'), 'r', encoding='utf-8') as f:
-        tpl_share_en = f.read()
-
-    with open(os.path.join(base_dir, 'templates', 'canonical_social_share_zh.html'), 'r', encoding='utf-8') as f:
-        tpl_share_zh = f.read()
-
     files = glob.glob(os.path.join(blog_dir, '*.html'))
-    en_count = 0
-    zh_count = 0
+    counts = {'EN': 0, 'ZH': 0}
+    stale = []
 
     for f in sorted(files):
         if f.endswith('index.html'):
@@ -150,40 +132,45 @@ def run():
         if 'http-equiv="refresh"' in c or 'window.location.replace' in c:
             continue
 
-        m_lang = re.search(r'<html[^>]*lang=[\"\']([^\"\']+)[\"\']', c)
-        lang = m_lang.group(1) if m_lang else 'en'
-
-        if lang == 'zh-CN' or fname == 'hydrogen-patch-opportunity.html':
-            # Chinese article in blog/
-            m_h1 = re.search(r'<h1[^>]*>(.*?)</h1>', c, re.DOTALL)
-            title = clean_title(m_h1.group(1)) if m_h1 else fname[:-5]
-            url = f"https://www.emuqi.com/blog/{fname}"
-            share_block = fill_share(tpl_share_zh, url, title)
-            
-            # replace legacy share block
+        lang = page_lang(fname, c)
+        share_block = render_share_block(fname, c, lang, BASE_URL)
+        hit = refresh_page(c, share_block)
+        if hit is not None:
+            new_c, action = hit
+        elif lang == 'zh':
+            # Chinese article in blog/：没有可识别组件，只剩历史 <!-- SHARE --> 容器这一种版式
+            new_c, action = c, 'no change'
             pos_share = c.find('<!-- SHARE -->')
             if pos_share != -1:
                 pos_ads = c.find('<!-- GOOGLE ADS PLACEHOLDER -->', pos_share)
                 if pos_ads != -1:
-                    new_c = c[:pos_share] + share_block + '\n\n    ' + c[pos_ads:]
-                    with open(f, 'w', encoding='utf-8') as fp:
-                        fp.write(new_c)
-                    print(f'{fname} (ZH): successfully updated with Chinese canonical share bar')
-                    zh_count += 1
-            continue
-
-        # English blog article
-        share_block = get_share_block_en(tpl_share_en, fname, c)
-        new_c, action = replace_or_insert_en(c, share_block)
-        if new_c != c:
-            with open(f, 'w', encoding='utf-8') as fp:
-                fp.write(new_c)
-            print(f'{fname} (EN): {action}')
-            en_count += 1
+                    new_c, action = c[:pos_share] + share_block + '\n\n    ' + c[pos_ads:], 'replaced legacy <!-- SHARE --> container'
+                    new_c = strip_stray_share_css(new_c)
+                    action = action if new_c != c else 'no change'
         else:
-            print(f'{fname} (EN): no change ({action})')
+            new_c, action = replace_or_insert_en(c, share_block)
+            new_c = strip_stray_share_css(new_c)
 
-    print(f'\nDone! Updated {en_count} English blog articles and {zh_count} Chinese blog article.')
+        if new_c != c:
+            counts['ZH' if lang == 'zh' else 'EN'] += 1
+            stale.append((fname, action))
+            if not check:
+                with open(f, 'w', encoding='utf-8') as fp:
+                    fp.write(new_c)
+
+    for fname, action in stale:
+        print(f'{"STALE " if check else ""}{fname}: {action}')
+
+    if check:
+        print(f'\nCheck mode: {len(stale)} page(s) would change.')
+        return 1 if stale else 0
+
+    print(f'\nDone! Updated {counts["EN"]} English blog articles and {counts["ZH"]} Chinese blog articles.')
+    return 0
+
 
 if __name__ == '__main__':
-    run()
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument('--check', action='store_true', help='只体检不改盘，有任何页会被改写则退出码 1')
+    args = ap.parse_args()
+    raise SystemExit(run(check=args.check))

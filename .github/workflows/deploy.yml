@@ -32,6 +32,14 @@ jobs:
       - name: Verify Blog Chronological Order Hard Gate
         run: |
           python3 scripts/verify_blog_chronological_order.py
+      - name: Verify canonical header, footer and share bars (hard gate)
+        run: |
+          # 页头、页脚、分享组件必须与 templates/canonical_*.html 逐字一致；任何一页会被改写即阻断上线。
+          # 修复只准跑约定脚本，禁止手拼页面：
+          #   python3 scripts/unify_blog_headers_footers.py && python3 scripts/inject_en_share_bars.py && python3 scripts/inject_share_bars.py
+          python3 scripts/unify_blog_headers_footers.py --check
+          python3 scripts/inject_en_share_bars.py --check
+          python3 scripts/inject_share_bars.py --check
       - name: Run SEO/GEO and bilingual static audit
         run: |
           python3 research/seo-geo-audit-2026-11-04/audit.py .
