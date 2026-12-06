@@ -3,6 +3,7 @@
 # Fixes duplicate-site dilution: emuqi.com previously served 200 directly.
 
 DirectoryIndex index.html index.htm index.php
+Options -Indexes
 
 <IfModule mod_rewrite.c>
 RewriteEngine On
@@ -50,6 +51,12 @@ RewriteRule ^h2-wellness-hub/cases/?$ /h2-wellness-hub/ [R=301,L]
 RewriteRule ^h2-wellness-hub/zh/cases/?$ /h2-wellness-hub/zh/ [R=301,L]
 RewriteRule ^solutions-hydrogen-agriculture/?$ /solutions-hydrogen-agriculture.html [R=301,L]
 
+# Remaining meta-refresh stubs -> server-side 301 (prevents GSC soft-redirect errors)
+RewriteRule ^blog/hydrogen-ten-questions-video-series\.html$ /zh/blog/hydrogen-ten-questions-video-series.html [R=301,L]
+RewriteRule ^h2-wellness-hub/resources\.html$ /h2-wellness-hub/methodology.html#standards [R=301,L,NE]
+RewriteRule ^h2-wellness-hub/zh/resources\.html$ /h2-wellness-hub/zh/methodology.html#standards [R=301,L,NE]
+RewriteRule ^hub\.html$ /h2-wellness-hub/ [R=301,L]
+
 # Legacy 404 slug cleanup & UK hydrogen mask consolidation
 RewriteRule ^-or-or-case-hydrogen-mask-from-the-uk-fit-my-skin/?$ /blog/uk-hydrogen-mask.html [R=301,L]
 
@@ -60,7 +67,7 @@ RewriteCond %{THE_REQUEST} \s/+(.+/)index\.html[\s?] [NC]
 RewriteRule ^(.+/)index\.html$ /$1 [R=301,L]
 
 # Block direct public HTTP access to internal docs, scripts, templates, and research
-RewriteRule ^(?:research|scripts|templates|distribution_packages)(?:/|$) - [F,L]
+RewriteRule ^(?:research|scripts|templates|distribution_packages|scratch|emuqi|\.github)(?:/|$) - [F,L]
 RewriteRule ^(?:PROJECT_EXECUTION_MANUAL|GEO_SEO_AI_CONTENT_STANDARD|DESIGN)\.md$ - [F,L]
 
 # 4) Transparent WebP Rewrite (falls back to PNG/JPG if unsupported)
@@ -88,7 +95,7 @@ RewriteRule (.+)\.(jpe?g|png)$ $1.webp [T=image/webp,E=accept:1,L]
     ExpiresByType image/png "access plus 1 year"
     ExpiresByType image/svg+xml "access plus 1 year"
     ExpiresByType image/x-icon "access plus 1 year"
-    ExpiresByType application/pdf "access plus 1 month"
+    ExpiresByType application/pdf "access plus 1 day"
     ExpiresByType application/xml "access plus 5 minutes"
 </IfModule>
 
@@ -109,7 +116,7 @@ Require all denied
     Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
     Header always set X-Permitted-Cross-Domain-Policies "none"
     Header always set Cross-Origin-Opener-Policy "same-origin"
-    Header always set Content-Security-Policy "object-src 'none'; base-uri 'self'; frame-ancestors 'self'"
+    Header always set Content-Security-Policy "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; form-action 'self' mailto: https:; upgrade-insecure-requests"
 
     <FilesMatch "\.(ico|jpg|jpeg|png|gif|webp|js|css|svg|woff2)$">
         # Only cache 200 OK responses; never cache errors or rate limits (429/404/500)
@@ -132,7 +139,7 @@ Require all denied
         Header set Content-Type "application/pdf"
         Header set Accept-Ranges "bytes"
         Header set Access-Control-Allow-Origin "*"
-        Header set Cache-Control "public, max-age=2592000, stale-while-revalidate=86400"
+        Header set Cache-Control "public, max-age=86400, stale-while-revalidate=3600"
     </FilesMatch>
 </IfModule>
 

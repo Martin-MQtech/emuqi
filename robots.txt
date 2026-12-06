@@ -7,6 +7,8 @@ Disallow: /templates/
 Disallow: /distribution_packages/
 Disallow: /scripts/
 Disallow: /research/
+Disallow: /scratch/
+Disallow: /.github/
 
 # ── Generative AI crawlers (GEO): welcome ─────────────────────────────
 # We WANT our technical content cited by AI answer engines.

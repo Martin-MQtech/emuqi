@@ -49,3 +49,4 @@ __pycache__/
 # Internal omnichannel drafts & ops manuals (kept outside git repo)
 distribution_packages/
 PROJECT_EXECUTION_MANUAL.md
+scratch/

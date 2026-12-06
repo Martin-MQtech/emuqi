@@ -1,0 +1,159 @@
+{
+  "generated_at": "2026-12-06T09:29:47.009935+00:00",
+  "sitemap_urls": 185,
+  "sitemap_langs": {
+    "en": 104,
+    "zh": 81
+  },
+  "sitemap_categories": {
+    "product_oem": 12,
+    "other_core": 9,
+    "blog_en": 35,
+    "blog_zh": 36,
+    "hub_case": 36,
+    "hub_core": 12,
+    "homepage": 2,
+    "agriculture": 6,
+    "hub_tag": 32,
+    "h2report": 1,
+    "facts": 2,
+    "certificates": 2
+  },
+  "real_pages": {
+    "total": 183,
+    "en": 104,
+    "zh": 79
+  },
+  "thin_pages": {
+    "en_lt_350w_count": 29,
+    "zh_lt_400c_count": 18,
+    "en_sample": [
+      {
+        "path": "h2report/reader/index.html",
+        "words": 11
+      },
+      {
+        "path": "hydrogen-healthceramic-hydrogen-tablet.html",
+        "words": 86
+      },
+      {
+        "path": "hydrogen-healthhydrogen-water-filter-cartridge.html",
+        "words": 118
+      },
+      {
+        "path": "hydrogen-health-hydrogen-alkaline-water-sachet.html",
+        "words": 122
+      },
+      {
+        "path": "h2-wellness-hub/topics.html",
+        "words": 127
+      },
+      {
+        "path": "h2-wellness-hub/tags/hydrogen-soap.html",
+        "words": 133
+      },
+      {
+        "path": "h2-wellness-hub/tags/industry-governance.html",
+        "words": 133
+      },
+      {
+        "path": "h2-wellness-hub/tags/exercise-recovery.html",
+        "words": 134
+      },
+      {
+        "path": "h2-wellness-hub/tags/testing-and-labeling.html",
+        "words": 134
+      },
+      {
+        "path": "h2-wellness-hub/tags/hydrogen-dressing.html",
+        "words": 135
+      }
+    ],
+    "zh_sample": [
+      {
+        "path": "h2-wellness-hub/zh/topics.html",
+        "cjk_chars": 208
+      },
+      {
+        "path": "zh/blog/hydrogen-patch-opportunity.html",
+        "cjk_chars": 289
+      },
+      {
+        "path": "h2-wellness-hub/zh/tags/industry-governance.html",
+        "cjk_chars": 302
+      },
+      {
+        "path": "h2-wellness-hub/zh/tags/氢面膜.html",
+        "cjk_chars": 302
+      },
+      {
+        "path": "h2-wellness-hub/zh/tags/clinical-trial-registry.html",
+        "cjk_chars": 305
+      },
+      {
+        "path": "h2-wellness-hub/zh/tags/testing-and-labeling.html",
+        "cjk_chars": 306
+      },
+      {
+        "path": "h2-wellness-hub/zh/tags/exercise-recovery.html",
+        "cjk_chars": 307
+      },
+      {
+        "path": "h2-wellness-hub/zh/tags/hydrogen-wellness-industry.html",
+        "cjk_chars": 307
+      },
+      {
+        "path": "h2-wellness-hub/zh/tags/氢气眼贴.html",
+        "cjk_chars": 307
+      },
+      {
+        "path": "h2-wellness-hub/zh/tags/氢皂.html",
+        "cjk_chars": 307
+      }
+    ]
+  },
+  "aeo_geo_coverage": {
+    "en_direct_answer_pct": 4.8,
+    "zh_direct_answer_pct": 27.8,
+    "en_faq_pct": 44.2,
+    "zh_faq_pct": 49.4,
+    "forms_pages": 6,
+    "pdf_pages": 11,
+    "table_pages": 45
+  },
+  "schemas": {
+    "Product": 19,
+    "Offer": 16,
+    "AggregateOffer": 3,
+    "FAQPage": 85,
+    "Dataset": 2,
+    "WebApplication": 2,
+    "SpeakableSpecification": 16,
+    "DefinedTermSet": 1,
+    "VideoObject": 23,
+    "HowTo": 0,
+    "TechArticle": 67,
+    "Report": 1
+  },
+  "core_inlinks": {
+    "/hydrogen-generate-ceramic-ball.html": 105,
+    "/maca-kdf-antibacterial-ceramic-ball.html": 96,
+    "/mph-condensate-neutralizer.html": 96,
+    "/product-functional-ceramic-materials.html": 101,
+    "/hydrogen-health-application.html": 96,
+    "/solid-state-hydrogen-vs-pem-electrolysis.html": 49,
+    "/solid-state-hydrogen-water-media.html": 55,
+    "/buyer-benchmark.html": 64,
+    "/dosage-calculator.html": 27,
+    "/certificates": 26,
+    "/facts": 26,
+    "/h2report": 67,
+    "/contact-mqtech-hydrogen-health.html": 103,
+    "/hydrogen-water-bottle-or-hydrogen-health.html": 94,
+    "/hydrogen-healthhydrogen-foot-bath-tablet.html": 95,
+    "/hydrogen-healthhydrogen-water-filter-cartridge.html": 95,
+    "/hydrogen-healthceramic-hydrogen-tablet.html": 94,
+    "/hydrogen-health-hydrogen-alkaline-water-sachet.html": 94,
+    "/solutions-hydrogen-agriculture.html": 101
+  }
+}

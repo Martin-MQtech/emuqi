@@ -14,11 +14,8 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -28,56 +25,68 @@ jobs:
           python-version: '3.11'
       - name: Install audit dependencies
         run: |
-          python -m pip install beautifulsoup4
-      - name: Verify Blog Chronological Order Hard Gate
+          python -m pip install beautifulsoup4 pypdf
+      - name: Run Unified Production Gate Suite (10 Hard Gates)
         run: |
-          python3 scripts/verify_blog_chronological_order.py
-      - name: Verify canonical header, footer and share bars (hard gate)
+          python3 scripts/run_all_gates.py
+      - name: Assemble clean Pages artifact (_site)
         run: |
-          # 页头、页脚、分享组件必须与 templates/canonical_*.html 逐字一致；任何一页会被改写即阻断上线。
-          # 修复只准跑约定脚本，禁止手拼页面：
-          #   python3 scripts/unify_blog_headers_footers.py && python3 scripts/inject_en_share_bars.py && python3 scripts/inject_share_bars.py
-          python3 scripts/unify_blog_headers_footers.py --check
-          python3 scripts/inject_en_share_bars.py --check
-          python3 scripts/inject_share_bars.py --check
-      - name: Run SEO/GEO and bilingual static audit
+          mkdir -p _site
+          tar --exclude='.git' \
+              --exclude='.github' \
+              --exclude='_site' \
+              --exclude='research' \
+              --exclude='scripts' \
+              --exclude='templates' \
+              --exclude='scratch' \
+              --exclude='distribution_packages' \
+              --exclude='emuqi' \
+              --exclude='PROJECT_EXECUTION_MANUAL.md' \
+              --exclude='GEO_SEO_AI_CONTENT_STANDARD.md' \
+              --exclude='DESIGN.md' \
+              --exclude='README.md' \
+              --exclude='LICENSE' \
+              --exclude='.gitignore' \
+              --exclude='.DS_Store' \
+              -cf - . | tar -xf - -C _site
+      - name: Verify required production entry points in _site
         run: |
-          python3 research/seo-geo-audit-2026-11-04/audit.py .
-      - name: Verify self-hosted QR assets and template placeholders
-        run: |
-          # 二维码必须自托管：缺失/与页面 canonical 不符/模板占位符漏进生产页，任一命中即阻断上线
-          python3 scripts/make_qr.py --check
-          if git grep -n 'api.qrserver.com' -- '*.html'; then
-            echo "外部二维码服务残留：请改用 /assets/images/qr/ 下的自托管 PNG"
-            exit 1
-          fi
-      - name: Reject committed API credentials
-        run: |
-          if git grep -n -E "(DEVTO_API_KEY|BAIDU_PUSH_TOKEN)[[:space:]]*=[[:space:]]*['\"][^'\"]+" -- scripts; then
-            echo "Committed credential detected. Use environment variables or CI secrets."
-            exit 1
-          fi
-          git diff --check
-      - name: Exclude internal docs and operational directories from Pages artifact
-        run: |
-          rm -rf research scripts templates distribution_packages PROJECT_EXECUTION_MANUAL.md GEO_SEO_AI_CONTENT_STANDARD.md DESIGN.md
-      - name: Verify required production entry points
-        run: |
-          test -f index.html
-          test -f zh/index.html
-          test -f contact-mqtech-hydrogen-health.html
-          test -f sitemap.xml
-          test -f assets/js/script.js || test -f script.js
+          test -f _site/index.html
+          test -f _site/zh/index.html
+          test -f _site/contact-mqtech-hydrogen-health.html
+          test -f _site/sitemap.xml
+          test -f _site/assets/js/script.js || test -f _site/script.js
+          test -f _site/assets/downloads/MUQI-Solid-State-Hydrogen-OEM-Technical-Brief-EN.pdf
+          test ! -d _site/research
+          test ! -d _site/scripts
+          test ! -d _site/templates
+          test ! -d _site/scratch
       - name: Setup Pages
         uses: actions/configure-pages@v4
-      - name: Upload artifact
+      - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout for post-deploy IndexNow
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
-      - name: Post-deploy smoke test
+      - name: Post-deploy functional & security smoke test
         env:
           PAGE_URL: ${{ steps.deployment.outputs.page_url }}
         run: |
@@ -85,3 +94,13 @@ jobs:
           curl -fsSL "$PAGE_URL/" | grep -q "<title>"
           curl -fsSL "$PAGE_URL/zh/" | grep -q "木齐"
           curl -fsSL "$PAGE_URL/contact-mqtech-hydrogen-health.html" | grep -q "MUQI"
+          curl -fsSL "$PAGE_URL/certificates/" | grep -q "SAC/TC621"
+          curl -fsSL "$PAGE_URL/h2report/" | grep -q "199 PAGES"
+          test "$(curl -s -o /dev/null -w '%{http_code}' "$PAGE_URL/assets/downloads/MUQI-Solid-State-Hydrogen-OEM-Technical-Brief-EN.pdf")" = "200"
+          # Security isolation: internal research/scripts must NOT be exposed on Pages
+          test "$(curl -s -o /dev/null -w '%{http_code}' "$PAGE_URL/research/seo-geo-audit-2026-11-04/REPORT.md")" = "404"
+          test "$(curl -s -o /dev/null -w '%{http_code}' "$PAGE_URL/scripts/make_qr.py")" = "404"
+      - name: Submit changed URLs to IndexNow
+        if: github.event_name == 'push'
+        run: |
+          python3 scripts/ping_indexnow.py

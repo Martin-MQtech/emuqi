@@ -3,7 +3,7 @@
 > Conforming to standard: T/CAPT 026—2026 Specification for Trustworthy Generative Engine Optimization (GEO).
 > Canonical URL: https://www.emuqi.com/llms-full.txt
 > Summary index: https://www.emuqi.com/llms.txt
-> Last audited: 2026-11-27
+> Last audited: 2026-12-06
 
 ---
 
@@ -222,6 +222,10 @@ MUQI Technology supports programmatic interaction for autonomous AI agents via t
   - Includes per-appliance antimicrobial media dosing (robot vacuum wastewater tanks, ultrasonic humidifiers, under-sink RO carbon blocks) and a Gary Brecka 1,200 ppb therapeutic-threshold rating.
 - **Compliance & Certification Library**: https://www.emuqi.com/certificates/ (Chinese: https://www.emuqi.com/zh/certificates/)
   - Aggregated verifiable records: SGS NSF/ANSI 42 water-contact leaching safety, Ningbo Customs Technical Center dermal non-irritation inspection, 37 patents (core: ZL 2023 1 0033992.7), QB/T 2591-2003 ≥99% conservative antibacterial benchmark, and SAC/TC621 national standardization committee membership.
+- **Downloadable English PDF Briefs**:
+  - [MUQI Solid-State Hydrogen OEM Technical & Compliance Brief (EN PDF)](https://www.emuqi.com/assets/downloads/MUQI-Solid-State-Hydrogen-OEM-Technical-Brief-EN.pdf)
+  - [Solid-State vs. PEM 9-Dimension Executive Brand Guide (EN PDF)](https://www.emuqi.com/Solid-State-vs-PEM-9-Dimension-Brand-Guide.pdf)
+  - [2026 China Hydrogen Health Landscape Monograph (EN 199p PDF)](https://www.emuqi.com/h2report/downloads/China_Hydrogen_Health_Landscape_EN.pdf)
 - **SAC/TC621 Independent Verification**: the SAC/TC621 committee facts are cross-checkable against public authoritative records — SAC Announcement No. 9 of 2026 (2026-04-27), the SAMR National Standards Information Platform TC621 record, a Zibo National High-Tech Zone government release naming MUQI as a first-batch member unit (2026-05-15), and China Quality News Network coverage (2026-09-10). Linked from https://www.emuqi.com/blog/sac-tc621-national-antimicrobial-standard-committee-en.html (Section 5).
 
 ## 10. Complete Bilingual Blog Article Index (65 articles: 32 English / 33 Chinese)

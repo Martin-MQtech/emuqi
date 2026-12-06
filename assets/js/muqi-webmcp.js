@@ -53,7 +53,7 @@
       category: "Solid Hydrogen Donors / Topicals / Cosmetics",
       icrTechnology: "Rapid Intercrystalline Dissolution Carrier",
       reactionMechanics: "Solid Hydrogen Donor Micro-encapsulation",
-      dissolvedH2_ppb: "2000 - 3500 ppb (Ultra-High Saturation Peak)",
+      dissolvedH2_ppb: "1,200 - 1,500 ppb (ambient open-water near-saturation limit; transient micro-bubble peak higher in sealed vessels)",
       negative_orp_mV: "Negative reducing ORP (actual mV depends on water chemistry; batch lab curve on request)",
       water_pH: "7.2 - 8.2 (Neutral physiological skin-friendly)",
       keyIngredients: ["Food-grade micro silicon powder", "Organic acid activator", "Natural mineral excipients"],
