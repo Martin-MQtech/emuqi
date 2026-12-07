@@ -400,6 +400,70 @@
     clearTimeout(mqResizeTimer);
     mqResizeTimer = setTimeout(initMobileNav, 200);
   });
+
+  /* ---------------- Resilient image loader (transient 429 / cold-edge retry) ----------------
+     When a visitor loads an image-rich article on a cold CDN PoP and origin throttles a burst,
+     retry failed <img> loads up to 2 times with jittered backoff, then try <img> fallback
+     if a <picture> <source type="image/webp"> failed. */
+  (function initImageRetry() {
+    function scheduleRetry(img) {
+      if (!img || img.tagName !== 'IMG') return;
+      var src = img.getAttribute('src');
+      if (!src || src.indexOf('data:') === 0) return;
+      var attempt = parseInt(img.dataset.mqRetry || '0', 10);
+      if (attempt >= 2) return;
+      img.dataset.mqRetry = String(attempt + 1);
+      if (img.dataset.mqRetryPending === '1') return;
+      img.dataset.mqRetryPending = '1';
+
+      var baseDelay = attempt === 0 ? 1400 : 3200;
+      var delay = baseDelay + Math.floor(Math.random() * 650);
+      setTimeout(function () {
+        img.dataset.mqRetryPending = '0';
+        var pic = img.parentElement && img.parentElement.tagName === 'PICTURE' ? img.parentElement : null;
+        if (attempt === 0) {
+          // First retry: keep exact URL so an edge-warmed CDN cache HIT can serve it cleanly.
+          if (pic) {
+            pic.querySelectorAll('source[srcset]').forEach(function (s) {
+              var ss = s.getAttribute('srcset');
+              s.setAttribute('srcset', ss);
+            });
+          }
+          img.removeAttribute('src');
+          img.setAttribute('src', src);
+        } else {
+          // Second retry: bypass WebP <source> inside <picture> and retry underlying fallback img with cache-key marker.
+          if (pic) {
+            pic.querySelectorAll('source[srcset]').forEach(function (s) {
+              s.removeAttribute('srcset');
+            });
+          }
+          var sep = src.indexOf('?') === -1 ? '?' : '&';
+          img.setAttribute('src', src + sep + '_r=1');
+        }
+      }, delay);
+    }
+
+    document.addEventListener('error', function (e) {
+      if (e.target && e.target.tagName === 'IMG') {
+        scheduleRetry(e.target);
+      }
+    }, true);
+
+    function scanBroken() {
+      document.querySelectorAll('img').forEach(function (img) {
+        if (img.complete && img.naturalWidth === 0 && img.getAttribute('src')) {
+          scheduleRetry(img);
+        }
+      });
+    }
+
+    if (document.readyState === 'complete') {
+      scanBroken();
+    } else {
+      window.addEventListener('load', scanBroken);
+    }
+  })();
 })();
 
 // Load MUQI WebMCP Agentic Web Engine once (root-relative for nested pages).
