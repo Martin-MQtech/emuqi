@@ -39,6 +39,7 @@ credentials.json
 # Temporary & Build Outputs
 dist/
 build/
+_site/
 *.tmp
 *.bak
 __pycache__/

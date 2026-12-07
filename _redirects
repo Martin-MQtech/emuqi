@@ -1,0 +1,46 @@
+# Cloudflare Pages 301 Redirects (synced with .htaccess)
+# Note: static stub files matching these paths are stripped from _site by scripts/build_cf_pages.sh
+# so Cloudflare Pages returns HTTP 301 directly instead of serving meta-refresh HTML.
+
+/blog-list-hydrogen-health.html /zh/blog/ 301
+/solid-state-hydrogen-vs-pem-electrolysis-zh.html /zh/solid-state-hydrogen-vs-pem-electrolysis.html 301
+/h2report /h2report/ 301
+
+# Chinese flagship blog posts migration
+/blog/solid-state-hydrogen-foot-spa-consumables.html /zh/blog/solid-state-hydrogen-foot-spa-consumables.html 301
+/blog/solid-state-hydrogen-facial-steamer-upgrade.html /zh/blog/solid-state-hydrogen-facial-steamer-upgrade.html 301
+/blog/hydrogen-water-plant-protein-green-modification.html /zh/blog/hydrogen-water-plant-protein-green-modification.html 301
+/blog/hydrogen-water-technology-comparison.html /zh/blog/hydrogen-water-technology-comparison.html 301
+/blog/gary-brecka-hydrogen-water-solid-state-breakthrough.html /zh/blog/gary-brecka-hydrogen-water-solid-state-breakthrough.html 301
+/blog/sac-tc621-national-antimicrobial-standard-committee.html /zh/blog/sac-tc621-national-antimicrobial-standard-committee.html 301
+/blog/antimicrobial-ceramic-balls-home-appliances-icr-technology.html /zh/blog/antimicrobial-ceramic-balls-home-appliances-icr-technology.html 301
+/blog/hydrogen-industry-standardization-metrology-quality-symposium.html /zh/blog/hydrogen-industry-standardization-metrology-quality-symposium.html 301
+/blog/hydrogen-infused-membrane-dressings-womens-health.html /zh/blog/hydrogen-infused-membrane-dressings-womens-health.html 301
+/blog/hydrogen-patch-opportunity.html /zh/blog/hydrogen-patch-opportunity.html 301
+
+# H2 Wellness Hub Chinese mapping
+/zh/h2-wellness-hub /h2-wellness-hub/zh/ 301
+/zh/h2-wellness-hub/ /h2-wellness-hub/zh/ 301
+/zh/h2-wellness-hub/* /h2-wellness-hub/zh/:splat 301
+
+# Index-less content directories -> canonical hub/landing pages
+/h2-wellness-hub/tags /h2-wellness-hub/topics.html 301
+/h2-wellness-hub/tags/ /h2-wellness-hub/topics.html 301
+/h2-wellness-hub/zh/tags /h2-wellness-hub/zh/topics.html 301
+/h2-wellness-hub/zh/tags/ /h2-wellness-hub/zh/topics.html 301
+/h2-wellness-hub/cases /h2-wellness-hub/ 301
+/h2-wellness-hub/cases/ /h2-wellness-hub/ 301
+/h2-wellness-hub/zh/cases /h2-wellness-hub/zh/ 301
+/h2-wellness-hub/zh/cases/ /h2-wellness-hub/zh/ 301
+/solutions-hydrogen-agriculture /solutions-hydrogen-agriculture.html 301
+/solutions-hydrogen-agriculture/ /solutions-hydrogen-agriculture.html 301
+
+# Remaining meta-refresh stubs -> server-side 301
+/blog/hydrogen-ten-questions-video-series.html /zh/blog/hydrogen-ten-questions-video-series.html 301
+/h2-wellness-hub/resources.html /h2-wellness-hub/methodology.html#standards 301
+/h2-wellness-hub/zh/resources.html /h2-wellness-hub/zh/methodology.html#standards 301
+/hub.html /h2-wellness-hub/ 301
+
+# Legacy 404 slug cleanup
+/-or-or-case-hydrogen-mask-from-the-uk-fit-my-skin /blog/uk-hydrogen-mask.html 301
+/-or-or-case-hydrogen-mask-from-the-uk-fit-my-skin/ /blog/uk-hydrogen-mask.html 301
