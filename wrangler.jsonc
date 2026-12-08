@@ -1,0 +1,11 @@
+{
+  "name": "emuqi-www-edge",
+  "main": "scripts/cf_worker.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./_site",
+    "binding": "ASSETS",
+    "html_handling": "none",
+    "not_found_handling": "404-page"
+  }
+}

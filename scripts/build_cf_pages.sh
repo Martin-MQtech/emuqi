@@ -24,6 +24,7 @@ tar --exclude='.git' \
     --exclude='.gitignore' \
     --exclude='.DS_Store' \
     --exclude='.htaccess' \
+    --exclude='wrangler.jsonc' \
     -cf - . | tar -xf - -C _site
 
 # Remove physical meta-refresh stub HTML files that have 301 rules in _redirects
