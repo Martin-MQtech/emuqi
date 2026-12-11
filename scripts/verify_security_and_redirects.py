@@ -304,6 +304,37 @@ def main():
                     failures.append(f"[Credential:{label}] Potential secret in tracked file {line}")
         check_all_site_images(tracked, failures)
 
+    # 6. Cloudflare Workers Static Assets config & worker parity
+    wrangler_path = ROOT / "wrangler.jsonc"
+    worker_path = ROOT / "scripts" / "cf_worker.js"
+    if not wrangler_path.is_file():
+        failures.append("[CF Workers] Missing wrangler.jsonc")
+    else:
+        raw_jsonc = re.sub(r"^\s*//.*$", "", wrangler_path.read_text(encoding="utf-8"), flags=re.M)
+        try:
+            wrangler = json.loads(raw_jsonc)
+        except Exception as exc:
+            failures.append(f"[CF Workers] Invalid wrangler.jsonc: {exc}")
+            wrangler = {}
+        assets = wrangler.get("assets", {})
+        if assets.get("html_handling") != "none":
+            failures.append(f"[CF Workers] assets.html_handling must be 'none', got {assets.get('html_handling')!r}")
+        if assets.get("run_worker_first") is not True and assets.get("not_found_handling") != "none":
+            failures.append(
+                "[CF Workers] assets.not_found_handling must be 'none' when html_handling='none' "
+                "(otherwise Cloudflare intercepts Sec-Fetch-Mode: navigate on / and /dir/ as 404 before cf_worker.js runs)"
+            )
+    if not worker_path.is_file():
+        failures.append("[CF Workers] Missing scripts/cf_worker.js")
+    else:
+        w_txt = worker_path.read_text(encoding="utf-8")
+        if "idxResp.status === 200" in w_txt:
+            failures.append("[CF Workers] cf_worker.js must check idxResp.status !== 404 (not === 200) so 304 Not Modified passes through")
+        if '"/404.html"' not in w_txt:
+            failures.append("[CF Workers] cf_worker.js missing custom /404.html fallback")
+        if "request.method" not in w_txt:
+            failures.append("[CF Workers] cf_worker.js missing GET/HEAD method guard")
+
     if failures:
         print(f"FAILED: {len(failures)} security/redirect/PDF/image issue(s):")
         for item in failures:
