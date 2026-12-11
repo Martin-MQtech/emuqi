@@ -373,12 +373,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.emuqi.com/h2-wellness-hub/resources.html</loc>
-    <lastmod>2026-08-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://www.emuqi.com/h2-wellness-hub/zh/cases/ahha-industry-standards.html</loc>
     <lastmod>2026-08-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -507,12 +501,6 @@
   <url>
     <loc>https://www.emuqi.com/h2-wellness-hub/zh/research-database.html</loc>
     <lastmod>2026-11-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.emuqi.com/h2-wellness-hub/zh/resources.html</loc>
-    <lastmod>2026-08-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -905,12 +893,6 @@
     <lastmod>2026-07-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://www.emuqi.com/hub.html</loc>
-    <lastmod>2026-09-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.emuqi.com/blog/solid-hydrogen-procurement-decision-tree-en.html</loc>

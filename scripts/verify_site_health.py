@@ -15,10 +15,13 @@ def run_audit():
 
     print(f"🔍 Starting MUQI Site Health Audit in: {root_dir}")
 
+    skip_dirs = {
+        ".git", ".github", "scripts", "templates", "scratch",
+        "research", "distribution_packages", "_site", "emuqi", "node_modules",
+    }
     html_files = []
-    for dirpath, _, filenames in os.walk(root_dir):
-        if 'scripts' in dirpath or '.git' in dirpath or 'templates' in dirpath:
-            continue
+    for dirpath, dirnames, filenames in os.walk(root_dir):
+        dirnames[:] = [d for d in dirnames if d not in skip_dirs]
         for f in filenames:
             if f.endswith('.html'):
                 html_files.append(os.path.join(dirpath, f))

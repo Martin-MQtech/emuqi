@@ -48,6 +48,8 @@ jobs:
               --exclude='LICENSE' \
               --exclude='.gitignore' \
               --exclude='.DS_Store' \
+              --exclude='.htaccess' \
+              --exclude='wrangler.jsonc' \
               -cf - . | tar -xf - -C _site
       - name: Verify required production entry points in _site
         run: |

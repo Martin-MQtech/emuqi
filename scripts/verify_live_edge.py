@@ -2,11 +2,13 @@
 """Post-deploy live edge verification simulating real Chrome browser navigation & revalidation."""
 import argparse
 import base64
+import concurrent.futures
 import os
 import struct
 import subprocess
 import sys
 import tempfile
+import xml.etree.ElementTree as ET
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -149,6 +151,7 @@ def curl_fetch(url: str, method: str = "GET", headers=None, follow: bool = False
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--base-url", default="https://www.emuqi.com")
+    parser.add_argument("--full-sitemap", action="store_true", help="Also verify every <loc> in sitemap.xml returns 200")
     args = parser.parse_args()
     base = args.base_url.rstrip("/")
 
@@ -230,13 +233,51 @@ def main():
     if status != 405:
         failures.append(f"[8.Method] POST /: expected 405, got {status}")
 
+    # 9. /favicon.ico -> 200
+    status, _, _ = curl_fetch(f"{base}/favicon.ico", headers=CHROME_NAV_HEADERS)
+    if status != 200:
+        failures.append(f"[9.Favicon] /favicon.ico: expected 200, got {status}")
+
+    # 10. Deep 404 page uses root-relative asset/link paths
+    status, _, body = curl_fetch(f"{base}/blog/nonexistent-deep-404-test", headers=CHROME_NAV_HEADERS)
+    if status != 404 or 'href="/style.css' not in body or 'src="/assets/images/logo.jpg' not in body:
+        failures.append(f"[10.Deep404] /blog/nonexistent-deep-404-test: missing 404 or root-relative assets (status={status})")
+
+    # 11. Cache-Control headers on versioned CSS & PDF downloads
+    status, hdrs, _ = curl_fetch(f"{base}/style.css")
+    cc_css = hdrs.get("cache-control", "")
+    if status != 200 or "max-age=2592000" not in cc_css:
+        failures.append(f"[11.CssCache] /style.css: expected max-age=2592000, got status={status} cc={cc_css!r}")
+
+    status, hdrs, _ = curl_fetch(f"{base}/assets/downloads/MUQI-Solid-State-Hydrogen-OEM-Technical-Brief-EN.pdf")
+    cc_pdf = hdrs.get("cache-control", "")
+    if status != 200 or "max-age=86400" not in cc_pdf or "immutable" in cc_pdf:
+        failures.append(f"[11.PdfCache] PDF cache-control invalid: status={status} cc={cc_pdf!r}")
+
+    # 12. Optional full sitemap verification with Chrome navigation headers
+    sitemap_count = 0
+    if args.full_sitemap:
+        tree = ET.parse(ROOT / "sitemap.xml")
+        urls = [el.text.strip() for el in tree.getroot().iter() if el.tag.endswith("loc") and el.text]
+        sitemap_count = len(urls)
+
+        def check_sm(u):
+            st, _, _ = curl_fetch(u, headers=CHROME_NAV_HEADERS)
+            return u, st
+
+        with concurrent.futures.ThreadPoolExecutor(max_workers=12) as ex:
+            for u, st in ex.map(check_sm, urls):
+                if st != 200:
+                    failures.append(f"[12.Sitemap] {u}: expected 200, got {st}")
+
     if failures:
         print(f"FAILED: {len(failures)} live edge check(s) failed against {base}:", file=sys.stderr)
         for item in failures:
             print("  -", item, file=sys.stderr)
         sys.exit(1)
 
-    print(f"PASSED: All 8 live edge verification groups passed against {base} (ETag={index_etag}).")
+    extra = f" + {sitemap_count}/{sitemap_count} sitemap URLs" if args.full_sitemap else ""
+    print(f"PASSED: All 11 live edge verification groups{extra} passed against {base} (ETag={index_etag}).")
 
 
 if __name__ == "__main__":

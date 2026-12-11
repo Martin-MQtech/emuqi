@@ -335,6 +335,39 @@ def main():
         if "request.method" not in w_txt:
             failures.append("[CF Workers] cf_worker.js missing GET/HEAD method guard")
 
+    # 7. Favicon, deep 404 root-relative paths, sitemap vs _redirects, and _headers cache isolation
+    ico_path = ROOT / "favicon.ico"
+    if not ico_path.is_file() or ico_path.read_bytes()[:4] != b"\x00\x00\x01\x00":
+        failures.append("[Favicon] Missing or invalid ROOT /favicon.ico")
+
+    not_found_path = ROOT / "404.html"
+    if not_found_path.is_file():
+        nf_txt = not_found_path.read_text(encoding="utf-8", errors="ignore")
+        for m in re.finditer(r'(?:href|src)=(["\'])(.*?)\1', nf_txt, re.I):
+            val = m.group(2).strip()
+            if not val or val.startswith(("/", "http://", "https://", "#", "mailto:", "tel:", "data:")):
+                continue
+            failures.append(f"[404 Relative Ref] 404.html has non-root-relative path {val!r} (breaks on /subdir/404)")
+
+    redir_path = ROOT / "_redirects"
+    sm_path = ROOT / "sitemap.xml"
+    if redir_path.is_file() and sm_path.is_file():
+        redir_srcs = {
+            line.strip().split()[0]
+            for line in redir_path.read_text(encoding="utf-8").splitlines()
+            if line.strip() and not line.strip().startswith("#")
+        }
+        for loc in re.findall(r"<loc>\s*(.*?)\s*</loc>", sm_path.read_text(encoding="utf-8")):
+            p = urlparse(loc).path
+            if p in redir_srcs:
+                failures.append(f"[Sitemap 301] sitemap.xml contains redirected URL {loc!r}")
+
+    hdr_path = ROOT / "_headers"
+    if hdr_path.is_file():
+        hdr_txt = hdr_path.read_text(encoding="utf-8")
+        if "! Cache-Control" not in hdr_txt:
+            failures.append("[Headers] _headers missing '! Cache-Control' detach under /assets/downloads/*")
+
     if failures:
         print(f"FAILED: {len(failures)} security/redirect/PDF/image issue(s):")
         for item in failures:
