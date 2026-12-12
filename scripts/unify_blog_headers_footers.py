@@ -59,6 +59,16 @@ def _ensure_chrome(content, header_html, footer_html):
     return content
 
 
+def _sync_footer(content, canonical_footer, redacted_footer):
+    """Preserve either canonical footer or privacy-redacted canonical footer without re-injecting phone numbers."""
+    m = re.search(r'<footer.*?</footer>', content, flags=re.DOTALL)
+    if not m:
+        return content
+    if m.group(0) in (canonical_footer, redacted_footer):
+        return content
+    return content[:m.start()] + redacted_footer + content[m.end():]
+
+
 def unify_blogs(check=False):
     script_dir = os.path.dirname(os.path.abspath(__file__))
     base_dir = os.path.abspath(os.path.join(script_dir, '..'))
@@ -83,6 +93,8 @@ def unify_blogs(check=False):
     tpl_footer_zh = tpl_footer_zh.rstrip('\n')
     tpl_header_en = tpl_header_en.rstrip('\n')
     tpl_footer_en = tpl_footer_en.rstrip('\n')
+    tpl_footer_zh_redacted = tpl_footer_zh.replace('      <p style="font-size:14px;color:#94a3b8;margin-bottom:6px">+86-13964416725</p>\n', '')
+    tpl_footer_en_redacted = tpl_footer_en.replace('      <p style="font-size:14px;color:#94a3b8;margin-bottom:6px">+86-13964416725</p>\n', '')
 
     stale = []
 
@@ -108,7 +120,7 @@ def unify_blogs(check=False):
         content = re.sub(r'(?<!/zh/blog)/hydrogen-infused-membrane-dressings-womens-health\.html', '/zh/blog/hydrogen-infused-membrane-dressings-womens-health.html', content)
         content = re.sub(r'(?<!/zh/blog)/hydrogen-water-technology-comparison\.html', '/zh/blog/hydrogen-water-technology-comparison.html', content)
         content = re.sub(r'href=[\"\']\./?[\"\']', 'href=\"/zh/\"', content)
-        content = content.replace('https://www.instagram.com/', 'https://www.linkedin.com/company/72043164')
+        content = re.sub(r'href=(["\'])https://www\.instagram\.com/\1', r'href=\1https://www.linkedin.com/company/72043164\1', content)
 
         # Matching English URL: trust the page's own hreflang alternate first,
         # then fall back to legacy slug conventions (blog/<slug>.html for the
@@ -125,9 +137,9 @@ def unify_blogs(check=False):
         curr_header = tpl_header_zh.replace('{EN_URL}', en_target)
 
         # Surgical Header & Footer Replacement
-        content = _ensure_chrome(content, curr_header, tpl_footer_zh)
+        content = _ensure_chrome(content, curr_header, tpl_footer_zh_redacted)
         content = re.sub(r'<header.*?</header>', curr_header, content, flags=re.DOTALL)
-        content = re.sub(r'<footer.*?</footer>', tpl_footer_zh, content, flags=re.DOTALL)
+        content = _sync_footer(content, tpl_footer_zh, tpl_footer_zh_redacted)
 
         save(filepath, original, content)
 
@@ -148,13 +160,13 @@ def unify_blogs(check=False):
                 zh_target = '/zh/blog/index.html'
 
         content = re.sub(r'href=[\"\']\./?[\"\']', 'href=\"/\"', content)
-        content = content.replace('https://www.instagram.com/', 'https://www.linkedin.com/company/72043164')
+        content = re.sub(r'href=(["\'])https://www\.instagram\.com/\1', r'href=\1https://www.linkedin.com/company/72043164\1', content)
 
         curr_header = tpl_header_en.replace('{ZH_URL}', zh_target)
 
-        content = _ensure_chrome(content, curr_header, tpl_footer_en)
+        content = _ensure_chrome(content, curr_header, tpl_footer_en_redacted)
         content = re.sub(r'<header.*?</header>', curr_header, content, flags=re.DOTALL)
-        content = re.sub(r'<footer.*?</footer>', tpl_footer_en, content, flags=re.DOTALL)
+        content = _sync_footer(content, tpl_footer_en, tpl_footer_en_redacted)
 
         save(filepath, original, content)
 
