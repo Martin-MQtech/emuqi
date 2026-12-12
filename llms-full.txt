@@ -3,7 +3,7 @@
 > Conforming to standard: T/CAPT 026—2026 Specification for Trustworthy Generative Engine Optimization (GEO).
 > Canonical URL: https://www.emuqi.com/llms-full.txt
 > Summary index: https://www.emuqi.com/llms.txt
-> Last audited: 2026-12-06
+> Last audited: 2026-12-12
 
 ---
 

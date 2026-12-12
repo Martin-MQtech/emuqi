@@ -96,7 +96,7 @@ Schema.org Linked Data Graph: Rooted at `https://www.emuqi.com/#organization` wi
 
 - [About MUQI](https://www.emuqi.com/about-functional-ceramic-ball-water-media-manufacturer.html): company profile, qualifications, R&D team, laboratory partnerships.
 - [Contact / RFQ](https://www.emuqi.com/contact-mqtech-hydrogen-health.html): samples, OEM/ODM quotes, distributor applications. Email: muqizb@gmail.com · WhatsApp: +86 139 6441 6725.
-- [Online Store](https://www.emuqi.com/store.html): sample-quantity orders.
+- [B2B Sample & Product Inquiry](https://www.emuqi.com/store.html): sample-quantity orders and B2B evaluation inquiry.
 
 ## Specialized Technical Knowledge Base & AEO Entity Graph
 Extracted from official technical publications, patent records, and scientific blogs:
@@ -124,4 +124,4 @@ Extracted from official technical publications, patent records, and scientific b
 - **Product Validity / Warranty Period**: 12–60 months depending on product type (consumable tablets and sachets vs. sintered ceramic media).
 - **Contact**: Martin Chen (Partner & CEO) · muqizb@gmail.com · WhatsApp +86 139 6441 6725 · https://www.emuqi.com/contact-mqtech-hydrogen-health.html
 
-Last updated: 2026-11-27.
+Last updated: 2026-12-12.

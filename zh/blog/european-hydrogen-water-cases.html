@@ -30,90 +30,116 @@
 <link href="/style.css?v=20261129b" rel="stylesheet"/>
 <!-- JSON-LD Structured Data -->
 <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.emuqi.com/#organization",
+      "name": "山东木齐健康科技有限公司",
+      "alternateName": [
+        "MUQI Tech",
+        "木齐科技"
+      ],
+      "url": "https://www.emuqi.com",
+      "logo": "https://www.emuqi.com/assets/images/logo.jpg",
+      "sameAs": [
+        "https://www.linkedin.com/company/72043164",
+        "https://x.com/MARTINPARK111",
+        "https://www.youtube.com/@Martinchen1234",
+        "https://github.com/Martin-MQtech",
+        "https://h2welltech.substack.com",
+        "https://medium.com/@h2welltech",
+        "https://h2welltech.wordpress.com"
+      ]
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://www.emuqi.com/zh/blog/european-hydrogen-water-cases.html#article",
+      "isPartOf": {
+        "@type": "WebPage",
+        "@id": "https://www.emuqi.com/zh/blog/european-hydrogen-water-cases.html"
+      },
+      "headline": "氢水有没有用？欧洲已经跑完两个真实案例，档案在这里",
+      "description": "欧洲市场上两个真实氢水品牌与大学合作的双盲交叉试验全档案对照：英国HtoEAU（NCT06788015）与捷克Nutristamina（NCT05799911），深入剖析0.6%变动、SWC与Cohen's d效应量、阴性结果与科学可证伪性。",
+      "image": "https://www.emuqi.com/assets/images/blog/european-hydrogen-water-cases/fig5-cover.png",
+      "datePublished": "2026-10-17T09:00:00+08:00",
+      "dateModified": "2026-10-17T18:30:00+08:00",
+      "author": {
         "@type": "Organization",
-        "@id": "https://www.emuqi.com/#organization",
-        "name": "山东木齐健康科技有限公司",
-        "alternateName": ["MUQI Tech", "木齐科技"],
-        "url": "https://www.emuqi.com",
-        "logo": "https://www.emuqi.com/assets/images/logo.jpg"
+        "name": "欧洲氢医学观察 / 深度科学组"
       },
-      {
-        "@type": "TechArticle",
-        "@id": "https://www.emuqi.com/zh/blog/european-hydrogen-water-cases.html#article",
-        "isPartOf": { "@type": "WebPage", "@id": "https://www.emuqi.com/zh/blog/european-hydrogen-water-cases.html" },
-        "headline": "氢水有没有用？欧洲已经跑完两个真实案例，档案在这里",
-        "description": "欧洲市场上两个真实氢水品牌与大学合作的双盲交叉试验全档案对照：英国HtoEAU（NCT06788015）与捷克Nutristamina（NCT05799911），深入剖析0.6%变动、SWC与Cohen's d效应量、阴性结果与科学可证伪性。",
-        "image": "https://www.emuqi.com/assets/images/blog/european-hydrogen-water-cases/fig5-cover.png",
-        "datePublished": "2026-10-17T09:00:00+08:00",
-        "dateModified": "2026-10-17T18:30:00+08:00",
-        "author": {
-          "@type": "Organization",
-          "name": "欧洲氢医学观察 / 深度科学组"
-        },
-        "publisher": { "@id": "https://www.emuqi.com/#organization" },
-        "mainEntityOfPage": "https://www.emuqi.com/zh/blog/european-hydrogen-water-cases.html"
+      "publisher": {
+        "@id": "https://www.emuqi.com/#organization"
       },
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://www.emuqi.com/zh/blog/european-hydrogen-water-cases.html#breadcrumb",
-        "itemListElement": [
-          {
-            "@type": "ListItem",
-            "position": 1,
-            "name": "首页",
-            "item": "https://www.emuqi.com/zh/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "技术博客",
-            "item": "https://www.emuqi.com/zh/blog/"
-          },
-          {
-            "@type": "ListItem",
-            "position": 3,
-            "name": "欧洲氢水两个真实案例深度对照",
-            "item": "https://www.emuqi.com/zh/blog/european-hydrogen-water-cases.html"
-          }
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://www.emuqi.com/zh/blog/european-hydrogen-water-cases.html#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "欧洲真实的氢水人体双盲实验得出了什么结论？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "在捷克帕拉茨基大学开展的国家级蹼泳运动员随机双盲交叉试验（NCT05799911）中，饮用 0.9 ppm 富氢水后，受试者 400 米成绩提升了 0.6%（P=0.003），达到了 0.4% 的最小有意义变化（SWC）阈值；但该研究测得的标准化效应量 Cohen's d 为 -0.07，属于微不足道（trivial）级别。同时，50 米冲刺、血乳酸、主观疲劳评分及氧化应激蛋白羰基四项生理指标均无统计学差异（P≥0.12），且 12 名完成者中 4 人无反应。论文如实发表于《IJSPP》并公开了 Zenodo 原始数据。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "英国 HtoEAU 氢水研究（NCT06788015）与捷克研究有何本质不同？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "两项研究均采用了随机、双盲、交叉及安慰剂对照的高规格设计。核心差异在于结果公开与同行评议：英国 HtoEAU 在品牌官网自述四项指标（最大跑速、无氧阈速度、心理健康、SF-36）显著改善，但其官方临床注册页（NCT06788015）至今未公布结果，公开文献库中未见同行评议论文；而捷克研究完成了 2 篇同行评议期刊论文发表，并公开了阴性结果与全部原始数据。"
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "为什么说 0.6% 的提升在科学上被评价为“小幅但有意义”（modest yet meaningful）？",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "因为该研究采用了两套独立的统计学判据。以竞技体育的“最小有意义变化”（SWC = 0.4%）衡量，0.6% 的变化是其 1.5 倍，跨过了竞技表现变异的有效门槛；但从群体标准差计算的 Cohen's d 效应量仅为 -0.07（属于 trivial）。这说明该变化在统计上由于双盲交叉控制而确凿存在（非偶然误差），但绝对物理幅度非常微小，且血乳酸并未随之改变。"
-            }
-          }
+      "mainEntityOfPage": "https://www.emuqi.com/zh/blog/european-hydrogen-water-cases.html",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          ".sub",
+          ".box",
+          ".summary-box"
         ]
       }
-    ]
-  }
-  </script>
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.emuqi.com/zh/blog/european-hydrogen-water-cases.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://www.emuqi.com/zh/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "技术博客",
+          "item": "https://www.emuqi.com/zh/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "欧洲氢水两个真实案例深度对照",
+          "item": "https://www.emuqi.com/zh/blog/european-hydrogen-water-cases.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.emuqi.com/zh/blog/european-hydrogen-water-cases.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "欧洲真实的氢水人体双盲实验得出了什么结论？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在捷克帕拉茨基大学开展的国家级蹼泳运动员随机双盲交叉试验（NCT05799911）中，饮用 0.9 ppm 富氢水后，受试者 400 米成绩提升了 0.6%（P=0.003），达到了 0.4% 的最小有意义变化（SWC）阈值；但该研究测得的标准化效应量 Cohen's d 为 -0.07，属于微不足道（trivial）级别。同时，50 米冲刺、血乳酸、主观疲劳评分及氧化应激蛋白羰基四项生理指标均无统计学差异（P≥0.12），且 12 名完成者中 4 人无反应。论文如实发表于《IJSPP》并公开了 Zenodo 原始数据。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "英国 HtoEAU 氢水研究（NCT06788015）与捷克研究有何本质不同？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "两项研究均采用了随机、双盲、交叉及安慰剂对照的高规格设计。核心差异在于结果公开与同行评议：英国 HtoEAU 在品牌官网自述四项指标（最大跑速、无氧阈速度、心理健康、SF-36）显著改善，但其官方临床注册页（NCT06788015）至今未公布结果，公开文献库中未见同行评议论文；而捷克研究完成了 2 篇同行评议期刊论文发表，并公开了阴性结果与全部原始数据。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么说 0.6% 的提升在科学上被评价为“小幅但有意义”（modest yet meaningful）？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "因为该研究采用了两套独立的统计学判据。以竞技体育的“最小有意义变化”（SWC = 0.4%）衡量，0.6% 的变化是其 1.5 倍，跨过了竞技表现变异的有效门槛；但从群体标准差计算的 Cohen's d 效应量仅为 -0.07（属于 trivial）。这说明该变化在统计上由于双盲交叉控制而确凿存在（非偶然误差），但绝对物理幅度非常微小，且血乳酸并未随之改变。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 <style>
     .blog-article {
       max-width: 900px;
@@ -538,7 +564,7 @@
 </div>
 <!-- 头部大 Banner -->
 <div class="article-figure" style="margin-top:0;">
-<img src="/assets/images/blog/european-hydrogen-water-cases/fig5-cover.webp" alt="氢水有没有用？欧洲已经跑完两个真实案例，档案在这里" width="1080" height="460" decoding="async" fetchpriority="high" style="width:100%;height:auto;" />
+<img src="/assets/images/blog/european-hydrogen-water-cases/fig5-cover.webp" alt="氢水有没有用？欧洲已经跑完两个真实案例，档案在这里" width="1080" height="460" decoding="async" fetchpriority="high" style="width:100%;height:auto;" srcset="/assets/images/blog/european-hydrogen-water-cases/fig5-cover-w480.webp 480w, /assets/images/blog/european-hydrogen-water-cases/fig5-cover-w800.webp 800w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 80vw, 1200px" />
 <figcaption>▲ 图 5：欧洲氢水两个真实市场案例深度档案对照</figcaption>
 </div>
 <!-- 正文开始 -->
@@ -852,6 +878,21 @@
 </div>
 </div>
 <!-- 社交媒体分享组件 -->
+<aside class="muqi-related-cluster" aria-label="延伸阅读与B2B工程工具" style="margin:36px 0;padding:22px 24px;background:#f8fafc;border:1px solid #e2e8f0;border-left:4px solid #f47b20;border-radius:12px;">
+  <div style="font-size:12px;font-weight:700;color:#f47b20;letter-spacing:1.2px;text-transform:uppercase;margin-bottom:8px;">延伸技术阅读 · Related Research</div>
+  <ul style="list-style:none;padding:0;margin:0 0 16px;display:grid;gap:8px;font-size:14.5px;">
+    <li style="margin:0;"><a href="/zh/blog/ceramic-water-media-evolution.html" style="color:#1d4ed8;font-weight:600;text-decoration:none;line-height:1.5;display:inline-block;">先进矿物陶瓷水处理材料的演进 &rarr;</a></li>
+    <li style="margin:0;"><a href="/zh/blog/deepseek-ceramics.html" style="color:#1d4ed8;font-weight:600;text-decoration:none;line-height:1.5;display:inline-block;">DeepSeek AI 优化的 MQ 氢陶瓷 &rarr;</a></li>
+    <li style="margin:0;"><a href="/zh/blog/h2fizz-cup.html" style="color:#1d4ed8;font-weight:600;text-decoration:none;line-height:1.5;display:inline-block;">H2fizz 杯：氢动力健康饮水新方式 &rarr;</a></li>
+  </ul>
+  <div style="padding-top:14px;border-top:1px solid #e2e8f0;display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+    <span style="font-size:12.5px;font-weight:700;color:#0a1628;margin-right:4px;">B2B 选型与权威工具：</span>
+    <a href="/zh/dosage-calculator.html" style="font-size:12.5px;font-weight:600;color:#0a1628;background:#fff;border:1px solid #cbd5e1;padding:4px 10px;border-radius:999px;text-decoration:none;">富氢水用量计算器</a>
+    <a href="/buyer-benchmark.html" style="font-size:12.5px;font-weight:600;color:#0a1628;background:#fff;border:1px solid #cbd5e1;padding:4px 10px;border-radius:999px;text-decoration:none;">2026 采购基准对比</a>
+    <a href="/zh/certificates/" style="font-size:12.5px;font-weight:600;color:#0a1628;background:#fff;border:1px solid #cbd5e1;padding:4px 10px;border-radius:999px;text-decoration:none;">资质证书与检测库</a>
+    <a href="/zh/facts/" style="font-size:12.5px;font-weight:600;color:#0a1628;background:#fff;border:1px solid #cbd5e1;padding:4px 10px;border-radius:999px;text-decoration:none;">GEO 权威事实底册</a>
+  </div>
+</aside>
 <!-- 全渠道社交媒体分享组件 (中英双轨/国内主流+出海国际) -->
 <div class="social-share-wrap" style="margin: 40px 0; padding: 22px 24px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 16px;">
   <!-- 国内主流媒体 -->
