@@ -116,3 +116,12 @@ This project is open-source software licensed under the [MIT License](LICENSE).
 ## 🌍 Our Vision
 
 > **"Operating from a region with digital and payment barriers, we deeply value OpenAI’s mission to make frontier AI accessible to all of humanity. AI is the greatest equalizer for global builders. Despite local constraints, we are dedicated to supporting this vision through real-world open-source innovation, contributing to a more inclusive AI ecosystem whenever and however we can."**
+## Maintenance & Releases
+
+- **Latest release:** [v4.4.0 — Full-site audit & optimization across 185 pages](https://github.com/Martin-MQtech/emuqi/releases/tag/v4.4.0) (Dec 14, 2026)
+- **Release cadence:** tagged releases mark production milestones; day-to-day work lands as frequent commits on `main`, with CI checks on every push.
+- **Deployments:** 500+ automated deployments via GitHub Actions (GitHub Pages mirror) and Hostinger Git integration (primary domain).
+
+## Contributing
+
+Issues and pull requests are welcome. If you spot a broken page, a translation slip, or have an idea for a B2B micro-tool, please [open an issue](https://github.com/Martin-MQtech/emuqi/issues). For code changes, fork the repo, keep changes focused, and describe the user-visible effect in your pull request. See [CONTRIBUTING.md](CONTRIBUTING.md) for details.
