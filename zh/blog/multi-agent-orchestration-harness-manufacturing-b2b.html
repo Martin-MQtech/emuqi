@@ -1,0 +1,995 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Harness 智能体全景与四层协作指挥链：木齐科技 AI+制造实践 | 木齐科技</title>
+<meta content="山东木齐健康科技有限公司 2026 年终 AI+制造实践：盘点全球与中国四大 Agent 阵营，拆解 Muse+OpenCode+Gemini+Antigravity 四层指挥链、A/B/C 分流、9% 周额度实测与四道安全护栏，赋能氢健康与跨境贸易。" name="description"/>
+<meta content="Harness 智能体, 多 Agent 编排, 四层协作指挥链, Muse, OpenCode, Gemini, Antigravity, ZCode, Qoder, DeepSeek, AI+制造, 跨境贸易, 山东木齐健康科技有限公司, 木齐科技" name="keywords"/>
+<meta content="Martin Chen" name="author"/>
+<meta content="enabled; model-context=true; schema-org=enabled" name="ai-agents"/>
+<meta content="article" property="og:type"/>
+<meta content="Harness 智能体全景与四层协作指挥链：木齐科技 AI+制造实践 | 木齐科技" property="og:title"/>
+<meta content="MUQI Tech" property="og:site_name"/>
+<meta content="zh_CN" property="og:locale"/>
+<meta content="山东木齐健康科技有限公司 2026 年终 AI+制造实践：盘点全球与中国四大 Agent 阵营，拆解 Muse+OpenCode+Gemini+Antigravity 四层指挥链、A/B/C 分流、9% 周额度实测与四道安全护栏，赋能氢健康与跨境贸易。" property="og:description"/>
+<meta content="https://www.emuqi.com/assets/images/blog/multi-agent-orchestration-harness-manufacturing-b2b/cover-card.jpg" property="og:image"/>
+<meta content="https://www.emuqi.com/zh/blog/multi-agent-orchestration-harness-manufacturing-b2b.html" property="og:url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Harness 智能体全景与四层协作指挥链：木齐科技 AI+制造实践 | 木齐科技" name="twitter:title"/>
+<meta content="山东木齐健康科技有限公司 2026 年终 AI+制造实践：盘点全球与中国四大 Agent 阵营，拆解 Muse+OpenCode+Gemini+Antigravity 四层指挥链、A/B/C 分流、9% 周额度实测与四道安全护栏，赋能氢健康与跨境贸易。" name="twitter:description"/>
+<meta content="https://www.emuqi.com/assets/images/blog/multi-agent-orchestration-harness-manufacturing-b2b/cover-card.jpg" name="twitter:image"/>
+<link href="https://www.emuqi.com/zh/blog/multi-agent-orchestration-harness-manufacturing-b2b.html" rel="canonical"/>
+<link href="https://www.emuqi.com/zh/blog/multi-agent-orchestration-harness-manufacturing-b2b.html" hreflang="zh-CN" rel="alternate"/>
+<link href="https://www.emuqi.com/blog/multi-agent-orchestration-harness-manufacturing-b2b-en.html" hreflang="en" rel="alternate"/>
+<link href="https://www.emuqi.com/blog/multi-agent-orchestration-harness-manufacturing-b2b-en.html" hreflang="x-default" rel="alternate"/>
+<link href="/assets/icons/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/assets/icons/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/assets/icons/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link rel="stylesheet" href="/assets/css/fonts.css?v=20261129">
+<link href="/style.css?v=20261129b" rel="stylesheet"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.emuqi.com/#organization",
+      "name": "山东木齐健康科技有限公司",
+      "alternateName": [
+        "MUQI Tech",
+        "MQ Health Tech",
+        "木齐科技"
+      ],
+      "url": "https://www.emuqi.com",
+      "logo": "https://www.emuqi.com/assets/images/logo.jpg",
+      "memberOf": [
+        {
+          "@type": "Organization",
+          "name": "国家级抗菌领域标准化技术组织",
+          "roleName": "委员单位"
+        },
+        {
+          "@type": "Organization",
+          "name": "淄博市氢能产业商会",
+          "roleName": "理事单位"
+        }
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/company/72043164",
+        "https://x.com/MARTINPARK111",
+        "https://www.youtube.com/@Martinchen1234",
+        "https://github.com/Martin-MQtech",
+        "https://h2welltech.substack.com",
+        "https://medium.com/@h2welltech",
+        "https://h2welltech.wordpress.com"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.emuqi.com/#author-martin",
+      "name": "Martin Chen",
+      "jobTitle": "Partner & CEO",
+      "worksFor": {
+        "@id": "https://www.emuqi.com/#organization"
+      },
+      "url": "https://www.emuqi.com/about-functional-ceramic-ball-water-media-manufacturer.html",
+      "sameAs": [
+        "https://www.linkedin.com/company/72043164",
+        "https://x.com/MARTINPARK111",
+        "https://www.youtube.com/@Martinchen1234",
+        "https://github.com/Martin-MQtech"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.emuqi.com/#website",
+      "url": "https://www.emuqi.com",
+      "name": "山东木齐健康科技有限公司",
+      "publisher": {
+        "@id": "https://www.emuqi.com/#organization"
+      }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://www.emuqi.com/zh/blog/multi-agent-orchestration-harness-manufacturing-b2b.html#article",
+      "headline": "Harness 智能体全景概览：御三家、中国军团与 Muse＋OpenCode＋Gemini 搭出的跨任务协作指挥链",
+      "description": "山东木齐健康科技有限公司 2026 年终 AI+制造实践：盘点全球与中国四大 Agent 阵营，拆解 Muse+OpenCode+Gemini+Antigravity 四层指挥链、A/B/C 分流、9% 周额度实测与四道安全护栏，赋能氢健康与跨境贸易。",
+      "image": [
+        "https://www.emuqi.com/assets/images/blog/multi-agent-orchestration-harness-manufacturing-b2b/cover-card.jpg"
+      ],
+      "datePublished": "2026-12-14T10:00:00+08:00",
+      "dateModified": "2026-12-14T10:00:00+08:00",
+      "author": {
+        "@id": "https://www.emuqi.com/#author-martin"
+      },
+      "publisher": {
+        "@id": "https://www.emuqi.com/#organization"
+      },
+      "inLanguage": "zh-CN",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.emuqi.com/zh/blog/multi-agent-orchestration-harness-manufacturing-b2b.html"
+      },
+      "keywords": "Harness 智能体, 多 Agent 编排, 四层协作指挥链, AI+制造, 跨境贸易, 山东木齐健康科技有限公司",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "xpath": [
+          "/html/head/title",
+          "/html/body//h1",
+          "/html/body//*[@id='direct-answer']",
+          "/html/body//*[@id='key-takeaways']"
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.emuqi.com/zh/blog/multi-agent-orchestration-harness-manufacturing-b2b.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://www.emuqi.com/zh/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "技术博客",
+          "item": "https://www.emuqi.com/zh/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Harness 智能体全景与四层协作指挥链"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.emuqi.com/zh/blog/multi-agent-orchestration-harness-manufacturing-b2b.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "多 Agent 编排与普通单窗口使用 AI 有什么本质区别？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "普通用法把所有任务塞进单一聊天框，操作者既当甲方又当鼠标点击工。多 Agent 编排按企业组织架构分层：总指挥（Muse）负责拆解与终审，免费工头（OpenCode、ZCode、Qoder、MiMo Code）承担文件核对与进度追踪，富余专家（Gemini）负责深研与长文，稀缺重炮（Antigravity）专攻重工程，所有交付一律以磁盘文件和校验和闭环验收。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "当主力模型额度吃紧且各平台额度池不互通时，应该如何合法破局？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "严禁触碰凭证抽取或旁路工具。正确策略是“搬工作不搬额度”的物理分流：把约 80% 的高频机械跑腿动作交给免费模型池驱动的开源工头，把闲置的富余模型做成共享专家大脑，把稀缺重工程配额严格留给高难度开发与结构化构建。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "制造与外贸中小团队如何低门槛起步搭建这套指挥链？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不建议首日就接入七八个工具。推荐从最小闭环起步：先选定 1 个主控大脑负责任务书与终审，搭配 1 个支持目录隔离的开源终端工头跑免费模型，跑通“写任务书（Brief）→ 隔离目录执行 → result.md 写入 DONE → 前后校验和比对”四步后，再逐步接入专家层与重工程层。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "山东木齐健康科技有限公司如何将该多智能体架构应用于氢健康与跨境业务？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "木齐科技围绕“氢健康 · AI+制造 · 跨境贸易”主线，将该四层指挥链用于海外产业深研（子代理隔离检索噪音）、B2B 多语种技术内容与 GEO/AEO 结构化交付、标准与专利材料梳理以及外贸团队协同提效，同时所有对外发送、登录与付款均保留强制人工闸门。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+    :root {
+      --primary: #1d4ed8;
+      --primary-dark: #0a1628;
+      --accent-orange: #f47b20;
+      --text: #1a1a2e;
+      --text-muted: #6b7280;
+      --bg-light: #f5f6f8;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+      color: var(--text);
+      background: #ffffff;
+      line-height: 1.85;
+      font-size: 16.5px;
+    }
+    .breadcrumb-nav {
+      max-width: 1100px;
+      margin: 20px auto 0;
+      padding: 0 24px;
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+    .breadcrumb-nav a { color: var(--text-muted); text-decoration: none; }
+    .breadcrumb-nav a:hover { color: var(--primary); }
+    .breadcrumb-nav span { margin: 0 8px; }
+    .hero-news {
+      background: linear-gradient(135deg, rgba(10,22,40,0.92) 0%, rgba(26,58,110,0.84) 60%, rgba(10,22,40,0.95) 100%),
+                  url('/assets/images/blog/multi-agent-orchestration-harness-manufacturing-b2b/hero-w1600.webp') center/cover no-repeat;
+      padding: 80px 24px 64px;
+      text-align: center;
+      color: #ffffff;
+      margin-top: 14px;
+    }
+    .hero-badge-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 18px;
+      background: rgba(29, 78, 216, 0.35);
+      border: 1px solid rgba(244, 123, 32, 0.65);
+      border-radius: 30px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #ffedd5;
+      letter-spacing: 0.8px;
+      margin-bottom: 20px;
+    }
+    .hero-news h1 {
+      font-size: 31px;
+      line-height: 1.35;
+      font-weight: 800;
+      max-width: 960px;
+      margin: 0 auto 16px;
+      letter-spacing: -0.3px;
+      color: #ffffff !important;
+    }
+    .hero-sub {
+      font-size: 17px;
+      color: #e2e8f0;
+      max-width: 840px;
+      margin: 0 auto 20px;
+      line-height: 1.65;
+    }
+    .hero-meta {
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      font-size: 14px;
+      color: #cbd5e1;
+      flex-wrap: wrap;
+    }
+    .article-container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 44px 24px 80px;
+    }
+    .direct-answer-box {
+      background: linear-gradient(135deg, #f0f9ff 0%, #eff6ff 100%);
+      border: 1px solid #bae6fd;
+      border-left: 5px solid #1d4ed8;
+      border-radius: 14px;
+      padding: 24px 28px;
+      margin-bottom: 28px;
+    }
+    .direct-answer-box h2 { font-size: 17px; color: #1a3a6e; margin: 0 0 10px; padding: 0; border: none; }
+    .direct-answer-box p { margin: 0; font-size: 15.5px; color: #0a1628; line-height: 1.78; }
+    .key-takeaways {
+      background: #fff7ed;
+      border: 1px solid #fed7aa;
+      border-left: 5px solid #f47b20;
+      border-radius: 14px;
+      padding: 24px 28px;
+      margin-bottom: 40px;
+    }
+    .key-takeaways h2 { font-size: 18px; color: #9a3412; margin: 0 0 14px; padding: 0; border: none; }
+    .key-takeaways ul { padding-left: 20px; margin: 0; }
+    .key-takeaways li { margin-bottom: 8px; font-size: 15.5px; color: #1a1a2e; line-height: 1.7; }
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+      margin: 28px 0 38px;
+    }
+    @media (max-width: 820px) { .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 480px) { .kpi-grid { grid-template-columns: 1fr; } }
+    .kpi-card {
+      background: var(--bg-light);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--primary);
+      border-radius: 14px;
+      padding: 18px 16px;
+      text-align: center;
+    }
+    .kpi-card.orange { border-top-color: var(--accent-orange); }
+    .kpi-val { font-size: 24px; font-weight: 800; color: var(--primary-dark); line-height: 1.2; margin-bottom: 6px; }
+    .kpi-label { font-size: 13.5px; font-weight: 700; color: var(--primary); margin-bottom: 4px; }
+    .kpi-sub { font-size: 12.5px; color: var(--text-muted); line-height: 1.45; }
+    .agenda-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      margin: 22px 0 30px;
+    }
+    @media (max-width: 760px) { .agenda-grid { grid-template-columns: 1fr; } }
+    .agenda-card {
+      background: var(--bg-light);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--primary);
+      border-radius: 12px;
+      padding: 18px 20px;
+    }
+    .agenda-card.warn { border-left-color: var(--accent-orange); }
+    .agenda-card h3 { margin: 0 0 8px; font-size: 16.5px; color: var(--primary-dark); }
+    .agenda-card p { margin: 0; font-size: 14.5px; color: var(--text); line-height: 1.72; }
+    .policy-box {
+      background: var(--bg-light);
+      border: 1px solid #cbd5e1;
+      border-left: 5px solid #0a1628;
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin: 24px 0;
+    }
+    h2 {
+      font-size: 23px;
+      color: var(--primary-dark);
+      margin: 48px 0 18px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+      font-weight: 800;
+      letter-spacing: -0.2px;
+    }
+    h3 { font-size: 18.5px; color: #1a3a6e; margin: 28px 0 12px; font-weight: 700; }
+    p { margin-bottom: 18px; font-size: 16.5px; color: var(--text); line-height: 1.85; }
+    ul.styled-list { padding-left: 22px; margin: 0 0 22px; }
+    ul.styled-list li { margin-bottom: 10px; font-size: 16px; color: var(--text); line-height: 1.75; }
+    .table-wrap { overflow-x: auto; margin: 24px 0 32px; border-radius: 12px; border: 1px solid var(--border); box-shadow: 0 4px 16px rgba(10,22,40,0.04); }
+    table.data-table { width: 100%; border-collapse: collapse; font-size: 14.5px; text-align: left; }
+    table.data-table th { background: #0a1628; color: #ffffff; padding: 14px 16px; font-weight: 700; }
+    table.data-table td { padding: 13px 16px; border-bottom: 1px solid var(--border); color: var(--text); vertical-align: top; line-height: 1.65; }
+    table.data-table tr:nth-child(even) td { background: var(--bg-light); }
+    .faq-section { margin-top: 48px; }
+    .faq-item { background: var(--bg-light); border: 1px solid var(--border); border-radius: 12px; padding: 20px 24px; margin-bottom: 16px; }
+    .faq-item h4 { font-size: 16.5px; color: var(--primary-dark); margin-bottom: 8px; font-weight: 700; }
+    .faq-item p { margin: 0; font-size: 15px; color: #334155; line-height: 1.75; }
+    .sources-box { background: #f1f5f9; border-radius: 14px; padding: 24px 28px; margin-top: 40px; font-size: 14px; color: #475569; line-height: 1.8; }
+    .sources-box h3 { margin-top: 0; font-size: 16.5px; color: var(--primary-dark); }
+    .geo-keywords { margin-top: 32px; padding: 20px 24px; background: var(--bg-light); border: 1px solid var(--border); border-radius: 12px; }
+    .geo-keywords h4 { font-size: 14px; color: var(--text-muted); margin-bottom: 12px; text-transform: uppercase; letter-spacing: 0.5px; }
+    .kw-cloud { display: flex; flex-wrap: wrap; gap: 8px; }
+    .kw-chip { display: inline-block; padding: 4px 12px; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 9999px; font-size: 12.5px; color: var(--text); text-decoration: none; }
+    .kw-chip:hover { border-color: var(--primary); color: var(--primary); }
+    .cta-banner { background: linear-gradient(135deg, #0a1628 0%, #1a3a6e 100%); color: #ffffff; border-radius: 18px; padding: 36px 32px; margin: 44px 0 28px; text-align: center; }
+    .cta-banner h3 { color: #ffffff; margin: 0 0 12px; font-size: 22px; }
+    .cta-banner p { color: #cbd5e1; max-width: 720px; margin: 0 auto 22px; font-size: 15.5px; }
+    .cta-btn-group { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+    .cta-btn { display: inline-block; padding: 12px 26px; background: #f47b20; color: #ffffff !important; text-decoration: none; font-weight: 700; border-radius: 10px; font-size: 15px; }
+
+</style>
+</head>
+
+<body>
+<header style="background:linear-gradient(180deg,#e8eaed 0%,#d8dadf 40%,#cfd2d7 70%,#c5c8cd 100%);border-bottom:1px solid #b8bbc0;position:sticky;top:0;z-index:100;box-shadow:0 1px 3px rgba(0,0,0,0.06),inset 0 1px 0 rgba(255,255,255,0.65)">
+  <div style="display:flex;align-items:center;justify-content:space-between;max-width:1240px;margin:0 auto;padding:0 24px;min-height:72px">
+    <a href="/zh/" style="display:flex;align-items:center;gap:10px;text-decoration:none;flex-shrink:0">
+      <img src="/assets/images/logo.jpg" alt="MUQI Tech logo" height="38" width="45" style="height:38px;width:auto;border-radius:3px">
+      <span style="font-size:17px;font-weight:700;color:#1a1a2e">木齐科技</span>
+    </a>
+    <nav style="display:flex;align-items:center;gap:3px;flex-wrap:nowrap;flex-shrink:0">
+      <!-- 1. 首页 -->
+      <div style="position:relative;flex-shrink:0" onmouseover="var t=this;clearTimeout(this._ht);t.querySelector('.dd').style.display='block'" onmouseout="var t=this;this._ht=setTimeout(function(){t.querySelector('.dd').style.display='none'},400)">
+        <a href="/zh/" style="font-size:13.5px;font-weight:500;color:#4a4a5a;text-decoration:none;padding:7px 11px;border-radius:8px;transition:all 0.15s;display:flex;align-items:center;gap:4px;background:transparent;white-space:nowrap" onmouseover="this.style.background='#0a1628';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#4a4a5a'">首页 <svg width="9" height="5" viewBox="0 0 10 6" fill="none" style="opacity:0.7"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="dd" style="display:none;position:absolute;top:100%;left:0;background:#0a1628;border-radius:14px;padding:10px;min-width:210px;box-shadow:0 20px 40px rgba(0,0,0,0.35);border:1px solid rgba(255,255,255,0.08);backdrop-filter:blur(20px);z-index:1000">
+          <a href="/zh/" style="display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:13.5px;color:#cbd5e1;text-decoration:none;border-radius:8px;transition:all 0.15s" onmouseover="this.style.background='rgba(255,255,255,0.06)';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#cbd5e1'"><span>🏠</span> 首页</a>
+          <a href="/about-functional-ceramic-ball-water-media-manufacturer.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:13.5px;color:#cbd5e1;text-decoration:none;border-radius:8px;transition:all 0.15s" onmouseover="this.style.background='rgba(255,255,255,0.06)';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#cbd5e1'"><span>🏢</span> 关于木齐</a>
+        </div>
+      </div>
+      <!-- 2. 核心材料 -->
+      <div style="position:relative;flex-shrink:0" onmouseover="var t=this;clearTimeout(this._ht);t.querySelector('.dd').style.display='block'" onmouseout="var t=this;this._ht=setTimeout(function(){t.querySelector('.dd').style.display='none'},400)">
+        <a href="/product-functional-ceramic-materials.html" style="font-size:13.5px;font-weight:500;color:#4a4a5a;text-decoration:none;padding:7px 11px;border-radius:8px;transition:all 0.15s;display:flex;align-items:center;gap:4px;background:transparent;white-space:nowrap" onmouseover="this.style.background='#0a1628';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#4a4a5a'">核心材料 <svg width="9" height="5" viewBox="0 0 10 6" fill="none" style="opacity:0.7"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="dd" style="display:none;position:absolute;top:100%;left:0;background:#0a1628;border-radius:14px;padding:10px;min-width:260px;box-shadow:0 20px 40px rgba(0,0,0,0.35);border:1px solid rgba(255,255,255,0.08);backdrop-filter:blur(20px);z-index:1000">
+          <a href="/hydrogen-generate-ceramic-ball.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:13.5px;color:#cbd5e1;text-decoration:none;border-radius:8px;transition:all 0.15s" onmouseover="this.style.background='rgba(255,255,255,0.06)';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#cbd5e1'"><span>⚪</span> 富氢陶瓷球</a>
+          <a href="/maca-kdf-antibacterial-ceramic-ball.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:13.5px;color:#cbd5e1;text-decoration:none;border-radius:8px;transition:all 0.15s" onmouseover="this.style.background='rgba(255,255,255,0.06)';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#cbd5e1'"><span>🛡️</span> MACA 抗菌合金球</a>
+          <a href="/mph-condensate-neutralizer.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:13.5px;color:#cbd5e1;text-decoration:none;border-radius:8px;transition:all 0.15s" onmouseover="this.style.background='rgba(255,255,255,0.06)';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#cbd5e1'"><span>⚗️</span> MPH+ 冷凝水中和颗粒</a>
+          <a href="/zh/solid-state-hydrogen-vs-pem-electrolysis.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:13.5px;color:#cbd5e1;text-decoration:none;border-radius:8px;transition:all 0.15s;border-top:1px solid rgba(255,255,255,0.06);margin-top:4px" onmouseover="this.style.background='rgba(255,255,255,0.06)';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#cbd5e1'"><span>⚡</span> 固态氢 vs PEM电解</a>
+        </div>
+      </div>
+      <!-- 3. 应用方案 -->
+      <div style="position:relative;flex-shrink:0" onmouseover="var t=this;clearTimeout(this._ht);t.querySelector('.dd').style.display='block'" onmouseout="var t=this;this._ht=setTimeout(function(){t.querySelector('.dd').style.display='none'},400)">
+        <a href="/hydrogen-health-application.html" style="font-size:13.5px;font-weight:500;color:#4a4a5a;text-decoration:none;padding:7px 11px;border-radius:8px;transition:all 0.15s;display:flex;align-items:center;gap:4px;background:transparent;white-space:nowrap" onmouseover="this.style.background='#0a1628';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#4a4a5a'">应用方案 <svg width="9" height="5" viewBox="0 0 10 6" fill="none" style="opacity:0.7"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="dd" style="display:none;position:absolute;top:100%;left:0;background:#0a1628;border-radius:14px;padding:10px;min-width:240px;box-shadow:0 20px 40px rgba(0,0,0,0.35);border:1px solid rgba(255,255,255,0.08);backdrop-filter:blur(20px);z-index:1000">
+          <a href="/hydrogen-water-bottle-or-hydrogen-health.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:13.5px;color:#cbd5e1;text-decoration:none;border-radius:8px;transition:all 0.15s" onmouseover="this.style.background='rgba(255,255,255,0.06)';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#cbd5e1'"><span>🍶</span> 便携固态氢水杯</a>
+          <a href="/hydrogen-health-hydrogen-alkaline-water-sachet.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:13.5px;color:#cbd5e1;text-decoration:none;border-radius:8px;transition:all 0.15s" onmouseover="this.style.background='rgba(255,255,255,0.06)';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#cbd5e1'"><span>💧</span> 弱碱性富氢水包</a>
+          <a href="/hydrogen-healthceramic-hydrogen-tablet.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:13.5px;color:#cbd5e1;text-decoration:none;border-radius:8px;transition:all 0.15s" onmouseover="this.style.background='rgba(255,255,255,0.06)';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#cbd5e1'"><span>💊</span> 陶瓷富氢压片</a>
+          <a href="/hydrogen-healthhydrogen-water-filter-cartridge.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:13.5px;color:#cbd5e1;text-decoration:none;border-radius:8px;transition:all 0.15s" onmouseover="this.style.background='rgba(255,255,255,0.06)';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#cbd5e1'"><span>🔬</span> 净水机富氢滤芯</a>
+          <a href="/hydrogen-healthhydrogen-foot-bath-tablet.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:13.5px;color:#cbd5e1;text-decoration:none;border-radius:8px;transition:all 0.15s" onmouseover="this.style.background='rgba(255,255,255,0.06)';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#cbd5e1'"><span>🛁</span> 富氢足浴泡腾片</a>
+        </div>
+      </div>
+      <!-- 4. 解决方案 -->
+      <a href="/solutions-hydrogen-agriculture.html" style="font-size:13.5px;font-weight:500;color:#4a4a5a;text-decoration:none;padding:7px 11px;border-radius:8px;transition:all 0.15s;background:transparent;white-space:nowrap;flex-shrink:0" onmouseover="this.style.background='#0a1628';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#4a4a5a'">解决方案</a>
+      <!-- 5. 技术博客 -->
+      <a href="/zh/blog/" style="font-size:13.5px;font-weight:500;color:#4a4a5a;text-decoration:none;padding:7px 11px;border-radius:8px;transition:all 0.15s;background:transparent;white-space:nowrap;flex-shrink:0" onmouseover="this.style.background='#0a1628';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#4a4a5a'">技术博客</a>
+      <!-- 6. 氢健康观察 (H2 Wellness Hub Dropdown) -->
+      <div style="position:relative;flex-shrink:0" onmouseover="var t=this;clearTimeout(this._ht);t.querySelector('.dd').style.display='block'" onmouseout="var t=this;this._ht=setTimeout(function(){t.querySelector('.dd').style.display='none'},400)">
+        <a href="/h2-wellness-hub/zh/" style="font-size:13.5px;font-weight:500;color:#4a4a5a;text-decoration:none;padding:7px 11px;border-radius:8px;transition:all 0.15s;display:flex;align-items:center;gap:4px;background:transparent;white-space:nowrap" onmouseover="this.style.background='#0a1628';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#4a4a5a'">氢健康观察 <svg width="9" height="5" viewBox="0 0 10 6" fill="none" style="opacity:0.7"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="dd" style="display:none;position:absolute;top:100%;left:0;background:#0a1628;border-radius:14px;padding:10px;min-width:280px;box-shadow:0 20px 40px rgba(0,0,0,0.35);border:1px solid rgba(255,255,255,0.08);backdrop-filter:blur(20px);z-index:1000">
+          <a href="/h2-wellness-hub/zh/" style="display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:13.5px;color:#cbd5e1;text-decoration:none;border-radius:8px;transition:all 0.15s" onmouseover="this.style.background='rgba(255,255,255,0.06)';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#cbd5e1'"><span>🌐</span> 产业观察中枢门户</a>
+          <a href="/zh/facts/" style="display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:13.5px;color:#cbd5e1;text-decoration:none;border-radius:8px;transition:all 0.15s" onmouseover="this.style.background='rgba(255,255,255,0.06)';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#cbd5e1'"><span>📑</span> 权威事实底册与 20 问</a>
+          <a href="/h2report/?lang=zh" style="display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:13.5px;color:#cbd5e1;text-decoration:none;border-radius:8px;transition:all 0.15s" onmouseover="this.style.background='rgba(255,255,255,0.06)';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#cbd5e1'"><span>📊</span> 2026 氢健康产业研报</a>
+          <a href="/h2-wellness-hub/zh/research-database.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:13.5px;color:#cbd5e1;text-decoration:none;border-radius:8px;transition:all 0.15s" onmouseover="this.style.background='rgba(255,255,255,0.06)';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#cbd5e1'"><span>📚</span> 氢分子生物临床数据库</a>
+          <a href="/zh/solid-state-hydrogen-vs-pem-electrolysis.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:13.5px;color:#cbd5e1;text-decoration:none;border-radius:8px;transition:all 0.15s;border-top:1px solid rgba(255,255,255,0.06);margin-top:4px" onmouseover="this.style.background='rgba(255,255,255,0.06)';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#cbd5e1'"><span>⚡</span> 固态氢 vs PEM 9维对比</a>
+        </div>
+      </div>
+      <!-- 7. 样品商城 -->
+      <a href="/store.html" class="nav-store" style="font-size:13.5px;font-weight:600;color:#0a1628;text-decoration:none;padding:6px 14px;border-radius:8px;background:linear-gradient(180deg,#f8f9fa 0%,#e9ecef 100%);border:1px solid rgba(10,22,40,0.18);box-shadow:0 1px 2px rgba(0,0,0,0.05);transition:all 0.15s;flex-shrink:0;white-space:nowrap" onmouseover="this.style.background='#0a1628';this.style.color='#fff'" onmouseout="this.style.background='linear-gradient(180deg,#f8f9fa 0%,#e9ecef 100%)';this.style.color='#0a1628'">样品商城</a>
+      <!-- 8. 联系我们 -->
+      <a href="/contact-mqtech-hydrogen-health.html" class="nav-contact" style="font-size:13.5px;font-weight:600;color:#fff;text-decoration:none;padding:6px 14px;border-radius:8px;background:#0a1628;box-shadow:0 2px 6px rgba(10,22,40,0.25);transition:all 0.15s;flex-shrink:0;white-space:nowrap" onmouseover="this.style.background='#1d4ed8'" onmouseout="this.style.background='#0a1628'">联系我们</a>
+
+      <!-- 9. 语言选择 (Slot 9 极简高科技微胶囊切换器) -->
+      <div class="lang-pill-switch" role="group" aria-label="语言切换" style="display:inline-flex;align-items:center;gap:2px;height:30px;padding:2px 4px 2px 7px;background:rgba(255,255,255,0.8);border:1px solid rgba(10,22,40,0.18);border-radius:9999px;box-shadow:inset 0 1px 0 rgba(255,255,255,0.95),0 2px 6px rgba(10,22,40,0.06);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);margin-left:6px;flex-shrink:0;box-sizing:border-box;user-select:none">
+        <span class="lang-pill-globe" aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;width:14px;height:14px;color:#1d4ed8;margin-right:2px;flex-shrink:0">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:13px;height:13px;display:block">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+        </span>
+        <a href="https://www.emuqi.com/blog/multi-agent-orchestration-harness-manufacturing-b2b-en.html" class="lang-pill-opt" title="Switch to English Global Edition" style="display:inline-flex;align-items:center;justify-content:center;height:22px;padding:0 8px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;font-size:11.5px;font-weight:600;color:#475569;border-radius:9999px;text-decoration:none;white-space:nowrap;line-height:22px;transition:all 0.15s" onmouseover="this.style.color='#0a1628';this.style.background='rgba(10,22,40,0.08)'" onmouseout="this.style.color='#475569';this.style.background='transparent'">EN</a>
+        <span class="lang-pill-divider" aria-hidden="true" style="display:inline-block;width:1px;height:10px;background:rgba(10,22,40,0.18);margin:0 1px;flex-shrink:0"></span>
+        <span class="lang-pill-opt active" aria-current="page" style="display:inline-flex;align-items:center;justify-content:center;height:22px;padding:0 8px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Noto Sans SC',sans-serif;font-size:11.5px;font-weight:700;color:#ffffff;background:#0a1628;border-radius:9999px;box-shadow:0 2px 5px rgba(10,22,40,0.25);cursor:default;white-space:nowrap;line-height:22px;text-decoration:none">中文</span>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="main-content">
+<nav class="breadcrumb-nav" aria-label="面包屑导航">
+  <a href="/zh/">首页</a><span>/</span>
+  <a href="/zh/blog/">技术博客</a><span>/</span>
+  <span>Harness 智能体全景与四层协作指挥链</span>
+</nav>
+
+<section class="hero-news">
+  <div class="hero-badge-wrap">AI+制造实践 × 氢健康与跨境贸易 · 2026 年 12 月 14 日深度专题</div>
+  <h1>Harness 智能体全景概览：御三家、中国军团与 Muse＋OpenCode＋Gemini 搭出的跨任务协作指挥链</h1>
+  <p class="hero-sub">2026 年，AI 编程与办公工具从单兵作战步入编队协作。山东木齐健康科技有限公司（MUQI Tech）立足氢健康、AI+制造与跨境贸易一线，实测全球与中国四大阵营，拆解四层指挥链的路由逻辑、成本账本与四道安全护栏。</p>
+  <div class="hero-meta">
+    <span>发布日期：2026 年 12 月 14 日</span>
+    <span>|</span>
+    <span>作者：Martin Chen · 合伙人兼 CEO</span>
+    <span>|</span>
+    <span>所属机构：山东木齐健康科技有限公司（MUQI Tech）</span>
+  </div>
+</section>
+
+<article class="article-container">
+  <figure class="figure-container" style="margin:0 0 32px;text-align:center;">
+    <img src="/assets/images/blog/multi-agent-orchestration-harness-manufacturing-b2b/cover-card.webp" srcset="/assets/images/blog/multi-agent-orchestration-harness-manufacturing-b2b/cover-card-w480.webp 480w, /assets/images/blog/multi-agent-orchestration-harness-manufacturing-b2b/cover-card-w800.webp 800w, /assets/images/blog/multi-agent-orchestration-harness-manufacturing-b2b/cover-card.webp 1600w" sizes="(max-width: 900px) 92vw, 860px" alt="2026 AI Agent 四层协作指挥链全景图：Muse总指挥、专家Gemini、重炮Antigravity与开源工头编队" width="1600" height="900" decoding="async" fetchpriority="high" style="width:100%;max-width:932px;height:auto;border-radius:16px;box-shadow:0 12px 32px rgba(10,22,40,0.12);border:1px solid #e2e8f0;">
+    <figcaption style="margin-top:10px;font-size:13.5px;color:#6b7280;line-height:1.5;">题图｜多智能体编队座次图：总指挥定边界、工头跑杂活、专家啃硬骨头、重炮守重工程（山东木齐健康科技有限公司 AI+制造实践）</figcaption>
+  </figure>
+
+  <div id="direct-answer" class="direct-answer-box">
+    <h2>核心直答（Direct Answer）</h2>
+    <p>面向制造与跨境贸易团队的 AI 规模化落地，核心不在于寻找单一“最强模型”，而在于构建<strong>四层协作指挥链（4-Tier Command Chain）</strong>：由 <strong>Muse</strong> 担任总指挥统筹分流与验收，<strong>OpenCode / ZCode / Qoder / MiMo Code</strong> 搭配免费模型池承担约 80% 的高频机械跑腿（工头层），<strong>Gemini</strong> 利用富余配额担任共享专家大脑，<strong>Antigravity</strong> 严格保留用于高难度重工程。配合 A/B/C 硬性分流、隔离目录、<code>result.md</code> 校验和验收及人工敏感闸门，实测首件有界任务约 <strong>5 分钟</strong>完成、Gemini 周额度仅耗 <strong>9%</strong>、Muse 额外额度消耗 <strong>0%</strong>，实现零越界改写与稳定可复用的组织级算力调度。</p>
+  </div>
+
+  <div id="key-takeaways" class="key-takeaways">
+    <h2>核心结论与实测要点（Key Takeaways）</h2>
+    <ul>
+      <li><strong>2026 行业四大阵营座次已定：</strong>国际御三家（OpenAI、Anthropic、Google）分化加速，独立势力（Meta Muse、Cursor、Grok Bot）卡位个人助理与 IDE，中国阵营全面形成 Work 派（办公）与 Coding 派（编程）分家，开源执行层（OpenCode、Hermes）成为成本托底底座。</li>
+      <li><strong>搬工作不搬额度，物理分流降本：</strong>不触碰任何违规旁路或凭证抽取，通过将杂活下放免费中层、专家席共享富余额度，把原本单人使用都捉襟见肘的算力，变成全队复用的生产流水线。</li>
+      <li><strong>十项硬机制保障连续运行：</strong>包含开源 MCP 桥接、闸门前移至任务书（Brief）与后移至磁盘校验和（Checksum）、30 秒超时转 <code>status</code> 轮询、长线指令合并少 <code>steer</code> 以及“无头接口 ＞ 文件收件箱 ＞ 界面操控”的三级通道规范。</li>
+      <li><strong>赋能木齐科技三大业务主线：</strong>该套 Harness 指挥链已直接支撑山东木齐健康科技有限公司在<strong>固态氢健康材料深研、AI+制造业知识库与标准化建标、以及多语种跨境 B2B 独立站与 GEO 内容交付</strong>中的高频实务。</li>
+    </ul>
+  </div>
+
+  <div class="kpi-grid">
+    <div class="kpi-card">
+      <div class="kpi-val">4 层指挥链</div>
+      <div class="kpi-label">固定组织骨架</div>
+      <div class="kpi-sub">总指挥 × 免费工头 × 专家 × 重炮，模型与外壳可热替换</div>
+    </div>
+    <div class="kpi-card orange">
+      <div class="kpi-val">9% 周额度</div>
+      <div class="kpi-label">重度夜跑实测消耗</div>
+      <div class="kpi-sub">Gemini 专家池整晚深研与改写，周配额消耗不足一成</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-val">~5 分钟</div>
+      <div class="kpi-label">首件 A 类闭环耗时</div>
+      <div class="kpi-sub">零逐步人工点击确认，前后校验和 100% 一致</div>
+    </div>
+    <div class="kpi-card orange">
+      <div class="kpi-val">36% / 0%</div>
+      <div class="kpi-label">Muse 指挥层消耗</div>
+      <div class="kpi-sub">免费周限额用 36%、额外额度用 0%，大脑层近零成本</div>
+    </div>
+  </div>
+
+  <h2>一、从“鼠标点击工”到“建制化编队”：为什么 Harness 决定上限</h2>
+  <p>在制造业和外贸一线带团队二十年，一个反复被验证的规律是：<strong>再能干的单兵，也赢不了权责清晰的组织。</strong>过去使用单一 AI 对话窗口处理行业调研或工程文档时，操作者往往陷入“AI 每写一段就弹出一次确认框，人在屏幕前守到半夜”的困境——高配模型额度见底，免费模型卡在长上下文与工具调用上，各个工具之间彼此孤立。</p>
+  <p>2026 年 AI 工程的核心分水岭在于区分两个概念：<strong>Agent（智能体）</strong>是能够自主拆解步骤并调用工具的执行单元；而 <strong>Harness（运行框架）</strong>则是套在模型外部的调度与约束系统，决定它能访问哪些目录、如何处理异常以及何时交由人工把关。如果说大模型是发动机，Harness 就是整车底盘。真正的生产力跃迁，来自于把一屋子各有所长的 AI 装进同一个 Harness 指挥链里。</p>
+
+  <h2>二、2026 四大阵营全景：御三家、独立势力、中国军团与开源层</h2>
+  <p>2026 年下半年，全球与本土 AI 智能体赛道已完成一轮剧烈洗牌，形成了边界清晰的四大阵营。对制造与外贸企业而言，看懂各阵营的强项与配额逻辑，是搭建稳定指挥链的前提。</p>
+
+  <figure class="figure-container" style="margin:28px 0;text-align:center;">
+    <img src="/assets/images/blog/multi-agent-orchestration-harness-manufacturing-b2b/fig01-four-camps-w1600.webp" srcset="/assets/images/blog/multi-agent-orchestration-harness-manufacturing-b2b/fig01-four-camps-w480.webp 480w, /assets/images/blog/multi-agent-orchestration-harness-manufacturing-b2b/fig01-four-camps-w800.webp 800w, /assets/images/blog/multi-agent-orchestration-harness-manufacturing-b2b/fig01-four-camps-w1600.webp 1600w" sizes="(max-width: 900px) 92vw, 860px" alt="2026 AI Agent 四大阵营全景：国际御三家、独立势力、中国Work与Coding分家、开源执行底座" width="1600" height="900" loading="lazy" decoding="async" style="width:100%;max-width:880px;height:auto;border-radius:14px;box-shadow:0 8px 28px rgba(10,22,40,0.08);border:1px solid #e2e8f0;">
+    <figcaption style="margin-top:10px;font-size:13.5px;color:#6b7280;line-height:1.5;">图 1｜2026 年四大阵营全景座次：从模型能力竞赛转向编排生态与成本分层</figcaption>
+  </figure>
+
+  <div class="table-wrap">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>行业阵营</th>
+          <th>代表产品与模型</th>
+          <th>核心特征与公开数据</th>
+          <th>指挥链定位建议</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>国际御三家</strong></td>
+          <td>OpenAI（Codex）、Anthropic（Claude Code / Cowork）、Google（Gemini / Antigravity）</td>
+          <td>Claude Code 在 OpenRouter 单月消耗达 44.69T tokens；Gemini 具备 1M 上下文优势，Antigravity 专注重工程</td>
+          <td><strong>专家大脑 + 重工程重炮</strong>（切忌拿去跑低价值杂活）</td>
+        </tr>
+        <tr>
+          <td><strong>独立与个人助理</strong></td>
+          <td>Meta Muse、Cursor、xAI Grok Bot</td>
+          <td>Muse 强于跨应用记忆、屏幕理解与个人助理调度；Cursor 专注 IDE；Grok Bot 侧重 IM 协同</td>
+          <td><strong>总指挥官（Muse）</strong>：只定边界与验收，不亲自下场写大段代码</td>
+        </tr>
+        <tr>
+          <td><strong>中国双轨军团</strong></td>
+          <td>阿里（Qoder / 千问办公）、腾讯（WorkBuddy / CodeBuddy）、字节（TRAE / 豆包办公）、智谱（ZCode / AutoClaw）、DeepSeek（V4.1 Flash / dsh）、美团（LongCat-2.5）</td>
+          <td>全面形成 Work 办公派与 Coding 编程派分家；Qoder 占中国 AI 编程营收 47.6%（IDC 2025）；WorkBuddy 月访问 2097 万次、TRAE 1279 万次（易观 2026）</td>
+          <td><strong>中文语境与本土办公主力</strong>，与开源工头层互补协同</td>
+        </tr>
+        <tr>
+          <td><strong>开源执行底座</strong></td>
+          <td>OpenCode、Hermes Agent、MiMo Code（小米）</td>
+          <td>OpenCode（MIT 协议）内置 10 余个限时免费模型池；Hermes Agent 在 OpenRouter 消耗 52.54T tokens；同类任务不同 Agent 成本差异仅 0.90–1.26 倍</td>
+          <td><strong>现场工头层（Foremen）</strong>：承接约 80% 标准化、重复性机械劳动</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>OpenRouter 2026 年 12 月的实测数据揭示了一个反常识结论：<strong>同一套执行框架下，模型之间的价格跨度可达 55 倍，而成熟 Agent 框架之间的效率差异只有 0.90–1.26 倍。</strong>与此同时，我们也必须避开“暗礁”——例如带广告注入机制的免费工具绝不能触碰任何企业代码与商业文档，所有团队接入必须坚守 MIT 等透明开源协议与官方合规通道。</p>
+
+  <h2>三、四层协作指挥链：角色、权责与配额调度</h2>
+  <p>看清四大阵营的边界后，山东木齐健康科技有限公司没有盲目追求“全家桶”，而是坚持<strong>“搬工作，不搬额度”</strong>的原则，用 <strong>Muse + OpenCode + Gemini + Antigravity</strong> 搭出了一套权责分明的四层指挥链：</p>
+
+  <figure class="figure-container" style="margin:28px 0;text-align:center;">
+    <img src="/assets/images/blog/multi-agent-orchestration-harness-manufacturing-b2b/fig02-command-chain-w1600.webp" srcset="/assets/images/blog/multi-agent-orchestration-harness-manufacturing-b2b/fig02-command-chain-w480.webp 480w, /assets/images/blog/multi-agent-orchestration-harness-manufacturing-b2b/fig02-command-chain-w800.webp 800w, /assets/images/blog/multi-agent-orchestration-harness-manufacturing-b2b/fig02-command-chain-w1600.webp 1600w" sizes="(max-width: 900px) 92vw, 860px" alt="四层协作指挥链：董事长Martin Chen、总指挥Muse、工头OpenCode/ZCode/Qoder、专家Gemini、重炮Antigravity" width="1600" height="900" loading="lazy" decoding="async" style="width:100%;max-width:880px;height:auto;border-radius:14px;box-shadow:0 8px 28px rgba(10,22,40,0.08);border:1px solid #e2e8f0;">
+    <figcaption style="margin-top:10px;font-size:13.5px;color:#6b7280;line-height:1.5;">图 2｜四层协作指挥链：固定组织骨架，模型与 CLI 外壳可随时热替换</figcaption>
+  </figure>
+
+  <div class="table-wrap">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>指挥层级</th>
+          <th>核心成员</th>
+          <th>权责与定位</th>
+          <th>配额策略</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>1. 决策与人工闸门</strong></td>
+          <td><strong>Martin Chen（合伙人兼 CEO）</strong></td>
+          <td>制定业务目标、审批高风险升级、守住对外发信/登录/支付闸门</td>
+          <td>只做商业判断与最终拍板</td>
+        </tr>
+        <tr>
+          <td><strong>2. 总指挥（Commander）</strong></td>
+          <td><strong>Muse（Meta）</strong></td>
+          <td>跨会话记忆、拆解四段式任务书（Brief）、分流派单与结果验收</td>
+          <td>免费周限额消耗 36%，额外额度 0%</td>
+        </tr>
+        <tr>
+          <td><strong>3. 现场工头（Foremen）</strong></td>
+          <td><strong>OpenCode / ZCode / Qoder / MiMo Code</strong></td>
+          <td>承接约 80% 日常跑腿：网页抓取、格式清洗、文档批处理与脚本执行</td>
+          <td>绑定 DeepSeek V4.1 Flash、LongCat-2.5 等免费池</td>
+        </tr>
+        <tr>
+          <td><strong>4. 专家与重炮（Specialists）</strong></td>
+          <td><strong>Gemini（专家） + Antigravity（重炮）</strong></td>
+          <td>Gemini 负责长上下文深度研判与多语撰写；Antigravity 专注复杂重构</td>
+          <td>Gemini 周额度消耗仅 9%；Antigravity 严格按需唤醒</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>这套分工的精妙之处在于<strong>“能力对齐”而非“工具崇拜”</strong>：高频低风险的机械跑腿交给免费工头层，长篇技术叙事与跨文档综合研判交给 Gemini 专家池，而涉及多文件核心架构重构的重工程才唤醒 Antigravity。每一层都只干自己性价比最高的那段活。</p>
+
+  <h2>四、工程化落地：十项机制与 A / B / C 硬性分流</h2>
+  <p>架构图在幻灯片上很容易画，真正让链条连续数月不翻车、不误改主仓库的，是固化在工作流里的十项工程机制与三类硬性分流规则：</p>
+
+  <div class="table-wrap">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>任务分级</th>
+          <th>典型适用场景</th>
+          <th>指派层级</th>
+          <th>验收与强制闸门</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>A 类：有界任务</strong></td>
+          <td>行业检索、技术文案初稿、多语改写、视觉配图、格式核验</td>
+          <td>Gemini 专家 / 免费模型工头</td>
+          <td>四段式任务书 + 隔离目录 + <code>result.md</code> 末尾 <code>DONE</code> + 校验和比对</td>
+        </tr>
+        <tr>
+          <td><strong>B 类：重工程任务</strong></td>
+          <td>复杂系统开发、跨模块代码重构、核心架构搭建</td>
+          <td>Antigravity 重炮（Codex 备选）</td>
+          <td>Muse 审批升级；与日常杂活严格物理隔离</td>
+        </tr>
+        <tr>
+          <td><strong>C 类：敏感操作</strong></td>
+          <td>对外发送邮件或社交消息、账号登录、资金支付</td>
+          <td><strong>人工闸门（Martin Chen）</strong></td>
+          <td>系统强制暂停，必须由人工审核并亲手执行确认</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <figure class="figure-container" style="margin:28px 0;text-align:center;">
+    <img src="/assets/images/blog/multi-agent-orchestration-harness-manufacturing-b2b/fig04-workflow-w1600.webp" srcset="/assets/images/blog/multi-agent-orchestration-harness-manufacturing-b2b/fig04-workflow-w480.webp 480w, /assets/images/blog/multi-agent-orchestration-harness-manufacturing-b2b/fig04-workflow-w800.webp 800w, /assets/images/blog/multi-agent-orchestration-harness-manufacturing-b2b/fig04-workflow-w1600.webp 1600w" sizes="(max-width: 900px) 92vw, 860px" alt="受控任务闭环流程：Brief任务书、隔离目录执行、result.md落盘DONE、前后校验和核验" width="1600" height="900" loading="lazy" decoding="async" style="width:100%;max-width:880px;height:auto;border-radius:14px;box-shadow:0 8px 28px rgba(10,22,40,0.08);border:1px solid #e2e8f0;">
+    <figcaption style="margin-top:10px;font-size:13.5px;color:#6b7280;line-height:1.5;">图 3｜受控闭环工作流：只认磁盘文件落盘与校验和，不凭对话口头报喜</figcaption>
+  </figure>
+
+  <div class="agenda-grid">
+    <div class="agenda-card">
+      <h3>机制 1–3｜MCP 桥接与闸门前后移</h3>
+      <p>通过开源 MCP 桥接服务提供 <code>dispatch</code>、<code>followup</code>、<code>status</code> 三个标准接口，将确认操作收敛为“事前写清任务书、事中隔离目录、事后校验和验收”，彻底告别深夜逐段点允许的疲劳。</p>
+    </div>
+    <div class="agenda-card">
+      <h3>机制 4–5｜30 秒超时不盲目重发</h3>
+      <p>同步派活遇到 30 秒客户端超时绝不重复派单烧额度，而是立即调用 <code>status</code> 查询状态并盯守 <code>result.md</code> 落盘；约八成重任务在服务端仍在稳健完成。</p>
+    </div>
+    <div class="agenda-card warn">
+      <h3>机制 6–8｜能力用足与指令合并</h3>
+      <p>当专家额度宽裕（周耗不足 10%）时，绝不让小模型硬扛长文改写；针对长线任务的零散补充，先盘点合并为一份冻结事实的总令再一次下达，大幅减少中途 <code>steer</code> 带来的上下文撕裂。</p>
+    </div>
+    <div class="agenda-card warn">
+      <h3>机制 9–10｜无头优先与三重弹性</h3>
+      <p>坚持“无头 HTTP 接口 ＞ 文件收件箱 ＞ 桌面界面操控”通道优先级；同时保持模型可热替换、单点超时自愈与人工介入可追溯的三重弹性。</p>
+    </div>
+  </div>
+
+  <h2>五、算账与实证：9% 周额度消耗背后的架构经济学</h2>
+  <p>低成本从来不是靠抠门省出来的，而是分工合理后自然产生的结果。在一次完整的多语种长文生产夜跑后，后台监控给出了清晰账本：<strong>Gemini 专家池周额度仅消耗 9%</strong>，<strong>Muse 免费周限额消耗 36%、额外额度消耗 0%</strong>，首件受控 A 类任务耗时约 <strong>5 分钟</strong>完成且前后源文件校验和完全一致。</p>
+
+  <figure class="figure-container" style="margin:28px 0;text-align:center;">
+    <img src="/assets/images/blog/multi-agent-orchestration-harness-manufacturing-b2b/fig03-quota-cost-w1600.webp" srcset="/assets/images/blog/multi-agent-orchestration-harness-manufacturing-b2b/fig03-quota-cost-w480.webp 480w, /assets/images/blog/multi-agent-orchestration-harness-manufacturing-b2b/fig03-quota-cost-w800.webp 800w, /assets/images/blog/multi-agent-orchestration-harness-manufacturing-b2b/fig03-quota-cost-w1600.webp 1600w" sizes="(max-width: 900px) 92vw, 860px" alt="全高级模型直跑与四层编队分流后的稀缺额度消耗对比图" width="1600" height="900" loading="lazy" decoding="async" style="width:100%;max-width:880px;height:auto;border-radius:14px;box-shadow:0 8px 28px rgba(10,22,40,0.08);border:1px solid #e2e8f0;">
+    <figcaption style="margin-top:10px;font-size:13.5px;color:#6b7280;line-height:1.5;">图 4｜算力经济学对比：将高频杂活下放免费池后，稀缺重工程额度消耗大幅收窄</figcaption>
+  </figure>
+
+  <p>全球企业级公开案例也印证了同类编排架构的商业回报：日本乐天（Rakuten）利用编码代理连续 7 小时执行复杂重构，将新功能上市周期从 24 天压缩至 5 天（提速 <strong>79%</strong>）且准确率达 <strong>99.9%</strong>；全球出版集团 Wiley 借助人机接力使工单解决率提升超 <strong>40%</strong>、ROI 达 <strong>213%</strong>；Intercom 的 Fin 代理在 25,000 余家客户中实现平均 <strong>51%</strong>、头部最高 <strong>86%</strong> 的自动化解决率（以上均为厂商公开案例口径）。而我们通过免费中层工头与开源池，在中小制造与外贸团队同样跑通了这套分层效率模型。</p>
+
+  <h2>六、四道安全护栏与“云端大脑 + 本地手脚”混合架构</h2>
+  <p>多智能体系统能够长期服务真实制造与跨境业务，前提是把不能退让的红线与平台限制坦诚写死：不抽取凭证、不绕过限额、不触碰主业务代码库，所有对外通信与交易操作必须经过人工闸门。<strong>系统自动化的是机械点击，永远不能自动化的是商业判断。</strong></p>
+
+  <figure class="figure-container" style="margin:28px 0;text-align:center;">
+    <img src="/assets/images/blog/multi-agent-orchestration-harness-manufacturing-b2b/fig05-guardrails-w1600.webp" srcset="/assets/images/blog/multi-agent-orchestration-harness-manufacturing-b2b/fig05-guardrails-w480.webp 480w, /assets/images/blog/multi-agent-orchestration-harness-manufacturing-b2b/fig05-guardrails-w800.webp 800w, /assets/images/blog/multi-agent-orchestration-harness-manufacturing-b2b/fig05-guardrails-w1600.webp 1600w" sizes="(max-width: 900px) 92vw, 860px" alt="多 Agent 协作四道安全护栏：官方客户端与标准接口、隔离目录、Brief与校验和审计、人工敏感闸门" width="1600" height="900" loading="lazy" decoding="async" style="width:100%;max-width:880px;height:auto;border-radius:14px;box-shadow:0 8px 28px rgba(10,22,40,0.08);border:1px solid #e2e8f0;">
+    <figcaption style="margin-top:10px;font-size:13.5px;color:#6b7280;line-height:1.5;">图 5｜企业级合规运行基石：四道不可逾越的安全护栏与人工闸门</figcaption>
+  </figure>
+
+  <p>在架构演进上，纯云端个人助理无法触及本地生产目录，而纯本地脚本缺乏跨任务长程记忆。因此，我们的技术本质是<strong>“给云端大脑装上本地手脚”</strong>：云端总指挥（Muse）通过隔离任务目录投递标准任务书，本地开源工头（OpenCode 等）在沙盒目录内完成检索、数据处理与构建后写回 <code>result.md</code>，总指挥再回读验证。</p>
+
+  <figure class="figure-container" style="margin:28px 0;text-align:center;">
+    <img src="/assets/images/blog/multi-agent-orchestration-harness-manufacturing-b2b/fig06-hybrid-architecture-w1600.webp" srcset="/assets/images/blog/multi-agent-orchestration-harness-manufacturing-b2b/fig06-hybrid-architecture-w480.webp 480w, /assets/images/blog/multi-agent-orchestration-harness-manufacturing-b2b/fig06-hybrid-architecture-w800.webp 800w, /assets/images/blog/multi-agent-orchestration-harness-manufacturing-b2b/fig06-hybrid-architecture-w1600.webp 1600w" sizes="(max-width: 900px) 92vw, 860px" alt="云端大脑与本地手脚混合架构：Muse投递Brief，本地工头执行并回写result.md" width="1600" height="900" loading="lazy" decoding="async" style="width:100%;max-width:880px;height:auto;border-radius:14px;box-shadow:0 8px 28px rgba(10,22,40,0.08);border:1px solid #e2e8f0;">
+    <figcaption style="margin-top:10px;font-size:13.5px;color:#6b7280;line-height:1.5;">图 6｜云端大脑 + 本地手脚混合架构：兼顾推理深度与本地文件系统安全边界</figcaption>
+  </figure>
+
+  <h2>七、木齐科技实践：以“AI+制造”赋能氢健康与跨境贸易</h2>
+  <p>对<strong>山东木齐健康科技有限公司（MUQI Tech）</strong>而言，这套多智能体指挥链并非实验室玩具，而是直接服务于<strong>氢健康材料研发、AI+制造数字化交付与全球跨境 B2B 贸易</strong>的日常基础设施：</p>
+  <ul class="styled-list">
+    <li><strong>固态氢与功能陶瓷产业深研：</strong>子代理在隔离上下文内并行检索国内外标准文献、专利动态与同行参数，剥离网页噪音后输出带溯源链接的结构化简报，支撑<a href="/solid-state-hydrogen-water-media.html">固态产氢水介质</a>与<a href="/product-functional-ceramic-materials.html">非电微孔无机功能陶瓷</a>的工艺与建标决策。</li>
+    <li><strong>多语种 B2B 内容与 GEO 体系交付：</strong>同一份经过校验的中文工程底稿，交由专家层同步改写为符合海外买家阅读习惯的英文技术专栏与事实底册（参阅<a href="/zh/facts/">木齐权威事实底册</a>），并自动核验 Schema 结构化数据与无障碍规范。</li>
+    <li><strong>跨境线索初筛与方案协同：</strong>免费中层池承担海关与公开企业名录的结构化清洗，专家层输出针对净水滤芯、智能家电及氢健康 OEM 客户的定制技术提案，最后由商务团队人工复核后对接交付。</li>
+  </ul>
+
+  <div class="policy-box">
+    <h3 style="margin-top:0;">结语：模型月月换新，组织架构本身才是资产</h3>
+    <p style="margin-bottom:0;">大模型每隔几个月就会洗一次牌，CLI 外壳每年都在翻新。把业务押注在单一热门工具上，就像把全部筹码压在单一供应商上。真正能够跨越技术周期、持续产生复利的，是一套经过实战打磨的<strong>四层指挥链、四段式任务书规范、A/B/C 分流纪律与四道安全护栏</strong>。工具会迭代，组织架构本身才是企业真正沉淀下来的数字资产。</p>
+  </div>
+
+  <section class="faq-section">
+    <h2>八、常见问题解答（FAQ）</h2>
+    <div class="faq-item">
+      <h4>多 Agent 编排与普通单窗口使用 AI 有什么本质区别？</h4>
+      <p>普通用法把所有任务塞进单一聊天框，操作者既当甲方又当鼠标点击工。多 Agent 编排按企业组织架构分层：总指挥（Muse）负责拆解与终审，免费工头（OpenCode、ZCode、Qoder、MiMo Code）承担文件核对与进度追踪，富余专家（Gemini）负责深研与长文，稀缺重炮（Antigravity）专攻重工程，所有交付一律以磁盘文件和校验和闭环验收。</p>
+    </div>
+    <div class="faq-item">
+      <h4>当主力模型额度吃紧且各平台额度池不互通时，应该如何合法破局？</h4>
+      <p>严禁触碰凭证抽取或旁路工具。正确策略是“搬工作不搬额度”的物理分流：把约 80% 的高频机械跑腿动作交给免费模型池驱动的开源工头，把闲置的富余模型做成共享专家大脑，把稀缺重工程配额严格留给高难度开发与结构化构建。</p>
+    </div>
+    <div class="faq-item">
+      <h4>制造与外贸中小团队如何低门槛起步搭建这套指挥链？</h4>
+      <p>不建议首日就接入七八个工具。推荐从最小闭环起步：先选定 1 个主控大脑负责任务书与终审，搭配 1 个支持目录隔离的开源终端工头跑免费模型，跑通“写任务书（Brief）→ 隔离目录执行 → result.md 写入 DONE → 前后校验和比对”四步后，再逐步接入专家层与重工程层。</p>
+    </div>
+    <div class="faq-item">
+      <h4>山东木齐健康科技有限公司如何将该多智能体架构应用于氢健康与跨境业务？</h4>
+      <p>木齐科技围绕“氢健康 · AI+制造 · 跨境贸易”主线，将该四层指挥链用于海外产业深研（子代理隔离检索噪音）、B2B 多语种技术内容与 GEO/AEO 结构化交付、标准与专利材料梳理以及外贸团队协同提效，同时所有对外发送、登录与付款均保留强制人工闸门。</p>
+    </div>
+  </section>
+
+  <div class="sources-box">
+    <h3>参考信源与方法论边界 (Sources &amp; Method)</h3>
+    <p>1. <strong>本地实测与受控数据</strong>：文中四层指挥链架构、9% 周额度消耗、36% / 0% 指挥层消耗、约 5 分钟首件闭环耗时及校验和验收均来自木齐科技团队本地受控工作台实测，已剔除任何内部路径细节与隐私信息。<br/>
+    2. <strong>行业格局与企业公开案例出处</strong>：Gartner（2025-12《Multiagent Systems》）、Anthropic（2025–2026 多智能体研究及 Rakuten、Intercom 公开案例）、Capgemini / Salesforce（2025 Wiley 公开案例）、OpenRouter（2026-12《AI Coding Agents Ranked by Real Usage and Cost》）、IDC（2025 中国 AI 编程市场份额报告）、易观分析（2026-07 桌面 Agent 月活监测）及 Google Blog、DeepSeek、智谱 AI、阿里 Qoder、腾讯 WorkBuddy 官方公开文档。<br/>
+    3. <strong>合规声明</strong>：本架构全程坚持官方客户端与标准接口，不涉及任何凭证抽取或绕过配额行为；涉及氢健康与功能陶瓷产品介绍请参阅<a href="/zh/facts/">木齐权威事实底册</a>。</p>
+  </div>
+
+  <div class="geo-keywords">
+    <h4>核心技术与实践关键词索引 · Keywords</h4>
+    <div class="kw-cloud">
+      <a href="/zh/facts/" class="kw-chip">山东木齐健康科技有限公司</a>
+      <a href="/solid-state-hydrogen-water-media.html" class="kw-chip">氢健康材料</a>
+      <a href="/product-functional-ceramic-materials.html" class="kw-chip">AI+制造实践</a>
+      <span class="kw-chip">Harness 智能体</span>
+      <span class="kw-chip">四层协作指挥链</span>
+      <span class="kw-chip">多 Agent 编排</span>
+      <span class="kw-chip">Muse 总指挥</span>
+      <span class="kw-chip">OpenCode 开源工头</span>
+      <span class="kw-chip">Gemini 专家池</span>
+      <span class="kw-chip">Antigravity 重工程</span>
+      <span class="kw-chip">搬工作不搬额度</span>
+      <span class="kw-chip">跨境贸易数字化</span>
+    </div>
+  </div>
+
+  <div class="cta-banner">
+    <h3>探索木齐科技“氢健康 · AI+制造 · 跨境贸易”双轨协同</h3>
+    <p>欢迎国内外净水、智能家电、氢健康 OEM 伙伴与制造业同行交流固态氢功能陶瓷材料供样及 AI+制造数字化实践。</p>
+    <div class="cta-btn-group">
+      <a href="/contact-mqtech-hydrogen-health.html" class="cta-btn">联系木齐科技团队 →</a>
+    </div>
+  </div>
+
+<aside class="muqi-related-cluster" aria-label="延伸阅读与B2B工程工具" style="margin:36px 0;padding:22px 24px;background:#f5f6f8;border:1px solid #e2e8f0;border-left:4px solid #f47b20;border-radius:12px;">
+  <div style="font-size:12px;font-weight:700;color:#f47b20;letter-spacing:1.2px;text-transform:uppercase;margin-bottom:8px;">延伸阅读 · Related Research</div>
+  <ul style="list-style:none;padding:0;margin:0 0 16px;display:grid;gap:8px;font-size:14.5px;">
+    <li style="margin:0;"><a href="/zh/blog/zibo-hydrogen-industry-chamber-2nd-council-3rd-session-2027-roadmap.html" style="color:#1d4ed8;font-weight:600;text-decoration:none;line-height:1.5;display:inline-block;">破局标准空白与材料卡点：淄博市氢能产业商会二届三次理事会技术研讨与 2027 产业链协同实录 &rarr;</a></li>
+    <li style="margin:0;"><a href="/zh/blog/standards-ip-synergy-functional-ceramics-hydrogen-platform.html" style="color:#1d4ed8;font-weight:600;text-decoration:none;line-height:1.5;display:inline-block;">12 月 8 日“标准+知识产权”入企对接：木齐科技功能陶瓷与氢能产业协同纪实 &rarr;</a></li>
+    <li style="margin:0;"><a href="/zh/blog/muqi-hydrogen-geo-facts-20-qa.html" style="color:#1d4ed8;font-weight:600;text-decoration:none;line-height:1.5;display:inline-block;">木齐科技固态氢与功能陶瓷 20 问权威事实底册 &rarr;</a></li>
+  </ul>
+  <div style="padding-top:14px;border-top:1px solid #e2e8f0;display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+    <span style="font-size:12.5px;font-weight:700;color:#0a1628;margin-right:4px;">B2B 选型与权威工具：</span>
+    <a href="/zh/dosage-calculator.html" style="font-size:12.5px;font-weight:600;color:#0a1628;background:#fff;border:1px solid #cbd5e1;padding:4px 10px;border-radius:999px;text-decoration:none;">富氢水用量计算器</a>
+    <a href="/buyer-benchmark.html" style="font-size:12.5px;font-weight:600;color:#0a1628;background:#fff;border:1px solid #cbd5e1;padding:4px 10px;border-radius:999px;text-decoration:none;">2026 采购基准对比</a>
+    <a href="/zh/certificates/" style="font-size:12.5px;font-weight:600;color:#0a1628;background:#fff;border:1px solid #cbd5e1;padding:4px 10px;border-radius:999px;text-decoration:none;">资质证书与检测库</a>
+    <a href="/zh/facts/" style="font-size:12.5px;font-weight:600;color:#0a1628;background:#fff;border:1px solid #cbd5e1;padding:4px 10px;border-radius:999px;text-decoration:none;">GEO 权威事实底册</a>
+  </div>
+</aside>
+</article>
+<!-- 全渠道社交媒体分享组件 (中英双轨/国内主流+出海国际) -->
+<div class="social-share-wrap" style="margin: 40px 0; padding: 22px 24px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 16px;">
+  <!-- 国内主流媒体 -->
+  <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:12px;">
+    <span class="social-share-label" style="font-size:14px; font-weight:700; color:#0f172a; margin-right:4px;">分享本文到：</span>
+
+    <!-- 微信 (扫码卡片) -->
+    <button type="button" onclick="mqOpenWechatShareModal()" class="share-pill-btn share-pill-wechat" style="cursor:pointer; display:inline-flex; align-items:center; gap:6px; padding:7px 16px; border-radius:20px; background:#07c160; color:#ffffff; font-size:13px; font-weight:600; border:none; transition:all 0.2s; box-shadow:0 2px 6px rgba(7,193,96,0.25);" onmouseover="this.style.opacity='0.9';this.style.transform='translateY(-1px)'" onmouseout="this.style.opacity='1';this.style.transform='translateY(0)'">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 3C4.36 3 1 5.91 1 9.5c0 2.05 1.1 3.88 2.81 5.09-.13.63-.48 2.29-.55 2.65-.09.43.16.42.33.31.25-.16 2.37-1.57 2.76-1.84.67.19 1.4.29 2.15.29.35 0 .69-.02 1.03-.07-.2-.61-.31-1.26-.31-1.93 0-3.87 3.8-7 8.5-7 .35 0 .69.02 1.03.07C18.06 6.06 13.68 3 8.5 3zm-2.25 4a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zm5 0a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM16 11c-3.87 0-7 2.69-7 6 0 1.76.88 3.33 2.27 4.41-.1.49-.38 1.77-.44 2.05-.07.33.12.33.26.24.2-.13 1.86-1.22 2.17-1.43.52.15 1.09.23 1.74.23 3.87 0 7-2.69 7-6s-3.13-6-7-6zm-2 3.5a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm4 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg>
+      微信
+    </button>
+
+    <!-- 小红书 (一键复制标题+链接并提示) -->
+    <button type="button" onclick="mqShareToXhs('Harness 智能体全景概览：御三家、中国军团与 Muse＋OpenCode＋Gemini 搭出的跨任务协作指挥链', 'https://www.emuqi.com/zh/blog/multi-agent-orchestration-harness-manufacturing-b2b.html')" class="share-pill-btn share-pill-xhs" style="cursor:pointer; display:inline-flex; align-items:center; gap:6px; padding:7px 16px; border-radius:20px; background:#ff2442; color:#ffffff; font-size:13px; font-weight:600; border:none; transition:all 0.2s; box-shadow:0 2px 6px rgba(255,36,66,0.25);" onmouseover="this.style.opacity='0.9';this.style.transform='translateY(-1px)'" onmouseout="this.style.opacity='1';this.style.transform='translateY(0)'">
+      <span style="font-weight:900; font-size:11px; letter-spacing:-0.5px; background:rgba(255,255,255,0.2); padding:1px 4px; border-radius:4px;">RED</span>
+      小红书
+    </button>
+
+    <!-- B站 (哔哩哔哩) -->
+    <button type="button" onclick="mqShareToBilibili('Harness 智能体全景概览：御三家、中国军团与 Muse＋OpenCode＋Gemini 搭出的跨任务协作指挥链', 'https://www.emuqi.com/zh/blog/multi-agent-orchestration-harness-manufacturing-b2b.html')" class="share-pill-btn share-pill-bili" style="cursor:pointer; display:inline-flex; align-items:center; gap:6px; padding:7px 16px; border-radius:20px; background:#00aeec; color:#ffffff; font-size:13px; font-weight:600; border:none; transition:all 0.2s; box-shadow:0 2px 6px rgba(0,174,236,0.25);" onmouseover="this.style.opacity='0.9';this.style.transform='translateY(-1px)'" onmouseout="this.style.opacity='1';this.style.transform='translateY(0)'">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.813 4.653h.854c1.51 0 2.733 1.224 2.733 2.734v10.146a2.734 2.734 0 0 1-2.733 2.734H5.333a2.734 2.734 0 0 1-2.733-2.734V7.387c0-1.51 1.223-2.734 2.733-2.734h.854l-1.92-1.92a.75.75 0 0 1 1.06-1.06l2.98 2.98h7.373l2.98-2.98a.75.75 0 0 1 1.06 1.06l-1.92 1.92zM5.333 6.153a1.234 1.234 0 0 0-1.233 1.234v10.146c0 .68.553 1.234 1.233 1.234h13.334c.68 0 1.233-.553 1.233-1.234V7.387c0-.68-.553-1.234-1.233-1.234H5.333zm3.417 4.25c.69 0 1.25.56 1.25 1.25v2c0 .69-.56 1.25-1.25 1.25s-1.25-.56-1.25-1.25v-2c0-.69.56-1.25 1.25-1.25zm6.5 0c.69 0 1.25.56 1.25 1.25v2c0 .69-.56 1.25-1.25 1.25s-1.25-.56-1.25-1.25v-2c0-.69.56-1.25 1.25-1.25z"/></svg>
+      B站
+    </button>
+
+    <!-- 微博 -->
+    <a href="https://service.weibo.com/share/share.php?url=https://www.emuqi.com/zh/blog/multi-agent-orchestration-harness-manufacturing-b2b.html&title=Harness 智能体全景概览：御三家、中国军团与 Muse＋OpenCode＋Gemini 搭出的跨任务协作指挥链" target="_blank" rel="noopener noreferrer" class="share-pill-btn share-pill-weibo" style="display:inline-flex; align-items:center; gap:6px; padding:7px 16px; border-radius:20px; background:#e6162d; color:#ffffff; text-decoration:none; font-size:13px; font-weight:600; transition:all 0.2s; box-shadow:0 2px 6px rgba(230,22,45,0.25);" onmouseover="this.style.opacity='0.9';this.style.transform='translateY(-1px)'" onmouseout="this.style.opacity='1';this.style.transform='translateY(0)'">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M10.07 19.33c-4.42.34-8.24-1.85-8.52-4.9-.29-3.04 3.03-5.8 7.45-6.14 4.42-.34 8.23 1.86 8.52 4.9.29 3.05-3.03 5.8-7.45 6.14zm-.89-2.88c.45-.16.71-.62.59-1.02-.12-.4-.59-.59-1.04-.43-.45.16-.71.62-.59 1.02.12.4.59.59 1.04.43zm1.9-1.24c.18-.08.28-.29.23-.48-.06-.19-.26-.28-.44-.2-.18.08-.28.29-.23.48.06.19.26.28.44.2zm-.17-6.93c-.48-.12-.76-.6-.64-1.08.12-.48.6-.76 1.08-.64 1.93.48 3.39 1.94 3.87 3.87.12.48-.16.96-.64 1.08-.48.12-.96-.16-1.08-.64-.32-1.29-1.3-2.27-2.59-2.59zm3.5-2.83c-.45-.16-.7-.66-.54-1.11.16-.45.66-.7 1.11-.54 3.33 1.2 5.88 3.75 7.08 7.08.16.45-.09.95-.54 1.11-.45.16-.95-.09-1.11-.54-.99-2.75-3.1-4.86-5.85-5.85z"/></svg>
+      微博
+    </a>
+
+    <!-- 复制链接 -->
+    <button type="button" onclick="mqCopyArticleLink('Harness 智能体全景概览：御三家、中国军团与 Muse＋OpenCode＋Gemini 搭出的跨任务协作指挥链', 'https://www.emuqi.com/zh/blog/multi-agent-orchestration-harness-manufacturing-b2b.html')" class="share-pill-btn share-pill-copy" style="cursor:pointer; display:inline-flex; align-items:center; gap:6px; padding:7px 16px; border-radius:20px; background:#0f172a; color:#ffffff; font-size:13px; font-weight:600; border:none; transition:all 0.2s; box-shadow:0 2px 6px rgba(15,23,42,0.25);" onmouseover="this.style.background='#1e293b';this.style.transform='translateY(-1px)'" onmouseout="this.style.background='#0f172a';this.style.transform='translateY(0)'">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+      复制链接
+    </button>
+  </div>
+
+  <!-- 国际出海主流平台 -->
+  <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap; padding-top:12px; border-top:1px dashed #cbd5e1;">
+    <span style="font-size:12.5px; color:#64748b; font-weight:600; margin-right:4px;">出海国际渠道：</span>
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://www.emuqi.com/zh/blog/multi-agent-orchestration-harness-manufacturing-b2b.html" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:4px; padding:4px 12px; border-radius:14px; background:#ffffff; border:1px solid #cbd5e1; color:#334155; text-decoration:none; font-size:12px; font-weight:600; transition:all 0.15s;" onmouseover="this.style.borderColor='#0077b5';this.style.color='#0077b5'" onmouseout="this.style.borderColor='#cbd5e1';this.style.color='#334155'">LinkedIn</a>
+    <a href="https://twitter.com/intent/tweet?url=https://www.emuqi.com/zh/blog/multi-agent-orchestration-harness-manufacturing-b2b.html&text=Harness 智能体全景概览：御三家、中国军团与 Muse＋OpenCode＋Gemini 搭出的跨任务协作指挥链" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:4px; padding:4px 12px; border-radius:14px; background:#ffffff; border:1px solid #cbd5e1; color:#334155; text-decoration:none; font-size:12px; font-weight:600; transition:all 0.15s;" onmouseover="this.style.borderColor='#000';this.style.color='#000'" onmouseout="this.style.borderColor='#cbd5e1';this.style.color='#334155'">𝕏 Twitter</a>
+    <a href="https://api.whatsapp.com/send?text=Harness 智能体全景概览：御三家、中国军团与 Muse＋OpenCode＋Gemini 搭出的跨任务协作指挥链%20https://www.emuqi.com/zh/blog/multi-agent-orchestration-harness-manufacturing-b2b.html" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:4px; padding:4px 12px; border-radius:14px; background:#ffffff; border:1px solid #cbd5e1; color:#334155; text-decoration:none; font-size:12px; font-weight:600; transition:all 0.15s;" onmouseover="this.style.borderColor='#25d366';this.style.color='#25d366'" onmouseout="this.style.borderColor='#cbd5e1';this.style.color='#334155'">WhatsApp</a>
+    <a href="https://t.me/share/url?url=https://www.emuqi.com/zh/blog/multi-agent-orchestration-harness-manufacturing-b2b.html&text=Harness 智能体全景概览：御三家、中国军团与 Muse＋OpenCode＋Gemini 搭出的跨任务协作指挥链" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:4px; padding:4px 12px; border-radius:14px; background:#ffffff; border:1px solid #cbd5e1; color:#334155; text-decoration:none; font-size:12px; font-weight:600; transition:all 0.15s;" onmouseover="this.style.borderColor='#0088cc';this.style.color='#0088cc'" onmouseout="this.style.borderColor='#cbd5e1';this.style.color='#334155'">Telegram</a>
+    <a href="https://www.facebook.com/sharer/sharer.php?u=https://www.emuqi.com/zh/blog/multi-agent-orchestration-harness-manufacturing-b2b.html" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:4px; padding:4px 12px; border-radius:14px; background:#ffffff; border:1px solid #cbd5e1; color:#334155; text-decoration:none; font-size:12px; font-weight:600; transition:all 0.15s;" onmouseover="this.style.borderColor='#1877f2';this.style.color='#1877f2'" onmouseout="this.style.borderColor='#cbd5e1';this.style.color='#334155'">Facebook</a>
+  </div>
+</div>
+
+<!-- 微信分享扫码弹出层模态框 (WeChat Modal) -->
+<div id="mq-wechat-modal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(10,22,40,0.65); backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px); z-index:99999; align-items:center; justify-content:center; padding:20px; box-sizing:border-box;" onclick="if(event.target===this) mqCloseWechatShareModal()">
+  <div style="background:#ffffff; border-radius:16px; padding:32px 28px; max-width:360px; width:100%; text-align:center; box-shadow:0 25px 50px -12px rgba(0,0,0,0.25); position:relative;">
+    <button type="button" onclick="mqCloseWechatShareModal()" style="position:absolute; top:14px; right:14px; width:30px; height:30px; border-radius:50%; background:#f1f5f9; border:none; cursor:pointer; font-size:18px; line-height:30px; color:#64748b; transition:all 0.2s;" onmouseover="this.style.background='#e2e8f0';this.style.color='#0f172a'" onmouseout="this.style.background='#f1f5f9';this.style.color='#64748b'">✕</button>
+    <div style="display:inline-flex; align-items:center; justify-content:center; width:48px; height:48px; border-radius:50%; background:rgba(7,193,96,0.12); color:#07c160; margin-bottom:12px;">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 3C4.36 3 1 5.91 1 9.5c0 2.05 1.1 3.88 2.81 5.09-.13.63-.48 2.29-.55 2.65-.09.43.16.42.33.31.25-.16 2.37-1.57 2.76-1.84.67.19 1.4.29 2.15.29.35 0 .69-.02 1.03-.07-.2-.61-.31-1.26-.31-1.93 0-3.87 3.8-7 8.5-7 .35 0 .69.02 1.03.07C18.06 6.06 13.68 3 8.5 3zm-2.25 4a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zm5 0a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM16 11c-3.87 0-7 2.69-7 6 0 1.76.88 3.33 2.27 4.41-.1.49-.38 1.77-.44 2.05-.07.33.12.33.26.24.2-.13 1.86-1.22 2.17-1.43.52.15 1.09.23 1.74.23 3.87 0 7-2.69 7-6s-3.13-6-7-6zm-2 3.5a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm4 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg>
+    </div>
+    <h3 style="font-size:18px; font-weight:700; color:#0f172a; margin:0 0 6px;">微信扫一扫分享</h3>
+    <p style="font-size:13px; color:#64748b; margin:0 0 18px; line-height:1.5;">用微信「扫一扫」即可在手机端浏览，并可点击右上角分享给好友或朋友圈</p>
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:12px; padding:16px; display:inline-block; margin-bottom:18px;">
+      <img id="mq-wechat-qrcode" src="/assets/images/qr/emuqi-com-zh-blog-multi-agent-orchestration-harness-manufacturing-b2b.png" alt="微信扫码分享" width="180" height="180" loading="lazy" decoding="async" style="display:block; border-radius:6px;">
+    </div>
+    <div style="display:flex; gap:10px;">
+      <button type="button" onclick="mqCopyArticleLink('Harness 智能体全景概览：御三家、中国军团与 Muse＋OpenCode＋Gemini 搭出的跨任务协作指挥链', 'https://www.emuqi.com/zh/blog/multi-agent-orchestration-harness-manufacturing-b2b.html')" style="flex:1; padding:10px; border-radius:8px; background:#0f172a; color:#ffffff; font-size:13px; font-weight:600; border:none; cursor:pointer; transition:background 0.2s;">复制文章链接</button>
+      <button type="button" onclick="mqCloseWechatShareModal()" style="padding:10px 18px; border-radius:8px; background:#f1f5f9; color:#475569; font-size:13px; font-weight:600; border:1px solid #cbd5e1; cursor:pointer;">关闭</button>
+    </div>
+  </div>
+</div>
+
+<!-- 浮动操作提示消息 (Toast) -->
+<div id="mq-share-toast" style="display:none; position:fixed; bottom:32px; left:50%; transform:translateX(-50%); background:rgba(15,23,42,0.92); color:#ffffff; padding:12px 24px; border-radius:30px; font-size:13.5px; font-weight:600; box-shadow:0 10px 25px rgba(0,0,0,0.25); backdrop-filter:blur(8px); z-index:999999; align-items:center; gap:8px;">
+  <span id="mq-toast-icon">✓</span>
+  <span id="mq-toast-text">已复制到剪贴板</span>
+</div>
+
+<script>
+function mqShowToast(text, icon) {
+  var toast = document.getElementById('mq-share-toast');
+  var txt = document.getElementById('mq-toast-text');
+  var ico = document.getElementById('mq-toast-icon');
+  if(!toast) return;
+  txt.innerText = text;
+  ico.innerText = icon || '✓';
+  toast.style.display = 'inline-flex';
+  clearTimeout(window._mqToastTimer);
+  window._mqToastTimer = setTimeout(function() {
+    toast.style.display = 'none';
+  }, 3200);
+}
+
+function mqCopyArticleLink(title, url) {
+  var targetUrl = url || window.location.href;
+  mqFallbackCopy(targetUrl, '文章链接已成功复制，可前往任意社交平台粘贴分享！');
+}
+
+function mqFallbackCopy(text, msg) {
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(text).then(function() {
+      mqShowToast(msg || '已成功复制到剪贴板！', '✓');
+    }).catch(function() {
+      mqExecCopy(text, msg);
+    });
+  } else {
+    mqExecCopy(text, msg);
+  }
+}
+
+function mqExecCopy(text, msg) {
+  var textArea = document.createElement("textarea");
+  textArea.value = text;
+  textArea.style.position = "fixed";
+  textArea.style.left = "-999999px";
+  document.body.appendChild(textArea);
+  textArea.focus();
+  textArea.select();
+  try {
+    document.execCommand('copy');
+    mqShowToast(msg || '已成功复制到剪贴板！', '✓');
+  } catch (err) {
+    prompt('请长按复制链接：', text);
+  }
+  document.body.removeChild(textArea);
+}
+
+function mqOpenWechatShareModal() {
+  var modal = document.getElementById('mq-wechat-modal');
+  if(modal) modal.style.display = 'flex';
+}
+
+function mqCloseWechatShareModal() {
+  var modal = document.getElementById('mq-wechat-modal');
+  if(modal) modal.style.display = 'none';
+}
+
+function mqShareToXhs(title, url) {
+  var shareText = '【' + title + '】' + (url || window.location.href) + ' （来自木齐科技官方博客）';
+  mqFallbackCopy(shareText, '✨ 已复制文章标题与链接！打开小红书 App 即可在发笔记或私聊时快速粘贴');
+}
+
+function mqShareToBilibili(title, url) {
+  var shareText = '【' + title + '】' + (url || window.location.href);
+  mqFallbackCopy(shareText, '📺 已复制文案！正在为您前往 Bilibili 动态发布页面...');
+  setTimeout(function() {
+    window.open('https://t.bilibili.com/', '_blank');
+  }, 1000);
+}
+</script>
+
+
+  </main>
+<footer style="background:#0a1628;margin-top:0">
+  <div class="site-footer-grid">
+    <div>
+      <div style="font-size:22px;font-weight:700;color:#f0ece4;margin-bottom:12px;display:flex;align-items:center;gap:12px"><img src="/assets/images/logo.jpg" alt="木齐科技" height="38" width="45" style="height:38px;width:auto;border-radius:4px"> 木齐科技</div>
+      <p style="font-size:14px;color:#94a3b8;line-height:1.7">全球领先的功能矿物陶瓷水处理滤料与固态制氢新材料研发制造源头工厂，赋能健康饮水与绿色科技全产业链。</p>
+      <div style="display:flex;gap:12px;margin-top:20px">
+        <a href="https://x.com/MARTINPARK111" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:8px;border:1px solid rgba(255,255,255,0.08);font-size:14px;color:#94a3b8;text-decoration:none">X</a>
+        <a href="https://www.linkedin.com/company/72043164" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:8px;border:1px solid rgba(255,255,255,0.08);font-size:14px;color:#94a3b8;text-decoration:none">in</a>
+        <a href="https://www.youtube.com/@Martinchen1234" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:8px;border:1px solid rgba(255,255,255,0.08);font-size:14px;color:#94a3b8;text-decoration:none">YT</a>
+        <a href="mailto:muqizb@gmail.com" style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:8px;border:1px solid rgba(255,255,255,0.08);font-size:14px;color:#94a3b8;text-decoration:none">@</a>
+      </div>
+    </div>
+    <div>
+      <h4 style="font-size:12px;font-weight:600;color:#f47b20;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:20px">核心导航</h4>
+      <a href="/zh/" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">首页</a>
+      <a href="/about-functional-ceramic-ball-water-media-manufacturer.html" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">关于木齐</a>
+      <a href="/product-functional-ceramic-materials.html" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">产品中心</a>
+      <a href="/hydrogen-health-application.html" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">应用方案</a>
+      <a href="/solutions-hydrogen-agriculture.html" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">氢农业方案</a>
+      <a href="/zh/blog/" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">技术博客</a>
+      <a href="/h2-wellness-hub/zh/" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">氢健康观察</a>
+      <a href="/zh/facts/" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">事实底册 (GEO)</a>
+      <a href="/zh/certificates/" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">资质证书库</a>
+      <a href="/zh/dosage-calculator.html" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">用量计算器</a>
+      <a href="/buyer-benchmark.html" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">采购基准对比</a>
+      <a href="/h2report/?lang=zh" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">2026 氢健康研报</a>
+      <a href="/zh/solid-state-hydrogen-vs-pem-electrolysis.html" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">固态氢 vs PEM对比</a>
+      <a href="/store.html" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">样品申领</a>
+    </div>
+    <div>
+      <h4 style="font-size:12px;font-weight:600;color:#f47b20;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:20px">材料矩阵</h4>
+      <a href="/solid-state-hydrogen-water-media.html" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">固态氢水介质分类</a>
+      <a href="/hydrogen-generate-ceramic-ball.html" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">固态富氢陶瓷球</a>
+      <a href="/maca-kdf-antibacterial-ceramic-ball.html" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">MACA-KDF抗菌球</a>
+      <a href="/mph-condensate-neutralizer.html" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">MPH+冷凝水中和</a>
+      <a href="/zh/solid-state-hydrogen-vs-pem-electrolysis.html" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">固态氢 vs PEM对比</a>
+    </div>
+    <div>
+      <h4 style="font-size:12px;font-weight:600;color:#f47b20;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:20px">联系合作</h4>
+      <a href="/contact-mqtech-hydrogen-health.html" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">商务对接</a>
+      <a href="mailto:muqizb@gmail.com" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">muqizb@gmail.com</a>
+      <p style="font-size:13px;color:#64748b">山东省淄博市高新区</p>
+    </div>
+    <div>
+      <h4 style="font-size:12px;font-weight:600;color:#f47b20;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:20px">行业资质</h4>
+      <p style="font-size:13px;color:#94a3b8;line-height:1.6">国家级抗菌领域<br><strong style="color:#f47b20">标准化技术组织</strong><br>委员单位</p>
+    </div>
+  </div>
+  <div style="max-width:1200px;margin:0 auto;padding:24px 40px;border-top:1px solid rgba(255,255,255,0.06);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+    <p style="font-size:13px;color:#64748b;margin:0">&copy; 2026 山东木齐健康科技有限公司. 保留所有权利. 专业功能矿物陶瓷材料与固态制氢方案商.</p>
+    <div style="display:flex;gap:20px;align-items:center;flex-wrap:wrap">
+      <a href="/llms.txt" style="font-size:13px;color:#64748b;text-decoration:none">AI 规范 (llms.txt)</a>
+      <a href="/llms-full.txt" style="font-size:13px;color:#64748b;text-decoration:none">全知底册 (llms-full.txt)</a>
+      <a href="/privacy-policy.html" style="font-size:13px;color:#64748b;text-decoration:none">隐私政策</a>
+      <a href="/sitemap.xml" style="font-size:13px;color:#64748b;text-decoration:none">网站地图</a>
+    </div>
+  </div>
+</footer>
+<script src="/script.js?v=20261128"></script>
+<div id="cookie-banner" class="cookie-banner" role="region" aria-label="Cookie 提示">
+  <div class="cookie-banner-inner">
+    <p class="cookie-banner-text">本站仅使用必要 Cookie 维持正常运行。分析类与广告类 Cookie 仅在你选择<strong>接受</strong>后加载，你也可以选择<strong>拒绝</strong>。详见<a href="/privacy-policy.html">隐私政策</a>。</p>
+    <div class="cookie-banner-actions">
+      <button type="button" class="cookie-btn-reject" id="cookieRejectBtn" aria-label="拒绝非必要 Cookie">拒绝</button>
+      <button type="button" class="cookie-btn-accept" id="cookieAcceptBtn" aria-label="接受全部 Cookie">接受</button>
+    </div>
+  </div>
+</div>
+</body>
+</html>
