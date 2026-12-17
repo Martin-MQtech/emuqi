@@ -59,6 +59,8 @@ RewriteRule ^hub\.html$ /h2-wellness-hub/ [R=301,L]
 
 # Legacy 404 slug cleanup & UK hydrogen mask consolidation
 RewriteRule ^-or-or-case-hydrogen-mask-from-the-uk-fit-my-skin/?$ /blog/uk-hydrogen-mask.html [R=301,L]
+RewriteRule ^page/?$ / [R=301,L]
+RewriteRule ^httpssilent-epoch-8ddnotionsiteh2-health-hub-18f061a0e9e68063a8fddd7a4380fb90/?$ /h2-wellness-hub/ [R=301,L]
 
 # Strip explicit /index.html requests externally without triggering DirectoryIndex loops
 RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]

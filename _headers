@@ -21,6 +21,7 @@
   Content-Type: application/pdf
   Access-Control-Allow-Origin: *
   Cache-Control: public, max-age=86400, stale-while-revalidate=3600
+  Link: <https://www.emuqi.com/h2report/>; rel="canonical"
 
 /Solid-State-vs-PEM-9-Dimension-Brand-Guide.pdf
   Content-Type: application/pdf
