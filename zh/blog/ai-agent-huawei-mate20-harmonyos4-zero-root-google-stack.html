@@ -1,0 +1,1496 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>一个老外贸人的技术突围：把卡成PPT的老华为让AI救活，彻底搞定谷歌+外网框架 | 木齐科技</title>
+<meta content="做外贸离不开谷歌生态。Martin Chen将国行华为 Mate 20（鸿蒙 4）连上 Mac 交由 AI Agent 接管：免 Root 精简 59 个预装、释放 12+ GB、adb reverse 激活 Clash Meta、打通 62 个 ReVanced 补丁，并破获 Cloudflare 中美 IP 分裂悬案。" name="description"/>
+<meta content="老外贸人 AI 实战, AI Agent 修手机, 华为 Mate 20 鸿蒙 4 优化, 华为免 Root 精简预装 ADB, Clash Meta EACCES Permission denied, adb reverse 反向隧道, 国行华为谷歌账号无法登录, 华为专版 MicroG ReVanced GmsCore, FlClash Check that Google Play is enabled, Cromite 去广告浏览器, Cloudflare 中美 IP 分裂, iPhone libimobiledevice 底层体检, Martin Chen, 木齐科技" name="keywords"/>
+<meta content="Martin Chen" name="author"/>
+<meta content="index, follow, max-image-preview:large" name="robots"/>
+<meta content="enabled; model-context=true; schema-org=enabled" name="ai-agents"/>
+<meta content="article" property="og:type"/>
+<meta content="一个老外贸人的技术突围：把卡成PPT的老华为让AI救活，彻底搞定谷歌+外网框架 | 木齐科技" property="og:title"/>
+<meta content="MUQI Tech" property="og:site_name"/>
+<meta content="zh_CN" property="og:locale"/>
+<meta content="en_US" property="og:locale:alternate"/>
+<meta content="免 Root 精简 59 个预装、净释放 12+ GB、USB 反向隧道根治 Clash EACCES、绕开鸿蒙 4 封锁跑通 62 个开源补丁，并顺藤摸瓜破了困扰主力 Mac 多日的 Cloudflare IP 分裂悬案。" property="og:description"/>
+<meta content="https://www.emuqi.com/assets/images/blog/ai-agent-huawei-mate20/cover-hero.jpg" property="og:image"/>
+<meta content="1344" property="og:image:width"/>
+<meta content="756" property="og:image:height"/>
+<meta content="https://www.emuqi.com/zh/blog/ai-agent-huawei-mate20-harmonyos4-zero-root-google-stack.html" property="og:url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="一个老外贸人的技术突围：把卡成PPT的老华为让AI救活，彻底搞定谷歌+外网框架" name="twitter:title"/>
+<meta content="免 Root 精简 59 个预装、净释放 12+ GB、adb reverse 隧道激活 Clash Meta、62 个 ReVanced 补丁与 Cloudflare 中美 IP 分裂破案全实战。" name="twitter:description"/>
+<meta content="https://www.emuqi.com/assets/images/blog/ai-agent-huawei-mate20/cover-hero.jpg" name="twitter:image"/>
+<link href="https://www.emuqi.com/zh/blog/ai-agent-huawei-mate20-harmonyos4-zero-root-google-stack.html" rel="canonical"/>
+<link href="https://www.emuqi.com/zh/blog/ai-agent-huawei-mate20-harmonyos4-zero-root-google-stack.html" hreflang="zh-CN" rel="alternate"/>
+<link href="https://www.emuqi.com/blog/ai-agent-huawei-mate20-harmonyos4-zero-root-google-stack-en.html" hreflang="en" rel="alternate"/>
+<link href="https://www.emuqi.com/blog/ai-agent-huawei-mate20-harmonyos4-zero-root-google-stack-en.html" hreflang="x-default" rel="alternate"/>
+<link href="/assets/icons/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/assets/icons/favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/assets/icons/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link rel="stylesheet" href="/assets/css/fonts.css?v=20261129"/>
+<link href="/style.css?v=20261129b" rel="stylesheet"/>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.emuqi.com/#organization",
+      "name": "山东木齐健康科技有限公司",
+      "alternateName": ["MUQI Tech", "MQ Health Tech", "木齐科技"],
+      "url": "https://www.emuqi.com",
+      "logo": "https://www.emuqi.com/assets/images/logo.jpg",
+      "sameAs": [
+        "https://www.linkedin.com/company/72043164",
+        "https://x.com/MARTINPARK111",
+        "https://www.youtube.com/@Martinchen1234",
+        "https://github.com/Martin-MQtech",
+        "https://h2welltech.substack.com",
+        "https://medium.com/@h2welltech",
+        "https://h2welltech.wordpress.com"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.emuqi.com/#author-martin",
+      "name": "Martin Chen",
+      "alternateName": ["Martin Chen", "Martin"],
+      "jobTitle": "20年外贸与实业实战老兵 · AI Agent 超级个体实践者 · 山东木齐健康科技有限公司合伙人兼 CEO",
+      "worksFor": { "@id": "https://www.emuqi.com/#organization" },
+      "url": "https://www.emuqi.com/about-functional-ceramic-ball-water-media-manufacturer.html",
+      "sameAs": [
+        "https://www.linkedin.com/company/72043164",
+        "https://x.com/MARTINPARK111",
+        "https://www.youtube.com/@Martinchen1234",
+        "https://github.com/Martin-MQtech"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.emuqi.com/#website",
+      "url": "https://www.emuqi.com",
+      "name": "山东木齐健康科技有限公司",
+      "publisher": { "@id": "https://www.emuqi.com/#organization" }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://www.emuqi.com/zh/blog/ai-agent-huawei-mate20-harmonyos4-zero-root-google-stack.html#article",
+      "headline": "一个老外贸人的技术突围：把卡成PPT的老华为让AI救活，彻底搞定谷歌+外网框架",
+      "alternativeHeadline": "A Veteran Trader's AI Breakthrough: Rescuing a Lagging Huawei Mate 20 via Mac & AI Agent",
+      "description": "做外贸的离不开谷歌生态，这是基本逻辑；而技术上的博弈从来就没有停过。真机实录：用 AI Agent 通过 Mac + ADB 免 Root 精简华为 Mate 20（鸿蒙 4）59 个预装、净释放 12+ GB、USB 反向隧道激活 Clash Meta、双轨绕行谷歌框架跑通 62 个 ReVanced 补丁，并顺藤摸瓜解决困扰 Mac 多日的 Cloudflare 中美 IP 分裂问题。",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://www.emuqi.com/assets/images/blog/ai-agent-huawei-mate20/cover-hero.jpg",
+        "width": 1344,
+        "height": 756
+      },
+      "datePublished": "2026-12-18T18:00:00+08:00",
+      "dateModified": "2026-12-18T18:00:00+08:00",
+      "author": { "@id": "https://www.emuqi.com/#author-martin" },
+      "publisher": { "@id": "https://www.emuqi.com/#organization" },
+      "inLanguage": "zh-CN",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.emuqi.com/zh/blog/ai-agent-huawei-mate20-harmonyos4-zero-root-google-stack.html"
+      },
+      "keywords": "老外贸人 AI 实战, AI Agent 修手机, 华为 Mate 20 鸿蒙 4, 免 Root 精简预装, Clash Meta EACCES, adb reverse, 华为专版 MicroG, ReVanced, Cloudflare IP 分裂, iPhone libimobiledevice",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "xpath": [
+          "/html/head/title",
+          "/html/body//h1",
+          "/html/body//*[@id='direct-answer']",
+          "/html/body//*[@id='key-takeaways']"
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.emuqi.com/zh/blog/ai-agent-huawei-mate20-harmonyos4-zero-root-google-stack.html#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "首页", "item": "https://www.emuqi.com/zh/" },
+        { "@type": "ListItem", "position": 2, "name": "技术博客", "item": "https://www.emuqi.com/zh/blog/" },
+        { "@type": "ListItem", "position": 3, "name": "用 AI Agent 救活老华为 Mate 20 全实战" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.emuqi.com/zh/blog/ai-agent-huawei-mate20-harmonyos4-zero-root-google-stack.html#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "华为老手机不 Root 能彻底卸载自带预装软件吗？会变砖吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以免 Root 安全精简。通过 adb shell pm uninstall -k --user 0 <包名> 仅对当前用户卸载非核心推广与娱乐应用（严守不碰电话、短信、相机、图库、设置、系统 UI、钱包等核心包红线），不会破坏系统分区，零变砖风险；随时可用 adb shell cmd package install-existing <包名> 一行恢复。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "华为 Mate 20 升级鸿蒙 4 后，有必要花钱刷国际版或 Root 来装谷歌框架吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "强烈不建议。华为自 2018 年起永久关闭官方 Bootloader 解锁，强行拆机短接主板刷国际版或 Root 极易变砖、清空全盘数据，还会导致微信/支付宝指纹支付、银行与政务 App 风控失效。采用 Cromite（Chromium 153）PWA 轻应用 + APKPure + 华为专版 MicroG（hw-signed）+ ReVanced Manager 双轨方案，即可免 Root 满足 95% 以上海外与外贸使用需求。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么安装了华为专版 MicroG 并成功登录 Google 账号后，官方原版 YouTube App 还是无法登录？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "因为官方渠道下载的原版 YouTube（com.google.android.youtube）代码写死了只调用系统原厂 com.google.android.gms，不会读取独立包名的 MicroG。解法有两种：一是用 Cromite 浏览器登录网页版并「添加到主屏幕（PWA）」，自带去广告最省事；二是用 ReVanced Manager 给 YouTube 单包打上 GmsCore support 等 62 个开源补丁，装完即可自动识别 MicroG 中的 Google 账号并同步订阅。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "电脑和手机连同一个 Wi-Fi，为什么手机 Clash 依然连不上电脑的局域网下载链接？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "常见原因有三个：手机当前开着旧代理拦截了局域网流量、路由器开启了 AP 隔离、或电脑防火墙拦截了入站端口。最稳妥的工程方案是用数据线执行 adb reverse 建立 USB 反向隧道，直接把电脑端口映射到手机的 127.0.0.1，100% 绕开文件权限 EACCES 与局域网拦截，并将 GitHub 规则集替换为 cdn.jsdelivr.net 镜像。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root {
+    --primary: #1d4ed8;
+    --navy: #1a3a6e;
+    --navy-dark: #0a1628;
+    --gold: #c89a3c;
+    --gold-soft: #fdf9f0;
+    --gold-border: #e9d9b4;
+    --text: #1c2434;
+    --text-muted: #5b667a;
+    --bg-light: #f7f9fc;
+    --border: #e2e8f0;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: system-ui, -apple-system, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+    color: var(--text);
+    background: #ffffff;
+    line-height: 1.9;
+    font-size: 16.5px;
+    -webkit-font-smoothing: antialiased;
+  }
+  .breadcrumb-nav {
+    max-width: 1100px;
+    margin: 20px auto 0;
+    padding: 0 24px;
+    font-size: 13.5px;
+    color: var(--text-muted);
+  }
+  .breadcrumb-nav a { color: var(--text-muted); text-decoration: none; }
+  .breadcrumb-nav a:hover { color: var(--primary); }
+  .breadcrumb-nav span { margin: 0 8px; }
+
+  /* 克制蓝 2.0 Hero */
+  .hero-news {
+    background: linear-gradient(135deg, rgba(10,22,40,0.93) 0%, rgba(26,58,110,0.84) 55%, rgba(10,22,40,0.95) 100%),
+                url('/assets/images/blog/ai-agent-huawei-mate20/cover-hero.webp') center/cover no-repeat;
+    padding: 80px 24px 66px;
+    text-align: center;
+    color: #ffffff;
+    margin-top: 14px;
+  }
+  .hero-badge-wrap {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 18px;
+    background: rgba(29, 78, 216, 0.34);
+    border: 1px solid rgba(200, 154, 60, 0.72);
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #f8e5b8;
+    letter-spacing: 0.8px;
+    margin-bottom: 22px;
+  }
+  .hero-news h1 {
+    font-size: 32px;
+    line-height: 1.36;
+    font-weight: 800;
+    max-width: 920px;
+    margin: 0 auto 18px;
+    letter-spacing: -0.3px;
+    color: #ffffff !important;
+  }
+  .hero-sub {
+    font-size: 17px;
+    color: #e2e8f0;
+    max-width: 820px;
+    margin: 0 auto 24px;
+    line-height: 1.72;
+    font-weight: 400;
+  }
+  .hero-meta {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    font-size: 14px;
+    color: #cbd5e1;
+    flex-wrap: wrap;
+  }
+
+  .article-container {
+    max-width: 840px;
+    margin: 0 auto;
+    padding: 46px 24px 80px;
+  }
+
+  /* TL;DR GEO/AEO Card */
+  .tldr-card {
+    background: linear-gradient(180deg, #f5f8ff 0%, #ffffff 100%);
+    border: 1px solid #cbd9f6;
+    border-top: 4px solid var(--primary);
+    border-radius: 14px;
+    padding: 26px 28px;
+    margin: 0 0 34px;
+    box-shadow: 0 8px 26px rgba(26, 58, 110, 0.06);
+  }
+  .tldr-kicker {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+    color: var(--primary);
+    margin-bottom: 12px;
+  }
+  .tldr-thesis {
+    font-size: 16.5px;
+    line-height: 1.82;
+    color: var(--navy-dark);
+    font-weight: 600;
+    padding: 14px 18px;
+    background: var(--gold-soft);
+    border-left: 4px solid var(--gold);
+    border-radius: 0 10px 10px 0;
+    margin-bottom: 18px;
+  }
+  .tldr-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 10px;
+  }
+  .tldr-list li {
+    font-size: 15px;
+    line-height: 1.74;
+    color: #273449;
+    padding-left: 18px;
+    position: relative;
+  }
+  .tldr-list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 10px;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--gold);
+  }
+
+  /* KPI Strip */
+  .kpi-strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin: 0 0 42px;
+  }
+  .kpi-box {
+    background: #0a1628;
+    color: #ffffff;
+    border-radius: 12px;
+    padding: 18px 14px;
+    text-align: center;
+    border-bottom: 3px solid var(--gold);
+  }
+  .kpi-val {
+    font-size: 26px;
+    font-weight: 800;
+    color: #f8e5b8;
+    line-height: 1.2;
+    margin-bottom: 6px;
+  }
+  .kpi-label {
+    font-size: 12.5px;
+    color: #cbd5e1;
+    line-height: 1.45;
+  }
+
+  /* Headings */
+  .chapter-num {
+    display: block;
+    font-size: 11.5px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 6px;
+  }
+  h2 {
+    font-size: 24px;
+    color: var(--navy-dark);
+    margin: 54px 0 20px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #e2e8f0;
+    font-weight: 800;
+    line-height: 1.35;
+  }
+  h3 {
+    font-size: 18.5px;
+    color: var(--navy);
+    margin: 30px 0 12px;
+    font-weight: 700;
+    line-height: 1.45;
+  }
+  p {
+    margin-bottom: 18px;
+    font-size: 16.5px;
+    color: var(--text);
+    line-height: 1.9;
+  }
+  p strong { color: var(--navy-dark); }
+  ul.story-list, ol.story-list {
+    padding-left: 22px;
+    margin: 8px 0 24px;
+  }
+  ul.story-list li, ol.story-list li {
+    margin-bottom: 11px;
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--text);
+  }
+
+  /* Pull Quote & Callouts */
+  .pull-quote {
+    margin: 30px 0;
+    padding: 20px 26px;
+    border-left: 4px solid var(--gold);
+    background: linear-gradient(90deg, var(--gold-soft) 0%, #ffffff 100%);
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.72;
+    color: var(--navy-dark);
+    border-radius: 0 12px 12px 0;
+  }
+  .pull-quote cite {
+    display: block;
+    margin-top: 10px;
+    font-size: 13.5px;
+    font-style: normal;
+    font-weight: 500;
+    color: var(--text-muted);
+  }
+  .info-card {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-left: 4px solid var(--primary);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin: 24px 0 28px;
+  }
+  .info-card-title {
+    font-size: 13px;
+    font-weight: 800;
+    color: var(--primary);
+    letter-spacing: 0.7px;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+  }
+  .info-card p { margin-bottom: 0; font-size: 15.2px; line-height: 1.8; color: #1e3a5f; }
+  .warn-card {
+    background: var(--gold-soft);
+    border: 1px solid var(--gold-border);
+    border-left: 4px solid var(--gold);
+    border-radius: 10px;
+    padding: 16px 22px;
+    margin: 20px 0 28px;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #423315;
+  }
+
+  /* Figures & Portrait Phone Galleries */
+  .figure-wide {
+    margin: 28px 0 34px;
+    text-align: center;
+  }
+  .figure-wide img {
+    width: 100%;
+    max-width: 780px;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 10px 28px rgba(10, 22, 40, 0.10);
+    border: 1px solid var(--border);
+  }
+  .figure-wide figcaption, .phone-card figcaption {
+    margin-top: 10px;
+    font-size: 13.5px;
+    color: var(--text-muted);
+    line-height: 1.55;
+    text-align: center;
+  }
+  /* Single Portrait Phone Card (never full-width) */
+  .phone-single-wrap {
+    margin: 28px auto 34px;
+    padding: 24px 20px 18px;
+    background: var(--bg-light);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    text-align: center;
+  }
+  .phone-single-wrap img {
+    width: 100%;
+    max-width: 310px;
+    height: auto;
+    border-radius: 18px;
+    box-shadow: 0 14px 32px rgba(10, 22, 40, 0.16);
+    border: 4px solid #0f172a;
+    display: block;
+    margin: 0 auto;
+  }
+  .phone-single-wrap figcaption {
+    margin-top: 14px;
+    font-size: 13.5px;
+    color: var(--text-muted);
+    line-height: 1.55;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  /* 2-Column & 3-Column Portrait Galleries */
+  .shot-gallery-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin: 28px 0 34px;
+  }
+  .shot-gallery-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin: 28px 0 34px;
+  }
+  .phone-card {
+    background: var(--bg-light);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px 14px 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .phone-card img {
+    width: 100%;
+    max-width: 260px;
+    height: auto;
+    border-radius: 14px;
+    box-shadow: 0 10px 24px rgba(10, 22, 40, 0.14);
+    border: 3px solid #0f172a;
+    display: block;
+  }
+  .shot-gallery-3 .phone-card img {
+    max-width: 220px;
+  }
+
+  /* Tables */
+  .table-wrap {
+    overflow-x: auto;
+    margin: 24px 0 32px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    box-shadow: 0 4px 14px rgba(10, 22, 40, 0.04);
+  }
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14.2px;
+    text-align: left;
+  }
+  table.data-table th {
+    background: var(--navy-dark);
+    color: #ffffff;
+    padding: 13px 14px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  table.data-table td {
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--border);
+    color: var(--text);
+    vertical-align: top;
+    line-height: 1.65;
+  }
+  table.data-table tr:nth-child(even) td { background: var(--bg-light); }
+
+  /* Code & Prompt Copy Box */
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.88em;
+    background: #eef2f7;
+    color: #0f172a;
+    padding: 2px 6px;
+    border-radius: 5px;
+    word-break: break-word;
+  }
+  .code-snippet {
+    background: #0f172a;
+    color: #e2e8f0;
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 18px 0 24px;
+    overflow-x: auto;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 14px;
+    line-height: 1.65;
+    border-left: 4px solid var(--gold);
+  }
+  .prompt-box {
+    background: #0a1628;
+    color: #f1f5f9;
+    border-radius: 14px;
+    overflow: hidden;
+    margin: 24px 0 26px;
+    box-shadow: 0 12px 28px rgba(10, 22, 40, 0.16);
+    border: 1px solid #1e3a5f;
+  }
+  .prompt-box-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 18px;
+    background: #132544;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    gap: 12px;
+  }
+  .prompt-box-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: #f8e5b8;
+    letter-spacing: 0.5px;
+  }
+  .copy-prompt-btn {
+    cursor: pointer;
+    background: var(--primary);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 6px 14px;
+    font-size: 12.5px;
+    font-weight: 700;
+    transition: all 0.15s;
+  }
+  .copy-prompt-btn:hover { background: #1e40af; }
+  .prompt-box pre {
+    padding: 20px;
+    margin: 0;
+    white-space: pre-wrap;
+    word-break: break-word;
+    font-family: system-ui, -apple-system, "PingFang SC", sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #e2e8f0;
+  }
+
+  /* FAQ Accordion */
+  .faq-list {
+    display: grid;
+    gap: 12px;
+    margin: 20px 0 34px;
+  }
+  details.faq-accordion {
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: border-color 0.2s;
+  }
+  details.faq-accordion[open] {
+    border-color: var(--primary);
+    box-shadow: 0 6px 20px rgba(29, 78, 216, 0.08);
+  }
+  details.faq-accordion summary {
+    cursor: pointer;
+    list-style: none;
+    padding: 18px 22px;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--navy-dark);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  details.faq-accordion summary::-webkit-details-marker { display: none; }
+  details.faq-accordion summary::after {
+    content: "+";
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--primary);
+    flex-shrink: 0;
+  }
+  details.faq-accordion[open] summary::after { content: "−"; }
+  .faq-answer {
+    padding: 0 22px 18px;
+    font-size: 15px;
+    line-height: 1.82;
+    color: #334155;
+    border-top: 1px dashed #e2e8f0;
+    padding-top: 14px;
+  }
+
+  /* Closing, Keywords, CTA */
+  .closing-box {
+    background: linear-gradient(135deg, #f5f8ff 0%, #fdf9f0 100%);
+    border: 1px solid #cbd9f6;
+    border-left: 5px solid var(--navy);
+    border-radius: 12px;
+    padding: 26px 28px;
+    margin: 36px 0 32px;
+  }
+  .closing-box p:last-child { margin-bottom: 0; }
+  .geo-keywords {
+    margin-top: 28px;
+    padding: 20px 24px;
+    background: var(--bg-light);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+  }
+  .geo-keywords h4 {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+  }
+  .kw-cloud { display: flex; flex-wrap: wrap; gap: 8px; }
+  .kw-chip {
+    display: inline-block;
+    padding: 4px 12px;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 9999px;
+    font-size: 12.5px;
+    color: var(--navy-dark);
+  }
+  .cta-banner {
+    background: linear-gradient(135deg, #0a1628 0%, #1a3a6e 100%);
+    color: #ffffff;
+    border-radius: 16px;
+    padding: 34px 28px;
+    margin: 40px 0 24px;
+    text-align: center;
+    border-bottom: 4px solid var(--gold);
+  }
+  .cta-banner h3 { color: #ffffff; margin: 0 0 12px; font-size: 21px; }
+  .cta-banner p { color: #cbd5e1; max-width: 680px; margin: 0 auto 22px; font-size: 15px; line-height: 1.75; }
+  .cta-btn-group { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+  .cta-btn {
+    display: inline-block;
+    padding: 11px 24px;
+    background: var(--gold);
+    color: #0a1628 !important;
+    text-decoration: none;
+    font-weight: 800;
+    border-radius: 10px;
+    font-size: 14.5px;
+  }
+  .cta-btn-outline {
+    display: inline-block;
+    padding: 11px 24px;
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.3);
+    color: #ffffff !important;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 10px;
+    font-size: 14.5px;
+  }
+
+  @media (max-width: 768px) {
+    .kpi-strip { grid-template-columns: repeat(2, 1fr); }
+    .shot-gallery-2, .shot-gallery-3 { grid-template-columns: 1fr; }
+    .hero-news { padding: 56px 18px 46px; }
+    .hero-news h1 { font-size: 24px; }
+    .tldr-card { padding: 20px 18px; }
+    .pull-quote { font-size: 16.5px; padding: 16px 18px; }
+  }
+</style>
+</head>
+<body>
+<header style="background:linear-gradient(180deg,#e8eaed 0%,#d8dadf 40%,#cfd2d7 70%,#c5c8cd 100%);border-bottom:1px solid #b8bbc0;position:sticky;top:0;z-index:100;box-shadow:0 1px 3px rgba(0,0,0,0.06),inset 0 1px 0 rgba(255,255,255,0.65)">
+  <div style="display:flex;align-items:center;justify-content:space-between;max-width:1240px;margin:0 auto;padding:0 24px;min-height:72px">
+    <a href="/zh/" style="display:flex;align-items:center;gap:10px;text-decoration:none;flex-shrink:0">
+      <img src="/assets/images/logo.jpg" alt="MUQI Tech logo" height="38" width="45" style="height:38px;width:auto;border-radius:3px">
+      <span style="font-size:17px;font-weight:700;color:#1a1a2e">木齐科技</span>
+    </a>
+    <nav style="display:flex;align-items:center;gap:3px;flex-wrap:nowrap;flex-shrink:0">
+      <!-- 1. 首页 -->
+      <div style="position:relative;flex-shrink:0" onmouseover="var t=this;clearTimeout(this._ht);t.querySelector('.dd').style.display='block'" onmouseout="var t=this;this._ht=setTimeout(function(){t.querySelector('.dd').style.display='none'},400)">
+        <a href="/zh/" style="font-size:13.5px;font-weight:500;color:#4a4a5a;text-decoration:none;padding:7px 11px;border-radius:8px;transition:all 0.15s;display:flex;align-items:center;gap:4px;background:transparent;white-space:nowrap" onmouseover="this.style.background='#0a1628';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#4a4a5a'">首页 <svg width="9" height="5" viewBox="0 0 10 6" fill="none" style="opacity:0.7"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="dd" style="display:none;position:absolute;top:100%;left:0;background:#0a1628;border-radius:14px;padding:10px;min-width:210px;box-shadow:0 20px 40px rgba(0,0,0,0.35);border:1px solid rgba(255,255,255,0.08);backdrop-filter:blur(20px);z-index:1000">
+          <a href="/zh/" style="display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:13.5px;color:#cbd5e1;text-decoration:none;border-radius:8px;transition:all 0.15s" onmouseover="this.style.background='rgba(255,255,255,0.06)';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#cbd5e1'"><span>🏠</span> 首页</a>
+          <a href="/about-functional-ceramic-ball-water-media-manufacturer.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:13.5px;color:#cbd5e1;text-decoration:none;border-radius:8px;transition:all 0.15s" onmouseover="this.style.background='rgba(255,255,255,0.06)';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#cbd5e1'"><span>🏢</span> 关于木齐</a>
+        </div>
+      </div>
+      <!-- 2. 核心材料 -->
+      <div style="position:relative;flex-shrink:0" onmouseover="var t=this;clearTimeout(this._ht);t.querySelector('.dd').style.display='block'" onmouseout="var t=this;this._ht=setTimeout(function(){t.querySelector('.dd').style.display='none'},400)">
+        <a href="/product-functional-ceramic-materials.html" style="font-size:13.5px;font-weight:500;color:#4a4a5a;text-decoration:none;padding:7px 11px;border-radius:8px;transition:all 0.15s;display:flex;align-items:center;gap:4px;background:transparent;white-space:nowrap" onmouseover="this.style.background='#0a1628';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#4a4a5a'">核心材料 <svg width="9" height="5" viewBox="0 0 10 6" fill="none" style="opacity:0.7"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="dd" style="display:none;position:absolute;top:100%;left:0;background:#0a1628;border-radius:14px;padding:10px;min-width:260px;box-shadow:0 20px 40px rgba(0,0,0,0.35);border:1px solid rgba(255,255,255,0.08);backdrop-filter:blur(20px);z-index:1000">
+          <a href="/hydrogen-generate-ceramic-ball.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:13.5px;color:#cbd5e1;text-decoration:none;border-radius:8px;transition:all 0.15s" onmouseover="this.style.background='rgba(255,255,255,0.06)';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#cbd5e1'"><span>⚪</span> 富氢陶瓷球</a>
+          <a href="/maca-kdf-antibacterial-ceramic-ball.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:13.5px;color:#cbd5e1;text-decoration:none;border-radius:8px;transition:all 0.15s" onmouseover="this.style.background='rgba(255,255,255,0.06)';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#cbd5e1'"><span>🛡️</span> MACA 抗菌合金球</a>
+          <a href="/mph-condensate-neutralizer.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:13.5px;color:#cbd5e1;text-decoration:none;border-radius:8px;transition:all 0.15s" onmouseover="this.style.background='rgba(255,255,255,0.06)';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#cbd5e1'"><span>⚗️</span> MPH+ 冷凝水中和颗粒</a>
+          <a href="/zh/solid-state-hydrogen-vs-pem-electrolysis.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:13.5px;color:#cbd5e1;text-decoration:none;border-radius:8px;transition:all 0.15s;border-top:1px solid rgba(255,255,255,0.06);margin-top:4px" onmouseover="this.style.background='rgba(255,255,255,0.06)';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#cbd5e1'"><span>⚡</span> 固态氢 vs PEM电解</a>
+        </div>
+      </div>
+      <!-- 3. 应用方案 -->
+      <div style="position:relative;flex-shrink:0" onmouseover="var t=this;clearTimeout(this._ht);t.querySelector('.dd').style.display='block'" onmouseout="var t=this;this._ht=setTimeout(function(){t.querySelector('.dd').style.display='none'},400)">
+        <a href="/hydrogen-health-application.html" style="font-size:13.5px;font-weight:500;color:#4a4a5a;text-decoration:none;padding:7px 11px;border-radius:8px;transition:all 0.15s;display:flex;align-items:center;gap:4px;background:transparent;white-space:nowrap" onmouseover="this.style.background='#0a1628';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#4a4a5a'">应用方案 <svg width="9" height="5" viewBox="0 0 10 6" fill="none" style="opacity:0.7"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="dd" style="display:none;position:absolute;top:100%;left:0;background:#0a1628;border-radius:14px;padding:10px;min-width:240px;box-shadow:0 20px 40px rgba(0,0,0,0.35);border:1px solid rgba(255,255,255,0.08);backdrop-filter:blur(20px);z-index:1000">
+          <a href="/hydrogen-water-bottle-or-hydrogen-health.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:13.5px;color:#cbd5e1;text-decoration:none;border-radius:8px;transition:all 0.15s" onmouseover="this.style.background='rgba(255,255,255,0.06)';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#cbd5e1'"><span>🍶</span> 便携固态氢水杯</a>
+          <a href="/hydrogen-health-hydrogen-alkaline-water-sachet.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:13.5px;color:#cbd5e1;text-decoration:none;border-radius:8px;transition:all 0.15s" onmouseover="this.style.background='rgba(255,255,255,0.06)';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#cbd5e1'"><span>💧</span> 弱碱性富氢水包</a>
+          <a href="/hydrogen-healthceramic-hydrogen-tablet.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:13.5px;color:#cbd5e1;text-decoration:none;border-radius:8px;transition:all 0.15s" onmouseover="this.style.background='rgba(255,255,255,0.06)';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#cbd5e1'"><span>💊</span> 陶瓷富氢压片</a>
+          <a href="/hydrogen-healthhydrogen-water-filter-cartridge.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:13.5px;color:#cbd5e1;text-decoration:none;border-radius:8px;transition:all 0.15s" onmouseover="this.style.background='rgba(255,255,255,0.06)';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#cbd5e1'"><span>🔬</span> 净水机富氢滤芯</a>
+          <a href="/hydrogen-healthhydrogen-foot-bath-tablet.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:13.5px;color:#cbd5e1;text-decoration:none;border-radius:8px;transition:all 0.15s" onmouseover="this.style.background='rgba(255,255,255,0.06)';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#cbd5e1'"><span>🛁</span> 富氢足浴泡腾片</a>
+        </div>
+      </div>
+      <!-- 4. 解决方案 -->
+      <a href="/solutions-hydrogen-agriculture.html" style="font-size:13.5px;font-weight:500;color:#4a4a5a;text-decoration:none;padding:7px 11px;border-radius:8px;transition:all 0.15s;background:transparent;white-space:nowrap;flex-shrink:0" onmouseover="this.style.background='#0a1628';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#4a4a5a'">解决方案</a>
+      <!-- 5. 技术博客 -->
+      <a href="/zh/blog/" style="font-size:13.5px;font-weight:500;color:#4a4a5a;text-decoration:none;padding:7px 11px;border-radius:8px;transition:all 0.15s;background:transparent;white-space:nowrap;flex-shrink:0" onmouseover="this.style.background='#0a1628';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#4a4a5a'">技术博客</a>
+      <!-- 6. 氢健康观察 (H2 Wellness Hub Dropdown) -->
+      <div style="position:relative;flex-shrink:0" onmouseover="var t=this;clearTimeout(this._ht);t.querySelector('.dd').style.display='block'" onmouseout="var t=this;this._ht=setTimeout(function(){t.querySelector('.dd').style.display='none'},400)">
+        <a href="/h2-wellness-hub/zh/" style="font-size:13.5px;font-weight:500;color:#4a4a5a;text-decoration:none;padding:7px 11px;border-radius:8px;transition:all 0.15s;display:flex;align-items:center;gap:4px;background:transparent;white-space:nowrap" onmouseover="this.style.background='#0a1628';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#4a4a5a'">氢健康观察 <svg width="9" height="5" viewBox="0 0 10 6" fill="none" style="opacity:0.7"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="dd" style="display:none;position:absolute;top:100%;left:0;background:#0a1628;border-radius:14px;padding:10px;min-width:280px;box-shadow:0 20px 40px rgba(0,0,0,0.35);border:1px solid rgba(255,255,255,0.08);backdrop-filter:blur(20px);z-index:1000">
+          <a href="/h2-wellness-hub/zh/" style="display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:13.5px;color:#cbd5e1;text-decoration:none;border-radius:8px;transition:all 0.15s" onmouseover="this.style.background='rgba(255,255,255,0.06)';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#cbd5e1'"><span>🌐</span> 产业观察中枢门户</a>
+          <a href="/zh/facts/" style="display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:13.5px;color:#cbd5e1;text-decoration:none;border-radius:8px;transition:all 0.15s" onmouseover="this.style.background='rgba(255,255,255,0.06)';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#cbd5e1'"><span>📑</span> 权威事实底册与 20 问</a>
+          <a href="/h2report/?lang=zh" style="display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:13.5px;color:#cbd5e1;text-decoration:none;border-radius:8px;transition:all 0.15s" onmouseover="this.style.background='rgba(255,255,255,0.06)';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#cbd5e1'"><span>📊</span> 2026 氢健康产业研报</a>
+          <a href="/h2-wellness-hub/zh/research-database.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:13.5px;color:#cbd5e1;text-decoration:none;border-radius:8px;transition:all 0.15s" onmouseover="this.style.background='rgba(255,255,255,0.06)';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#cbd5e1'"><span>📚</span> 氢分子生物临床数据库</a>
+          <a href="/zh/solid-state-hydrogen-vs-pem-electrolysis.html" style="display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:13.5px;color:#cbd5e1;text-decoration:none;border-radius:8px;transition:all 0.15s;border-top:1px solid rgba(255,255,255,0.06);margin-top:4px" onmouseover="this.style.background='rgba(255,255,255,0.06)';this.style.color='#fff'" onmouseout="this.style.background='transparent';this.style.color='#cbd5e1'"><span>⚡</span> 固态氢 vs PEM 9维对比</a>
+        </div>
+      </div>
+      <!-- 7. 样品商城 -->
+      <a href="/store.html" class="nav-store" style="font-size:13.5px;font-weight:600;color:#0a1628;text-decoration:none;padding:6px 14px;border-radius:8px;background:linear-gradient(180deg,#f8f9fa 0%,#e9ecef 100%);border:1px solid rgba(10,22,40,0.18);box-shadow:0 1px 2px rgba(0,0,0,0.05);transition:all 0.15s;flex-shrink:0;white-space:nowrap" onmouseover="this.style.background='#0a1628';this.style.color='#fff'" onmouseout="this.style.background='linear-gradient(180deg,#f8f9fa 0%,#e9ecef 100%)';this.style.color='#0a1628'">样品商城</a>
+      <!-- 8. 联系我们 -->
+      <a href="/contact-mqtech-hydrogen-health.html" class="nav-contact" style="font-size:13.5px;font-weight:600;color:#fff;text-decoration:none;padding:6px 14px;border-radius:8px;background:#0a1628;box-shadow:0 2px 6px rgba(10,22,40,0.25);transition:all 0.15s;flex-shrink:0;white-space:nowrap" onmouseover="this.style.background='#1d4ed8'" onmouseout="this.style.background='#0a1628'">联系我们</a>
+
+      <!-- 9. 语言选择 (Slot 9 极简高科技微胶囊切换器) -->
+      <div class="lang-pill-switch" role="group" aria-label="语言切换" style="display:inline-flex;align-items:center;gap:2px;height:30px;padding:2px 4px 2px 7px;background:rgba(255,255,255,0.8);border:1px solid rgba(10,22,40,0.18);border-radius:9999px;box-shadow:inset 0 1px 0 rgba(255,255,255,0.95),0 2px 6px rgba(10,22,40,0.06);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);margin-left:6px;flex-shrink:0;box-sizing:border-box;user-select:none">
+        <span class="lang-pill-globe" aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;width:14px;height:14px;color:#1d4ed8;margin-right:2px;flex-shrink:0">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:13px;height:13px;display:block">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+        </span>
+        <a href="https://www.emuqi.com/blog/ai-agent-huawei-mate20-harmonyos4-zero-root-google-stack-en.html" class="lang-pill-opt" title="Switch to English Global Edition" style="display:inline-flex;align-items:center;justify-content:center;height:22px;padding:0 8px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;font-size:11.5px;font-weight:600;color:#475569;border-radius:9999px;text-decoration:none;white-space:nowrap;line-height:22px;transition:all 0.15s" onmouseover="this.style.color='#0a1628';this.style.background='rgba(10,22,40,0.08)'" onmouseout="this.style.color='#475569';this.style.background='transparent'">EN</a>
+        <span class="lang-pill-divider" aria-hidden="true" style="display:inline-block;width:1px;height:10px;background:rgba(10,22,40,0.18);margin:0 1px;flex-shrink:0"></span>
+        <span class="lang-pill-opt active" aria-current="page" style="display:inline-flex;align-items:center;justify-content:center;height:22px;padding:0 8px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Noto Sans SC',sans-serif;font-size:11.5px;font-weight:700;color:#ffffff;background:#0a1628;border-radius:9999px;box-shadow:0 2px 5px rgba(10,22,40,0.25);cursor:default;white-space:nowrap;line-height:22px;text-decoration:none">中文</span>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main-content">
+<nav class="breadcrumb-nav" aria-label="面包屑导航">
+  <a href="/zh/">首页</a><span>/</span>
+  <a href="/zh/blog/">技术博客</a><span>/</span>
+  <span>一个老外贸人的技术突围：AI Agent 救活老华为 Mate 20</span>
+</nav>
+
+<section class="hero-news">
+  <div class="hero-badge-wrap">AI Agent × 旧机复活 × 跨境效率 × 工程排雷 · 2026 真机实录</div>
+  <h1>一个老外贸人的技术突围：把卡成PPT的老华为让AI救活，彻底搞定谷歌+外网框架</h1>
+  <p class="hero-sub">做外贸的离不开谷歌生态，这是基本逻辑；而技术上的博弈从来就没有停过。插上一根数据线，全程动嘴交给 AI Agent 接管——免 Root 精简 59 个预装、净释放 12+ GB、USB 反向隧道根治 Clash 报错、62 个开源补丁打通谷歌生态，还顺藤摸瓜破了主力 Mac 多日的 Cloudflare 验证死循环悬案。</p>
+  <div class="hero-meta">
+    <span>2026 年 12 月 18 日</span>
+    <span>|</span>
+    <span>作者：Martin Chen（20 年外贸与实业实战老兵 × AI Agent 超级个体实践者）</span>
+    <span>|</span>
+    <span>实测机型：华为 Mate 20 国行（HMA-TL00 · HarmonyOS 4）</span>
+  </div>
+</section>
+
+<article class="article-container">
+  <!-- Hero Visual Card -->
+  <figure class="figure-wide" style="margin-top:0;">
+    <img src="/assets/images/blog/ai-agent-huawei-mate20/cover-hero.webp"
+         srcset="/assets/images/blog/ai-agent-huawei-mate20/cover-hero-w480.webp 480w, /assets/images/blog/ai-agent-huawei-mate20/cover-hero-w800.webp 800w, /assets/images/blog/ai-agent-huawei-mate20/cover-hero.webp 1344w"
+         sizes="(max-width: 900px) 92vw, 780px"
+         alt="一个老外贸人的技术突围：Mac 通过数据线与 AI Agent 满血救活老华为 Mate 20，打通 Google、Gmail、YouTube、X、WhatsApp、LinkedIn 外贸核心生态"
+         width="1344" height="756" decoding="async" fetchpriority="high"/>
+    <figcaption>题图｜「技术 + 商业 + 实践案例」实战系列：把原本属于程序员的底层排障门槛，变成普通外贸人动动嘴就能调用的 AI Agent 基础设施</figcaption>
+  </figure>
+
+  <!-- TL;DR Core Summary Card (GEO / AEO Direct Answer) -->
+  <section id="direct-answer" class="tldr-card" aria-label="核心结论速览">
+    <div class="tldr-kicker">TL;DR · 核心结论速览（一分钟直达实测答案）</div>
+    <div class="tldr-thesis" id="key-takeaways">
+      “做外贸的离不开谷歌生态，这是基本逻辑；而技术上的博弈从来就没有停过。”——本文为 2026 年 12 月 18 日真机实操全记录：将吃灰多年的国行华为 Mate 20（<code>HMA-TL00</code>，麒麟 980，HarmonyOS 4，128GB）插上 Mac 交给 AI Agent，免 Root 安全精简 <strong>59 个</strong>预装、净释放 <strong>12+ GB</strong> 空间，并一次跑通外网分流、谷歌双轨生态与 Cloudflare 验证排雷。
+    </div>
+    <ul class="tldr-list">
+      <li><strong>免 Root 救活老华为：</strong>开启「USB 调试 + 仅充电允许 ADB + 不锁定屏幕」后，用 <code>dumpsys diskstats</code> 1 秒透视 100 GB 存储账单，再以完全可逆的 <code>pm uninstall -k --user 0</code> 安全精简 59 个冗余预装，可用空间由 8.3 GB 飙升至 15 GB+（净释放 12+ GB），桌面 7 屏收紧为 4 屏，动画调速至 0.5x，零变砖风险。</li>
+      <li><strong>根治 Clash <code>EACCES</code> 权限报错：</strong>新版 Clash Meta 遵循安卓隐私规范不申请直接读 Download 权限；改用 <code>adb reverse</code> 建立 USB 反向隧道将电脑端口映射到手机 <code>127.0.0.1</code>，并将 GitHub 规则集切换为 <code>cdn.jsdelivr.net</code> 镜像，零阻断激活运行。</li>
+      <li><strong>破解国行鸿蒙 4 谷歌封锁真相：</strong><code>logcat</code> 实测原生 GMS 账号向导在 100ms 内连续 40 次报缺 <code>com.google.android.setupwizard.partner</code>。无需拆机刷国际版、也无需装 3.58 GB 虚拟机套壳，落地 <strong>Cromite（Chromium 153）PWA + APKPure + 华为专版 MicroG（<code>hw-signed</code>）+ ReVanced Manager（62 个补丁）</strong> 双轨解法。</li>
+      <li><strong>回旋镖破案（Mac + 手机双端根治）：</strong>装 X v12.52.0 触发 Cloudflare 死循环，反向揪出 Mac 端 <code>Script.js</code> 第 773 行历史直连规则 <code>challenges.cloudflare.com,DIRECT</code>（当天误命中 13 次）引发的中美 IP 分裂，双端热重载（<code>HTTP 204</code>）瞬间解决。</li>
+    </ul>
+  </section>
+
+  <!-- 4-KPI Strip -->
+  <div class="kpi-strip" aria-label="本次实战核心量化成果">
+    <div class="kpi-box">
+      <div class="kpi-val">59 个</div>
+      <div class="kpi-label">免 Root <code>--user 0</code><br>安全精简预装组件</div>
+    </div>
+    <div class="kpi-box">
+      <div class="kpi-val">12+ GB</div>
+      <div class="kpi-label">净释放可用空间<br>7 屏桌面收紧为 4 屏</div>
+    </div>
+    <div class="kpi-box">
+      <div class="kpi-val">62 个</div>
+      <div class="kpi-label">ReVanced 开源补丁<br>一次编译通关验收</div>
+    </div>
+    <div class="kpi-box">
+      <div class="kpi-val">13 次</div>
+      <div class="kpi-label">揪出 Mac 规则误命中<br>双端热重载根治</div>
+    </div>
+  </div>
+
+  <p>本来只是一个再小不过的念头：把电脑上刚调好的网络节点同步到抽屉里吃灰的老备用机上，顺手看眼 X 上的海外行业动态、查下客户邮件和资料。</p>
+  <p>干过外贸的人都懂：<strong>做外贸的离不开谷歌生态，这是基本逻辑。</strong>找客户、查背调、收发 Gmail、看 YouTube 行业评测、刷 X 追踪海外趋势，全都压在这套工具链上。但现实也很骨感——<strong>技术上的博弈从来就没有停过</strong>，从系统底层封锁、应用权限收紧，到风控验证升级，每过一段时间就有一道新墙竖在你面前。</p>
+  <p>今天开机就是活生生的例子：这台老备用机积攒多年的“历史债务”迎面砸了过来——图标乱成 7 屏、登录状态全失效、划个桌面都掉帧，连一个几十 KB 的配置文件传到手机里点开都直接报错。</p>
+  <p>搁以前，遇到这种局面无非两条路：要么泡论坛翻半天过时教程、提心吊胆抄删包命令，要么花钱找人远程折腾甚至冒险刷机。今天我决定换个活法——<strong>我们现在有了 AI。</strong>我找了根数据线往 Mac 上一插，剩下的全程动嘴，交给 AI Agent 接管。</p>
+
+  <!-- Chapter 1 -->
+  <h2><span class="chapter-num">Part 01 · The Starting Mess</span>一、开局有多崩溃？一台“历史债务拉满”的老备用机</h2>
+  <p>先交待下这台“病号”的底细：<strong>华为 Mate 20 国行移动版（<code>HMA-TL00</code>，麒麟 980，HarmonyOS 4，Android 10 底座，128GB）</strong>。刚接手时，四个毛病叠在一起：</p>
+  <ul class="story-list">
+    <li><strong>存储爆红：</strong>109 GB 可用总空间塞了整整 <strong>100 GB（93% 满）</strong>，只剩 <strong>8.3 GB</strong>，低于 10% 红线，打开任何 App 都要转半天圈；</li>
+    <li><strong>导入疯狂报错：</strong>把代理配置发到手机，文件管理器里一点开就弹 <code>open failed: EACCES (Permission denied)</code>；</li>
+    <li><strong>垃圾预装满屏：</strong>快应用、杂志锁屏、华为视频/音乐/阅读/商城/教育中心、各种推广推荐铺满 <strong>7 屏</strong>，里头还混进了来路不明的随机乱码马甲包；</li>
+    <li><strong>套壳卡成幻灯片：</strong>早年以为国行绝对用不了海外软件，装了个虚拟机套壳，光它一个就吞掉 <strong>3.58 GB</strong>，慢到怀疑人生。</li>
+  </ul>
+
+  <!-- Chapter 2 -->
+  <h2><span class="chapter-num">Part 02 · 10-Second USB Fix &amp; Instant Disk Audit</span>二、10 秒破局连上手机，1 秒扒出 100GB“空间刺客”</h2>
+  <p>我只丢给 Agent 一句话：<strong>“我插上数据线了，你找找。”</strong></p>
+  <p>换成平时，电脑没反应就开始怀疑线坏了、接口松了。Agent 在 10 秒内干了三件事：</p>
+  <ol class="story-list">
+    <li>扫描 Mac 底层 USB 总线，精准认出设备 <code>HUAWEI HMA-TL00</code>；</li>
+    <li>发现本机没装安卓调试工具，自己跑去执行 <code>brew install android-platform-tools</code> 装好官方 <code>adb</code>；</li>
+    <li>看到 <code>adb devices</code> 列表为空，它没瞎猜，而是读出 USB 硬件 PID（<code>0x107e</code>），一针见血点破华为最经典的坑：<strong>“手机当前只开了纯文件传输模式，而且华为只要息屏几十秒就会自动关闭 ADB 接口。”</strong></li>
+  </ol>
+  <p>按它给的防断连 3 步（开启「不锁定屏幕」+「仅充电模式下允许 ADB 调试」+ 重新开关 USB 调试），一秒稳定连上。<strong>全程我连一行终端命令都没碰。</strong></p>
+
+  <h3>避开微信碎文件卡死，1 秒透视 100GB 空间账单</h3>
+  <p>很多人清手机靠手机管家转半天圈，结果“其他文件 36 GB”永远是个黑箱。Agent 刚准备扫 <code>/sdcard</code>，发现微信目录里几十万个碎文件会把常规 <code>du</code> 命令直接拖死，立刻换招——调用 Android 底层的 <code>dumpsys diskstats</code>，<strong>1 秒钟</strong>就把全机 100 GB 账单扒得底朝天：</p>
+  <ul class="story-list">
+    <li><strong>过期安装包坟场：</strong><code>/sdcard/Download</code> 里积压着 <strong>38 个</strong>装完忘删的 <code>.apk</code> / <code>.xapk</code> 安装包，白白吃掉 <strong>3.48 GB</strong>（仅一个 Firefox 安装包就 574 MB，还有 4 个重复的 X 安装包占了近 1 GB）；</li>
+    <li><strong>隐藏回收站刺客：</strong><code>/sdcard/.MediaPhoneDelete</code> 里藏着 <strong>1.34 GB</strong> 删了照片却没真正释放的残留；</li>
+    <li><strong>系统预装大户：</strong>华为快应用 <strong>1.22 GB</strong>、华为浏览器 <strong>756 MB</strong>、我的华为 <strong>753 MB</strong>、华为音乐 <strong>625 MB</strong>、华为视频 <strong>587 MB</strong>、智慧生活 <strong>537 MB</strong>；</li>
+    <li><strong>套壳巨兽与野生马甲：</strong>虚拟机套壳独占 <strong>3.58 GB</strong>，居然还揪出了 <code>com.njseauj.aanncwi.huhi</code> 这种一眼广告的随机乱码包。</li>
+  </ul>
+  <p>我只回了一个字：<strong>“清。”</strong> 几秒钟后，安装包、隐藏回收站和全机外部缓存扫空，可用空间瞬间从 <strong>8.3 GB（93% 满）</strong> 飙升到 <strong>15 GB+</strong>。</p>
+
+  <!-- Chapter 3 -->
+  <h2><span class="chapter-num">Part 03 · USB Reverse Tunneling</span>三、文件传不过去？Agent 架起 USB 隧道替我自动点完</h2>
+  <p>前面折磨我半天的，是把电脑上的代理配置同步到手机。本地文件管理器里一点开，直接弹出刺眼的权限报错：</p>
+
+  <figure class="figure-wide">
+    <img src="/assets/images/blog/ai-agent-huawei-mate20/01-clash-eacces-error.webp" alt="Clash 本地文件直接打开报 EACCES Permission denied 权限错误现场截图" width="1024" height="425" loading="lazy" decoding="async"/>
+    <figcaption>图 1｜Clash 本地文件直接打开报 <code>EACCES (Permission denied)</code> 权限错误现场</figcaption>
+  </figure>
+
+  <p>Agent 拉完手机已装包清单，一秒破案：<strong>“你手机里同时装了 3 个 Clash！报错的是早就停更的老版 Clash for Android，压根不支持 VLESS Reality 和 Hysteria2；而且新版 Clash Meta 遵循安卓隐私规范，根本不申请直接读 Download 目录的存储权限，从文件管理器直接点开必报 <code>EACCES</code>。”</strong></p>
+  <p>紧接着，Agent 打出了一套非常漂亮的工程组合拳：</p>
+  <ol class="story-list">
+    <li><strong>自动洗配置 + 内核校验：</strong>自动剔除电脑版配置里 macOS 专属的 <code>tun</code>、进程路径和高版本实验参数，生成 Android 纯净版，并用本地内核跑完语法校验（<code>test is successful</code>）；</li>
+    <li><strong>扒出断网真凶：</strong>手机原旧订阅连着却死活上不去网，Agent 翻 <code>logcat</code> 抓出令人哭笑不得的一行：<code>🇦🇱 剩余流量：416.01 GB -&gt; context deadline exceeded</code>——原来默认选中了机场用来显示余量的占位假节点；</li>
+    <li><strong>USB 反向隧道 + 秒换 CDN + 自动点击接管：</strong>既然局域网 Wi-Fi 容易受拦截，Agent 直接在 Mac 上起了个临时单文件服务，用 <strong><code>adb reverse</code> 把电脑端口顺着数据线直接映射到手机的 <code>127.0.0.1</code></strong>，彻底绕开文件权限与局域网限制；随后通过深度链接把配置表单塞进 Clash Meta，读屏幕坐标自动替我点「保存」；发现其中一条 GitHub 规则集在无代理时直连超时，自己把规则集 URL 换成国内秒下的 <code>cdn.jsdelivr.net</code> 镜像，重新保存、勾选激活、点「启动」一气呵成。</li>
+  </ol>
+
+  <figure class="phone-single-wrap">
+    <img src="/assets/images/blog/ai-agent-huawei-mate20/02-clash-meta-active.webp" alt="Agent 通过 adb reverse USB 反向隧道与自动点击配置并激活的 Clash Meta 运行状态截图" width="578" height="1200" loading="lazy" decoding="async"/>
+    <figcaption>图 2｜低头一看手机，屏幕已经稳稳亮起了 <code>MQ_20261218 已激活 · 运行中</code>（全程通过 <code>adb reverse</code> 隧道与自动点击完成）</figcaption>
+  </figure>
+
+  <!-- Chapter 4 -->
+  <h2><span class="chapter-num">Part 04 · Human-Agent Banter Highlights</span>四、人机互怼名场面：从“别安排我干！”到“值得截屏”</h2>
+  <p>整场修机最有意思的，其实不是冷冰冰的命令，而是我和 Agent 之间像极了“甩手老板 vs 全能极客工程师”的真实互动。</p>
+
+  <h3>名场面 1：拒绝给 AI 打工</h3>
+  <p>刚查出系统自带的 Google Play 是空壳时，Agent 还客客气气给我派活：“等你把手机上的原生 Google Play 商店装好后告诉我……”</p>
+  <blockquote class="pull-quote">
+    “等你把手机上的原生 Google Play 商店装好？？？<strong>你来给我装！别安排我干，你给我彻底把手机焕然一新！</strong>”
+    <cite>—— Martin Chen · 拒绝替 AI 打工的真实对话现场</cite>
+  </blockquote>
+  <p>Agent 瞬间切进“全自动打工模式”：8 秒从开源官方镜像拉来 <strong>59.5 MB</strong> 官方原版签名 <code>Phonesky.apk</code>，直接通过 ADB 写入手机。</p>
+
+  <h3>名场面 2：清太狠翻车？光速救场闯过华为六连弹窗</h3>
+  <p>我大手一挥：“清理大部分原装的无效垃圾软件！” Agent 严守<strong>“绝不碰电话、短信、相机、图库、设置、钱包、微信等核心系统”</strong>的红线，分两波通过完全可逆的 <code>pm uninstall -k --user 0</code> 命令，一口气安全卸载了 <strong>59 个</strong>冗余预装与推广组件（快应用、推荐引擎、桌面推荐文件夹、杂志锁屏、负一屏智慧助手、华为商城、教育中心、镜子、小艺语音、花瓣剪辑、快游戏、腾讯视频预装插件、乱码马甲包、3.58 GB 虚拟机套壳等）。</p>
+  <p>结果清得太起劲，顺手把华为浏览器、Opera Mini 和 APKPure 全干掉了。我低头一看屏幕直接乐了：“<strong>一个浏览器都没有，装个 Chrome！APKPure 还有用，你还是给我留着！</strong>”</p>
+  <p>Agent 二话不说光速救场：并行拉回 <strong>309 MB</strong> 的最新 Chromium 153（Cromite 去广告增强版 Chrome）和 <strong>28.4 MB</strong> 官方原版 APKPure。推送安装时，华为系统弹出了经典的<strong>「风险提示 → 应用未备案 → 了解风险 → 勾选已知晓风险 → 仍然安装 → 请输入锁屏密码」六连拦截</strong>。Agent 一边实时解析屏幕 UI 树，一边自动帮我点“继续安装”、点“了解风险”、勾复选框、点“仍然安装”、自动填完授权密码，行云流水般装完。看到汇报那一刻，我实在没忍住，直接截屏夸了它一句：<strong>“值得截屏，这个干得漂亮！”</strong></p>
+
+  <figure class="figure-wide">
+    <img src="/assets/images/blog/ai-agent-huawei-mate20/03-agent-highlight.webp" alt="AI Agent 实时解析 UI 树自动闯过华为六连安全拦截弹窗高光对话截图" width="1024" height="861" loading="lazy" decoding="async"/>
+    <figcaption>图 3｜让我忍不住点赞截屏的 AI Agent 自动闯过华为六连弹窗高光时刻</figcaption>
+  </figure>
+
+  <h3>名场面 3：强迫症收尾，7 屏变 4 屏</h3>
+  <p>卸完 59 个软件后桌面空洞东一块西一块，我顺口指挥：“<strong>你重新排一下图标，很乱！</strong>” Agent 直接关掉华为桌面推荐广告，一行命令重置布局，<strong>7 屏空洞瞬间收紧成干干净净的 4 屏</strong>，顺手把系统过渡动画调成 <strong>0.5x</strong>，老手机的操作手感立马翻倍。</p>
+
+  <div class="shot-gallery-2">
+    <figure class="phone-card">
+      <img src="/assets/images/blog/ai-agent-huawei-mate20/04-clean-desktop.webp" alt="精简 59 个预装并重置布局后紧致清爽的 4 屏桌面实拍" width="578" height="1200" loading="lazy" decoding="async"/>
+      <figcaption>图 4｜精简 59 个预装并重置布局后紧致清爽的 4 屏桌面</figcaption>
+    </figure>
+    <figure class="phone-card">
+      <img src="/assets/images/blog/ai-agent-huawei-mate20/05-phone-storage-after.webp" alt="深度清理后的华为 Mate 20 存储页现状，净释放 12+ GB 可用空间" width="578" height="1200" loading="lazy" decoding="async"/>
+      <figcaption>图 5｜深度清理后的手机存储页现状，净释放 12+ GB 可用空间</figcaption>
+    </figure>
+  </div>
+
+  <!-- Chapter 5 -->
+  <h2><span class="chapter-num">Part 05 · Cracking HarmonyOS 4 GMS</span>五、深挖鸿蒙 4 谷歌真相：双轨绕行 + 62 个补丁一次通关</h2>
+  <p>以前我一直以为这台国行 Mate 20 硬件不支持谷歌框架，甚至动过“花钱刷国际版”的念头。这次 Agent 直接帮我扒清了底层真相，也避开了变砖大坑：</p>
+  <ol class="story-list">
+    <li><strong>原厂空壳与版本错配：</strong>麒麟 980 的 Mate 20 原厂自带 GMS 底层，但系统内置的 <code>com.android.vending</code> 只是 2019 年的无界面空壳更新器（<code>GooglePlayServicesUpdater</code>），所以桌面没图标；而且手机里的 Google Play 服务曾被误升到面向 Android 16 的 <code>26.08.34</code>。Agent 覆盖装入 59.5 MB 原版 <code>Phonesky.apk</code>，并自动退回原厂 Android 10 适配版 <code>20.15.16</code>，久违的绿色 Google Play 登录页立刻刷了出来；</li>
+    <li><strong>实事求是的底层铁证：</strong>哪怕全机网络完全畅通，一点「登录」依然在 0.1 秒内秒弹「无法登录 — 您当前未连接到网络」。Agent 翻出 <code>logcat</code> 铁证：<code>AccountIntroActivity</code> 在 <strong>100 毫秒</strong>内连 1 个网络包都没发，连续 <strong>40 次</strong>报 <code>Failed to find provider info for com.google.android.setupwizard.partner</code>。</li>
+  </ol>
+
+  <div class="shot-gallery-2">
+    <figure class="phone-card">
+      <img src="/assets/images/blog/ai-agent-huawei-mate20/06-google-play-signin.webp" alt="覆盖安装 59.5 MB 原版 Phonesky 并回退 GMS 版本至 20.15.16 后刷出的原生 Google Play 登录页" width="578" height="1200" loading="lazy" decoding="async"/>
+      <figcaption>图 6｜覆盖原版 Phonesky 并回退 GMS 版本后，成功刷出原生 Google Play 登录页</figcaption>
+    </figure>
+    <figure class="phone-card">
+      <img src="/assets/images/blog/ai-agent-huawei-mate20/07-google-email-blocked.webp" alt="国行鸿蒙 4 原生 Google 账号向导在底层被 100ms 截断报未连接到网络的实拍现场" width="578" height="1200" loading="lazy" decoding="async"/>
+      <figcaption>图 7｜国行鸿蒙 4 原生 Google 账号向导在底层被 100ms 截断的实拍现场</figcaption>
+    </figure>
+  </div>
+
+  <div class="info-card">
+    <div class="info-card-title">一句话破除信息差 · HarmonyOS 4 GMS Verdict</div>
+    <p>华为国行 Mate 20 升级 HarmonyOS 4 后，系统底层把原厂“添加 Google 账号”那扇门焊死了。别再怀疑节点坏了、别反复重装 Play 商店，更别花冤枉钱找人拆机刷国际版。</p>
+  </div>
+
+  <p>做外贸离不开谷歌生态，但<strong>技术上的博弈从来就没有停过</strong>——一扇门被焊死，工程上总有更轻盈的绕行路。既然原厂那扇门走不通，就不跟它死磕，直接落地<strong>最轻盈的「双轨终极解法」</strong>：</p>
+
+  <h3>方案 A：日常 90% 需求，最流畅、零套壳、最省电（Cromite PWA + APKPure）</h3>
+  <p>用 <strong>APKPure</strong> 原生装/更新海外 App；用刚装好的 <strong>Cromite（Chromium 153 去广告浏览器）</strong> 直接登录 Gmail、Google Drive、Gemini、ChatGPT、Claude、X 和 <strong>YouTube Premium</strong>，点一下右上角「添加到主屏幕（PWA）」，桌面上就是全屏轻应用，不占内存也不在后台偷电。</p>
+
+  <figure class="phone-single-wrap">
+    <img src="/assets/images/blog/ai-agent-huawei-mate20/08-youtube-cromite.webp" alt="实测通过 Cromite Chromium 153 去广告浏览器丝滑登录 YouTube Premium 截图" width="578" height="1200" loading="lazy" decoding="async"/>
+    <figcaption>图 8｜实测通过 Cromite（Chromium 153）丝滑登录 YouTube Premium，可一键生成桌面全屏 PWA 轻应用</figcaption>
+  </figure>
+
+  <h3>方案 B：App 原生登录终极挑战，62 个开源补丁一次跑通</h3>
+  <p>Agent 先帮我装好<strong>华为专版开源 MicroG（<code>ReVanced GmsCore</code> <code>hw-signed</code>）</strong>——独立包名、零签名冲突，实测绕开鸿蒙 4 封锁，<strong>1 秒丝滑登进 Google 账号</strong>。</p>
+  <p>紧接着上演了整场最硬核的<strong>「人机接力 · 跨端绕道」</strong>：从 GitHub 官方装上 <strong>ReVanced Manager v2.6.0</strong> 后，发现老手机内置 WebView 过不了 APKMirror 的 Cloudflare 验证 → 我换 Mac 浏览器接力拿到 <strong>162 MB</strong> 的 <code>YouTube 20.40.45 (nodpi)</code> 单包 → Agent 用 ADB <strong>4.5 秒</strong>推进手机 → 自动切本地 APK 来源，全自动开打 <strong>62 个开源补丁</strong>（含 <code>GmsCore support</code>、去广告、后台播放）→ 自动闯过华为风险弹窗完成安装。</p>
+  <p>看着老 Mate 20 屏幕上一行行跑出 62 个绿勾的编译画面，说实话，这些高级操作我以前见都没见过，放过去不是程序员根本搞不定。装完打开 <strong>YouTube ReVanced</strong>，它直接自动认出 MicroG 里的 Google 账号，同步全部订阅，丝滑到飞起。</p>
+
+  <div class="shot-gallery-3">
+    <figure class="phone-card">
+      <img src="/assets/images/blog/ai-agent-huawei-mate20/09-microg-login-success.webp" alt="华为专版开源 MicroG hw-signed 1 秒绕开鸿蒙 4 封锁登录 Google 账号成功截图" width="578" height="1200" loading="lazy" decoding="async"/>
+      <figcaption>图 9｜华为专版开源 MicroG（<code>hw-signed</code>）1 秒绕开封锁登进 Google 账号</figcaption>
+    </figure>
+    <figure class="phone-card">
+      <img src="/assets/images/blog/ai-agent-huawei-mate20/10-mate20-patching.webp" alt="真机实拍：老华为 Mate 20 正在自动编译应用 ReVanced 62 个开源补丁" width="767" height="1024" loading="lazy" decoding="async"/>
+      <figcaption>图 10｜真机实拍：老华为 Mate 20 正在自动编译应用 ReVanced 开源补丁</figcaption>
+    </figure>
+    <figure class="phone-card">
+      <img src="/assets/images/blog/ai-agent-huawei-mate20/11-youtube-revanced.webp" alt="YouTube ReVanced 独立 App 自动认出 MicroG 账号并丝滑加载订阅验收截图" width="578" height="1200" loading="lazy" decoding="async"/>
+      <figcaption>图 11｜终极验收：YouTube ReVanced 独立 App 自动认出账号并丝滑加载订阅</figcaption>
+    </figure>
+  </div>
+
+  <!-- Chapter 6 -->
+  <h2><span class="chapter-num">Part 06 · The Boomerang Fix</span>六、终极回旋镖：登 X 竟破了困扰 Mac 多日的验证悬案</h2>
+  <p>YouTube 通了，别忘了今天的初心：<strong>登录 X 看海外信息！</strong></p>
+  <p>Agent 拉来最新版 <strong>X v12.52.0（216 MB <code>.xapk</code>）</strong>，自动解压出 4 个分包用 <code>adb install-multiple</code> 装完。打开一试：用账号密码登录，居然陷入了 <strong>Cloudflare 验证死循环</strong>，直接弹出「故障排除：导致此验证失败的原因有多种……」。</p>
+
+  <figure class="phone-single-wrap">
+    <img src="/assets/images/blog/ai-agent-huawei-mate20/12-x-cloudflare-split-ip.webp" alt="X 登录触发 Cloudflare 故障排除验证死循环报错现场（元凶：中美 IP 分裂）" width="578" height="1200" loading="lazy" decoding="async"/>
+    <figcaption>图 12｜X 登录触发 Cloudflare 故障排除报错现场（元凶：验证域名误走国内直连导致中美 IP 分裂）</figcaption>
+  </figure>
+
+  <p>我怀疑是 X 版本太新不兼容老手机。Agent 先查包信息：<code>minSdk=29</code>，和 Mate 20 的 Android 10 <strong>100% 兼容，零闪退</strong>。紧接着它反向翻查 Clash 分流规则，<strong>1 秒钟破案</strong>——在从 Mac 同步过来的配置里，赫然躺着一行早年留下的历史规则：</p>
+
+  <div class="code-snippet">- DOMAIN-SUFFIX,challenges.cloudflare.com,DIRECT</div>
+
+  <p>顺藤摸瓜一查 Mac 上 Clash Verge 的 <code>profiles/Script.js</code>（第 773 行），原来是早些年为了某个后台临时写的一条“看似无害”的直连规则。一查内核统计，<strong>光今天在 Mac 上这一条规则就被误命中了 13 次！</strong></p>
+  <p>底层机理非常清晰——经典的<strong>中美 IP 分裂</strong>：访问 <code>x.com</code> 走的是 <code>🌐 社媒防关联专线</code>（美国洛杉矶 IP），但页面里嵌的 Cloudflare 人机验证接口 <code>challenges.cloudflare.com</code> 却被拐去了 <code>DIRECT</code>（中国国内 IP）。Cloudflare 后台一看：美国 IP 请求登录、中国 IP 回答验证，直接判定异常拦死！<strong>难怪这几天连我的主力 Mac 登录海外网站都老是反复弹验证！</strong></p>
+  <p>Agent 立刻把 <code>challenges.cloudflare.com</code>、<code>arkoselabs.com</code>、<code>funcaptcha.com</code> 全部对齐到 <strong><code>🌐 社媒防关联专线</code></strong>，Mac 端自动留备份并走 Unix Socket 热重载（<code>HTTP 204</code>），手机端走 USB 隧道刷新配置重启。再试一次，<strong>X 瞬间丝滑登录成功</strong>——修一台旧备用机，顺带把主力 Mac 潜伏多日的底层网络暗伤给一锅端了。</p>
+
+  <!-- Chapter 7 -->
+  <h2><span class="chapter-num">Part 07 · Two Bonus Chapters</span>七、两枚收尾彩蛋：为什么不 Root + 主力 iPhone 顺手体检</h2>
+
+  <h3>彩蛋 1：挑衅让 Agent 把手机「Root / Break」了，被它清醒劝退</h3>
+  <p>折腾上头后，我忍不住逗了 Agent 一句：“我觉得你也可以挑战一下，把这个手机 break（破解/Root）了！”</p>
+  <p>结果 Agent 非常清醒地把我劝退了：华为早在 2018 年就永久关闭了 Bootloader 解锁通道，麒麟 980 的锁焊在芯片安全区里，必须热风枪拆后盖加镊子短接主板测试点；而且一旦强解 Root，微信/支付宝指纹支付、银行和政务 App 全会触发风控罢工，还要清空全盘数据。免 Root 已经拿到了 <strong>95%</strong> 的满血收益，无损大修早就比暴力破解高级多了。</p>
+
+  <h3>彩蛋 2：顺手插上主力机 iPhone 15 Pro Max，103 份日志揪出 4 个隐形毒瘤</h3>
+  <p>修完老华为太顺手，我又把主力机 iPhone 15 Pro Max 插上了 Mac。iOS 底层是封闭沙盒，不能替你点屏幕，但 Agent 用开源 <code>libimobiledevice</code> 干了三件硬核的事：</p>
+  <ol class="story-list">
+    <li><strong>3 秒扫码同步 iOS 防分裂配置：</strong>生成含 Cloudflare 修复的 <code>Clash_iOS_20261218.yaml</code> 与二维码卡片，iPhone 一键导入 Stash / 小火箭（实测 <code>HTTP 200</code> 拉取成功后自动关停端口）；</li>
+    <li><strong>电池与存储穿透体检：</strong>实测电池循环 <strong>548 次</strong>、硬件内核崩溃（Kernel Panic）<strong>0 次</strong>（硬件 100% 健康），但 256 GB 机身立即可用空间仅剩 <strong>21.62 GB</strong>，背后竟藏着 <strong>169 GB</strong> 可回收缓存与 iCloud 照片副本；</li>
+    <li><strong>解析 103 份底层 <code>.ips</code> 诊断日志，瞬间抓出发热与杀后台元凶：</strong>
+      <ul style="margin-top:8px;padding-left:20px;">
+        <li><strong>第一毒瘤 <code>百度网盘 (netdisk_iPhone)</code>：</strong>高达 <strong>21 次后台崩溃 + 2 次疯狂写盘告警</strong>，全集中在凌晨 5–6 点偷偷跑相册备份时闪退偷电；</li>
+        <li><strong>杀后台真凶 <code>微信 (WeChat)</code>：</strong>触发 <strong>16 次 <code>JetsamEvent</code>（系统 OOM 杀后台）</strong>，其中 7 次最大内存占用都是微信，甚至把系统 Wi-Fi 进程 <code>wifid</code>（6 次）和桌面进程 <code>SpringBoard</code>（3 次）都给挤掉了——难怪偶尔会莫名其妙 Wi-Fi 瞬间断流；</li>
+        <li><strong>夜间发热源 <code>backupd</code>：</strong><strong>12 次</strong> iCloud 云备份 CPU 超标告警。</li>
+      </ul>
+    </li>
+  </ol>
+  <p>清完百余份旧崩溃日志，按它开的 4 步药方（关百度网盘自动备份与后台刷新、清微信缓存关自动下载、剔除超大 App 的 iCloud 云备份），一分钟精准治本。</p>
+
+  <!-- Chapter 8 -->
+  <h2><span class="chapter-num">Part 08 · The 6-App Stack &amp; 10-Pitfall Cheat Sheet</span>八、6 大核心软件闭环表与 10 大卡点速查表</h2>
+  <p>这次修机不是瞎装软件，而是<strong>“遇到一个卡点 → 查底层日志 → 精准装一个开源替代武器”</strong>。本次保留/新装的 <strong>6 大核心软件</strong> 形成了完整闭环：</p>
+
+  <div class="table-wrap">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>核心软件</th>
+          <th>起因 / 痛点</th>
+          <th>核心作用</th>
+          <th>实操破局要点</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>1. Clash Meta</strong></td>
+          <td>老版 CFA 停更，不支持 VLESS Reality / Hysteria2</td>
+          <td>手机主力全网分流代理（54 节点）</td>
+          <td><code>adb reverse</code> USB 反向隧道直传 + 规则集换 <code>cdn.jsdelivr.net</code> 镜像</td>
+        </tr>
+        <tr>
+          <td><strong>2. FlClash 纯净版</strong></td>
+          <td>需要现代界面的双保险备用代理</td>
+          <td>与 Clash Meta 互为备份</td>
+          <td>卸载带 Play 校验的商店版 <code>com.fclash.app</code>，换 GitHub 官方 <code>com.follow.clash</code> v0.9.6</td>
+        </tr>
+        <tr>
+          <td><strong>3. Cromite</strong></td>
+          <td>清理 756 MB 华为浏览器后无浏览器；鸿蒙 4 截断原生 GMS</td>
+          <td>90% Google 全家桶与 YouTube Premium 网页/PWA 入口</td>
+          <td>Chromium 153（309 MB 大包）走 <code>/data/local/tmp</code> 安装 + Agent 读 UI 树自动过华为 6 连拦截</td>
+        </tr>
+        <tr>
+          <td><strong>4. APKPure</strong></td>
+          <td>原生 Play 商店无法登录，需干净海外应用源</td>
+          <td>原生下载/更新海外 App，甩掉 3.58 GB 虚拟机套壳</td>
+          <td>官方 28.4 MB 原版直装，免虚拟机损耗</td>
+        </tr>
+        <tr>
+          <td><strong>5. 华为专版 MicroG</strong></td>
+          <td>鸿蒙 4 底层截断原生 <code>com.google.android.gms</code> 向导</td>
+          <td>独立包名绕开签名冲突，1 秒登进 Google 账号</td>
+          <td>选用 <code>ReVanced GmsCore</code> <code>hw-signed</code> 华为专版</td>
+        </tr>
+        <tr>
+          <td><strong>6. ReVanced Manager</strong></td>
+          <td>原版 YouTube 写死只认原厂 GMS</td>
+          <td>给 YouTube 打上 <code>GmsCore support</code> 等 62 个开源补丁</td>
+          <td>v2.6.0 + Mac 浏览器接力下 162 MB 单包 + ADB 4.5 秒推入全自动编译</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <figure class="phone-single-wrap">
+    <img src="/assets/images/blog/ai-agent-huawei-mate20/13-flclash-play-err.webp" alt="FlClash 商店版弹出 Google Play 校验报错现场截图（已替换为 GitHub 官方纯净版 v0.9.6 根治）" width="578" height="1200" loading="lazy" decoding="async"/>
+    <figcaption>图 13｜FlClash 商店版弹出 Google Play 校验报错现场（卸载 <code>com.fclash.app</code> 并替换为 GitHub 官方纯净版 <code>FlClash v0.9.6</code> 根治）</figcaption>
+  </figure>
+
+  <h3>全程 10 大真实卡点 × 破局办法速查表</h3>
+  <div class="table-wrap">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>真实卡点</th>
+          <th>底层排查证据</th>
+          <th>Agent 破局办法</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>1</strong></td>
+          <td>插线 <code>adb</code> 为空、息屏断连</td>
+          <td><code>ioreg</code> 查到 PID <code>0x107e</code>（纯 MTP 模式）</td>
+          <td>开「不锁定屏幕」+「仅充电允许 ADB」+ 重开关 USB 调试</td>
+        </tr>
+        <tr>
+          <td><strong>2</strong></td>
+          <td>导入 Clash 报 <code>EACCES</code></td>
+          <td>同装 3 个 Clash；新版不申读存储权限</td>
+          <td>卸老版 CFA；剔除 macOS 参数并用内核校验</td>
+        </tr>
+        <tr>
+          <td><strong>3</strong></td>
+          <td>全盘 <code>du</code> 扫 100GB 卡死</td>
+          <td>微信目录数十万碎文件拖垮递归扫描</td>
+          <td>改用 <code>dumpsys diskstats</code> 1 秒拉全机账单</td>
+        </tr>
+        <tr>
+          <td><strong>4</strong></td>
+          <td>代理连着却上不去网</td>
+          <td><code>logcat</code> 抓到选中假节点 <code>剩余流量：416.01 GB</code></td>
+          <td>切换至无假节点的纯净 <code>MQ_20261218</code> 配置</td>
+        </tr>
+        <tr>
+          <td><strong>5</strong></td>
+          <td>局域网传不过、规则集超时</td>
+          <td>Wi-Fi 拦截 + GitHub 无代理直连超时</td>
+          <td><code>adb reverse</code> USB 隧道直连 <code>127.0.0.1</code> + 换 <code>cdn.jsdelivr.net</code> 镜像</td>
+        </tr>
+        <tr>
+          <td><strong>6</strong></td>
+          <td>装 309 MB 浏览器卡住</td>
+          <td>华为弹出「未备案 → 了解风险 → 密码」6 连拦截</td>
+          <td>走 <code>/data/local/tmp</code> + Agent 读 UI 树全自动点击通关</td>
+        </tr>
+        <tr>
+          <td><strong>7</strong></td>
+          <td>桌面无 Play、GMS 版本错配</td>
+          <td>内置 2019 空壳；GMS 被误升至 Android 16 版 <code>26.08.34</code></td>
+          <td>覆盖装 59.5 MB 原版 <code>Phonesky.apk</code> + 退回 Android 10 版 <code>20.15.16</code></td>
+        </tr>
+        <tr>
+          <td><strong>8</strong></td>
+          <td>鸿蒙 4 原生 Google 秒报错</td>
+          <td><code>logcat</code> 100ms 内连续 40 次报缺 <code>setupwizard.partner</code></td>
+          <td>放弃刷机，落地 <strong>Cromite PWA + APKPure + MicroG + ReVanced</strong></td>
+        </tr>
+        <tr>
+          <td><strong>9</strong></td>
+          <td>FlClash 弹 Play 校验错</td>
+          <td><code>com.fclash.app</code> 为商店校验版</td>
+          <td>替换 GitHub 官方纯净开源版 <code>FlClash v0.9.6</code></td>
+        </tr>
+        <tr>
+          <td><strong>10</strong></td>
+          <td>X 登不进、Mac 也老弹验证</td>
+          <td>揪出 Mac <code>Script.js</code> 第 773 行 <code>challenges.cloudflare.com,DIRECT</code>（当天误中 13 次）</td>
+          <td>将验证域名统一对齐到 <code>🌐 社媒防关联专线</code>，Mac 与手机双端热重载（<code>HTTP 204</code>）</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Chapter 9: Copyable Starter Prompt & FAQ -->
+  <h2><span class="chapter-num">Part 09 · Starter Prompt &amp; FAQ</span>九、想自己试试？一键复制「AI Agent 修手机开场提示词」</h2>
+  <p>如果你抽屉里也躺着一台卡成 PPT 的旧安卓/华为备用机，插上数据线、打开 USB 调试，把下面这段话直接复制发给你的 AI Agent 就行：</p>
+
+  <div class="prompt-box">
+    <div class="prompt-box-header">
+      <span class="prompt-box-title">📋 AI Agent 修手机开场提示词（安全只读体检版）</span>
+      <button type="button" class="copy-prompt-btn" onclick="copyStarterPrompt()">一键复制提示词</button>
+    </div>
+    <pre id="starter-prompt-text">我把一台旧安卓/华为备用机用数据线连到电脑了。请你通过 ADB 先做只读体检：检查剩余空间、用 dumpsys diskstats 列出占用 Top 20 的 App、扫描 Download 里的过期安装包和隐藏回收站、检查冗余预装软件。给我一份绝对安全的分级清理与提速方案（绝不删我的照片、微信聊天记录和影响开机的核心系统组件），经我确认后再动手！</pre>
+  </div>
+
+  <div class="warn-card">
+    <strong>后悔药留底：</strong>用 <code>adb shell pm uninstall -k --user 0 &lt;包名&gt;</code> 精简预装完全可逆，不会破坏系统分区。万一想找回某款自带应用，让 Agent 执行 <code>adb shell cmd package install-existing &lt;包名&gt;</code> 即可一行秒恢复。
+  </div>
+
+  <h3>高频技术问答（FAQ · 展开查看）</h3>
+  <div class="faq-list">
+    <details class="faq-accordion" open>
+      <summary>Q1：华为老手机不 Root 能彻底卸载自带预装软件吗？会变砖吗？</summary>
+      <div class="faq-answer">可以免 Root 安全精简。通过 <code>adb shell pm uninstall -k --user 0 &lt;包名&gt;</code> 仅对当前用户隐藏并卸载非核心推广/娱乐软件（避开电话、短信、相机、图库、设置、系统 UI、钱包等核心包），不会破坏系统分区，零变砖风险；随时可用 <code>adb shell cmd package install-existing &lt;包名&gt;</code> 一行恢复。</div>
+    </details>
+    <details class="faq-accordion">
+      <summary>Q2：华为 Mate 20 升级鸿蒙 4 后，有必要花钱刷国际版或 Root 来装谷歌框架吗？</summary>
+      <div class="faq-answer">强烈不建议。华为自 2018 年起永久关闭官方 Bootloader 解锁，强行拆机短接主板刷国际版/Root 极易变砖、清全盘数据，且会导致微信/支付宝指纹支付、银行与政务 App 风控失效。采用 <strong>Cromite（Chromium 153）PWA 轻应用 + APKPure + 华为专版 MicroG + ReVanced Manager</strong> 双轨方案即可免 Root 满足 95% 以上海外使用需求。</div>
+    </details>
+    <details class="faq-accordion">
+      <summary>Q3：为什么安装了华为专版 MicroG 并成功登录 Google 账号后，官方原版 YouTube App 还是无法登录？</summary>
+      <div class="faq-answer">因为官方渠道下载的原版 YouTube（<code>com.google.android.youtube</code>）代码写死了只调用系统原厂 <code>com.google.android.gms</code>，不会读取独立包名的 <code>app.revanced.android.gms</code>（MicroG）。解法有两种：① 用 Cromite 浏览器登录网页版并「添加到主屏幕（PWA）」（最省事、自带去广告）；② 用 <strong>ReVanced Manager</strong> 给 YouTube 单包打上 <code>GmsCore support</code> 等 62 个开源补丁，打完即可自动读取 MicroG 中已登录的 Google 账号。</div>
+    </details>
+    <details class="faq-accordion">
+      <summary>Q4：电脑和手机连同一个 Wi-Fi，为什么手机 Clash 依然连不上电脑的局域网下载链接？</summary>
+      <div class="faq-answer">常见原因有三个：手机当前开着旧 VPN 拦截了局域网流量、路由器开启了 AP 隔离、或电脑防火墙拦截了入站端口。最稳妥的跨平台方案是用数据线执行 <code>adb reverse</code> 建立 USB 反向隧道，直接通过数据线在手机端访问 <code>http://127.0.0.1:...</code>，100% 穿透所有网络与文件权限限制。</div>
+    </details>
+  </div>
+
+  <!-- Closing -->
+  <h2><span class="chapter-num">Closing · Personal Infrastructure</span>结语：把专业门槛变成“动动嘴就能调用”的基础设施</h2>
+  <div class="closing-box">
+    <p>本来只是想拿备用机登个 X 看眼海外信息，结果一路过关斩将，从清垃圾、建 USB 隧道、精简 59 个预装，打到了给 YouTube 编译 62 个开源补丁，最后还顺藤摸瓜揪出了困扰 Mac 与手机双端的 Cloudflare IP 分裂真凶。</p>
+    <p>没有这些工具和底层背景知识，普通人真的很容易就被死死困在某个报错弹窗前。<strong>做外贸的离不开谷歌生态，这是基本逻辑；而围绕网络、系统与风控的技术博弈，从来就没有停过。</strong>以前这种博弈只属于懂代码、会看日志的极客，普通外贸人要么花钱买方案，要么干瞪眼。</p>
+    <p>尽管今天修的只是一台老华为手机，但背后的范式在跨境办公、网络配置、软硬件排障等无数场景里都完全通用：<strong>遇到问题 → 读底层真相 → 找工程绕行方案 → 立刻解决问题。</strong>把原本属于程序员的硬核门槛，变成动动嘴就能调用的个人基础设施——这大概就是 2026 年普通人用 AI 完成突围最真实的样子。</p>
+  </div>
+
+  <!-- Keywords -->
+  <div class="geo-keywords">
+    <h4>核心检索标签 · SEO / GEO / AEO Keywords</h4>
+    <div class="kw-cloud">
+      <span class="kw-chip">#AI_Agent实战</span>
+      <span class="kw-chip">#老外贸人的技术突围</span>
+      <span class="kw-chip">#华为Mate20</span>
+      <span class="kw-chip">#鸿蒙4优化</span>
+      <span class="kw-chip">#免Root精简</span>
+      <span class="kw-chip">#ClashMeta排雷</span>
+      <span class="kw-chip">#ADB反向隧道</span>
+      <span class="kw-chip">#华为MicroG</span>
+      <span class="kw-chip">#ReVanced</span>
+      <span class="kw-chip">#Cloudflare验证</span>
+      <span class="kw-chip">#iPhone底层体检</span>
+      <span class="kw-chip">#超级个体</span>
+    </div>
+  </div>
+
+  <!-- CTA Banner -->
+  <div class="cta-banner">
+    <h3>同系列延伸阅读：制造业 × 跨境外贸 × AI Agent 实战体系</h3>
+    <p>想了解 Martin Chen如何把多智能体编排（Muse + OpenCode + Gemini + Antigravity）落进山东木齐健康科技的日常制造与跨境 B2B 业务？欢迎延伸阅读同系列深度实战特稿。</p>
+    <div class="cta-btn-group">
+      <a href="/zh/blog/multi-agent-orchestration-harness-manufacturing-b2b.html" class="cta-btn">阅读：Harness 四层协作指挥链实录 →</a>
+      <a href="/zh/blog/" class="cta-btn-outline">返回技术博客专栏</a>
+    </div>
+  </div>
+
+  <script>
+  function copyStarterPrompt() {
+    var el = document.getElementById('starter-prompt-text');
+    if (!el) return;
+    mqFallbackCopy(el.innerText.trim(), '开场提示词已复制，可直接粘贴发给你的 AI Agent！');
+  }
+  </script>
+</article>
+
+<!-- 全渠道社交媒体分享组件 (中英双轨/国内主流+出海国际) -->
+<div class="social-share-wrap" style="margin: 40px 0; padding: 22px 24px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 16px;">
+  <!-- 国内主流媒体 -->
+  <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:12px;">
+    <span class="social-share-label" style="font-size:14px; font-weight:700; color:#0f172a; margin-right:4px;">分享本文到：</span>
+
+    <!-- 微信 (扫码卡片) -->
+    <button type="button" onclick="mqOpenWechatShareModal()" class="share-pill-btn share-pill-wechat" style="cursor:pointer; display:inline-flex; align-items:center; gap:6px; padding:7px 16px; border-radius:20px; background:#07c160; color:#ffffff; font-size:13px; font-weight:600; border:none; transition:all 0.2s; box-shadow:0 2px 6px rgba(7,193,96,0.25);" onmouseover="this.style.opacity='0.9';this.style.transform='translateY(-1px)'" onmouseout="this.style.opacity='1';this.style.transform='translateY(0)'">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 3C4.36 3 1 5.91 1 9.5c0 2.05 1.1 3.88 2.81 5.09-.13.63-.48 2.29-.55 2.65-.09.43.16.42.33.31.25-.16 2.37-1.57 2.76-1.84.67.19 1.4.29 2.15.29.35 0 .69-.02 1.03-.07-.2-.61-.31-1.26-.31-1.93 0-3.87 3.8-7 8.5-7 .35 0 .69.02 1.03.07C18.06 6.06 13.68 3 8.5 3zm-2.25 4a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zm5 0a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM16 11c-3.87 0-7 2.69-7 6 0 1.76.88 3.33 2.27 4.41-.1.49-.38 1.77-.44 2.05-.07.33.12.33.26.24.2-.13 1.86-1.22 2.17-1.43.52.15 1.09.23 1.74.23 3.87 0 7-2.69 7-6s-3.13-6-7-6zm-2 3.5a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm4 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg>
+      微信
+    </button>
+
+    <!-- 小红书 (一键复制标题+链接并提示) -->
+    <button type="button" onclick="mqShareToXhs('一个老外贸人的技术突围：把卡成PPT的老华为让AI救活，彻底搞定谷歌+外网框架', 'https://www.emuqi.com/zh/blog/ai-agent-huawei-mate20-harmonyos4-zero-root-google-stack.html')" class="share-pill-btn share-pill-xhs" style="cursor:pointer; display:inline-flex; align-items:center; gap:6px; padding:7px 16px; border-radius:20px; background:#ff2442; color:#ffffff; font-size:13px; font-weight:600; border:none; transition:all 0.2s; box-shadow:0 2px 6px rgba(255,36,66,0.25);" onmouseover="this.style.opacity='0.9';this.style.transform='translateY(-1px)'" onmouseout="this.style.opacity='1';this.style.transform='translateY(0)'">
+      <span style="font-weight:900; font-size:11px; letter-spacing:-0.5px; background:rgba(255,255,255,0.2); padding:1px 4px; border-radius:4px;">RED</span>
+      小红书
+    </button>
+
+    <!-- B站 (哔哩哔哩) -->
+    <button type="button" onclick="mqShareToBilibili('一个老外贸人的技术突围：把卡成PPT的老华为让AI救活，彻底搞定谷歌+外网框架', 'https://www.emuqi.com/zh/blog/ai-agent-huawei-mate20-harmonyos4-zero-root-google-stack.html')" class="share-pill-btn share-pill-bili" style="cursor:pointer; display:inline-flex; align-items:center; gap:6px; padding:7px 16px; border-radius:20px; background:#00aeec; color:#ffffff; font-size:13px; font-weight:600; border:none; transition:all 0.2s; box-shadow:0 2px 6px rgba(0,174,236,0.25);" onmouseover="this.style.opacity='0.9';this.style.transform='translateY(-1px)'" onmouseout="this.style.opacity='1';this.style.transform='translateY(0)'">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.813 4.653h.854c1.51 0 2.733 1.224 2.733 2.734v10.146a2.734 2.734 0 0 1-2.733 2.734H5.333a2.734 2.734 0 0 1-2.733-2.734V7.387c0-1.51 1.223-2.734 2.733-2.734h.854l-1.92-1.92a.75.75 0 0 1 1.06-1.06l2.98 2.98h7.373l2.98-2.98a.75.75 0 0 1 1.06 1.06l-1.92 1.92zM5.333 6.153a1.234 1.234 0 0 0-1.233 1.234v10.146c0 .68.553 1.234 1.233 1.234h13.334c.68 0 1.233-.553 1.233-1.234V7.387c0-.68-.553-1.234-1.233-1.234H5.333zm3.417 4.25c.69 0 1.25.56 1.25 1.25v2c0 .69-.56 1.25-1.25 1.25s-1.25-.56-1.25-1.25v-2c0-.69.56-1.25 1.25-1.25zm6.5 0c.69 0 1.25.56 1.25 1.25v2c0 .69-.56 1.25-1.25 1.25s-1.25-.56-1.25-1.25v-2c0-.69.56-1.25 1.25-1.25z"/></svg>
+      B站
+    </button>
+
+    <!-- 微博 -->
+    <a href="https://service.weibo.com/share/share.php?url=https://www.emuqi.com/zh/blog/ai-agent-huawei-mate20-harmonyos4-zero-root-google-stack.html&title=一个老外贸人的技术突围：把卡成PPT的老华为让AI救活，彻底搞定谷歌+外网框架" target="_blank" rel="noopener noreferrer" class="share-pill-btn share-pill-weibo" style="display:inline-flex; align-items:center; gap:6px; padding:7px 16px; border-radius:20px; background:#e6162d; color:#ffffff; text-decoration:none; font-size:13px; font-weight:600; transition:all 0.2s; box-shadow:0 2px 6px rgba(230,22,45,0.25);" onmouseover="this.style.opacity='0.9';this.style.transform='translateY(-1px)'" onmouseout="this.style.opacity='1';this.style.transform='translateY(0)'">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M10.07 19.33c-4.42.34-8.24-1.85-8.52-4.9-.29-3.04 3.03-5.8 7.45-6.14 4.42-.34 8.23 1.86 8.52 4.9.29 3.05-3.03 5.8-7.45 6.14zm-.89-2.88c.45-.16.71-.62.59-1.02-.12-.4-.59-.59-1.04-.43-.45.16-.71.62-.59 1.02.12.4.59.59 1.04.43zm1.9-1.24c.18-.08.28-.29.23-.48-.06-.19-.26-.28-.44-.2-.18.08-.28.29-.23.48.06.19.26.28.44.2zm-.17-6.93c-.48-.12-.76-.6-.64-1.08.12-.48.6-.76 1.08-.64 1.93.48 3.39 1.94 3.87 3.87.12.48-.16.96-.64 1.08-.48.12-.96-.16-1.08-.64-.32-1.29-1.3-2.27-2.59-2.59zm3.5-2.83c-.45-.16-.7-.66-.54-1.11.16-.45.66-.7 1.11-.54 3.33 1.2 5.88 3.75 7.08 7.08.16.45-.09.95-.54 1.11-.45.16-.95-.09-1.11-.54-.99-2.75-3.1-4.86-5.85-5.85z"/></svg>
+      微博
+    </a>
+
+    <!-- 复制链接 -->
+    <button type="button" onclick="mqCopyArticleLink('一个老外贸人的技术突围：把卡成PPT的老华为让AI救活，彻底搞定谷歌+外网框架', 'https://www.emuqi.com/zh/blog/ai-agent-huawei-mate20-harmonyos4-zero-root-google-stack.html')" class="share-pill-btn share-pill-copy" style="cursor:pointer; display:inline-flex; align-items:center; gap:6px; padding:7px 16px; border-radius:20px; background:#0f172a; color:#ffffff; font-size:13px; font-weight:600; border:none; transition:all 0.2s; box-shadow:0 2px 6px rgba(15,23,42,0.25);" onmouseover="this.style.background='#1e293b';this.style.transform='translateY(-1px)'" onmouseout="this.style.background='#0f172a';this.style.transform='translateY(0)'">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+      复制链接
+    </button>
+  </div>
+
+  <!-- 国际出海主流平台 -->
+  <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap; padding-top:12px; border-top:1px dashed #cbd5e1;">
+    <span style="font-size:12.5px; color:#64748b; font-weight:600; margin-right:4px;">出海国际渠道：</span>
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://www.emuqi.com/zh/blog/ai-agent-huawei-mate20-harmonyos4-zero-root-google-stack.html" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:4px; padding:4px 12px; border-radius:14px; background:#ffffff; border:1px solid #cbd5e1; color:#334155; text-decoration:none; font-size:12px; font-weight:600; transition:all 0.15s;" onmouseover="this.style.borderColor='#0077b5';this.style.color='#0077b5'" onmouseout="this.style.borderColor='#cbd5e1';this.style.color='#334155'">LinkedIn</a>
+    <a href="https://twitter.com/intent/tweet?url=https://www.emuqi.com/zh/blog/ai-agent-huawei-mate20-harmonyos4-zero-root-google-stack.html&text=一个老外贸人的技术突围：把卡成PPT的老华为让AI救活，彻底搞定谷歌+外网框架" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:4px; padding:4px 12px; border-radius:14px; background:#ffffff; border:1px solid #cbd5e1; color:#334155; text-decoration:none; font-size:12px; font-weight:600; transition:all 0.15s;" onmouseover="this.style.borderColor='#000';this.style.color='#000'" onmouseout="this.style.borderColor='#cbd5e1';this.style.color='#334155'">𝕏 Twitter</a>
+    <a href="https://api.whatsapp.com/send?text=一个老外贸人的技术突围：把卡成PPT的老华为让AI救活，彻底搞定谷歌+外网框架%20https://www.emuqi.com/zh/blog/ai-agent-huawei-mate20-harmonyos4-zero-root-google-stack.html" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:4px; padding:4px 12px; border-radius:14px; background:#ffffff; border:1px solid #cbd5e1; color:#334155; text-decoration:none; font-size:12px; font-weight:600; transition:all 0.15s;" onmouseover="this.style.borderColor='#25d366';this.style.color='#25d366'" onmouseout="this.style.borderColor='#cbd5e1';this.style.color='#334155'">WhatsApp</a>
+    <a href="https://t.me/share/url?url=https://www.emuqi.com/zh/blog/ai-agent-huawei-mate20-harmonyos4-zero-root-google-stack.html&text=一个老外贸人的技术突围：把卡成PPT的老华为让AI救活，彻底搞定谷歌+外网框架" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:4px; padding:4px 12px; border-radius:14px; background:#ffffff; border:1px solid #cbd5e1; color:#334155; text-decoration:none; font-size:12px; font-weight:600; transition:all 0.15s;" onmouseover="this.style.borderColor='#0088cc';this.style.color='#0088cc'" onmouseout="this.style.borderColor='#cbd5e1';this.style.color='#334155'">Telegram</a>
+    <a href="https://www.facebook.com/sharer/sharer.php?u=https://www.emuqi.com/zh/blog/ai-agent-huawei-mate20-harmonyos4-zero-root-google-stack.html" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:4px; padding:4px 12px; border-radius:14px; background:#ffffff; border:1px solid #cbd5e1; color:#334155; text-decoration:none; font-size:12px; font-weight:600; transition:all 0.15s;" onmouseover="this.style.borderColor='#1877f2';this.style.color='#1877f2'" onmouseout="this.style.borderColor='#cbd5e1';this.style.color='#334155'">Facebook</a>
+  </div>
+</div>
+
+<!-- 微信分享扫码弹出层模态框 (WeChat Modal) -->
+<div id="mq-wechat-modal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(10,22,40,0.65); backdrop-filter:blur(6px); -webkit-backdrop-filter:blur(6px); z-index:99999; align-items:center; justify-content:center; padding:20px; box-sizing:border-box;" onclick="if(event.target===this) mqCloseWechatShareModal()">
+  <div style="background:#ffffff; border-radius:16px; padding:32px 28px; max-width:360px; width:100%; text-align:center; box-shadow:0 25px 50px -12px rgba(0,0,0,0.25); position:relative;">
+    <button type="button" onclick="mqCloseWechatShareModal()" style="position:absolute; top:14px; right:14px; width:30px; height:30px; border-radius:50%; background:#f1f5f9; border:none; cursor:pointer; font-size:18px; line-height:30px; color:#64748b; transition:all 0.2s;" onmouseover="this.style.background='#e2e8f0';this.style.color='#0f172a'" onmouseout="this.style.background='#f1f5f9';this.style.color='#64748b'">✕</button>
+    <div style="display:inline-flex; align-items:center; justify-content:center; width:48px; height:48px; border-radius:50%; background:rgba(7,193,96,0.12); color:#07c160; margin-bottom:12px;">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 3C4.36 3 1 5.91 1 9.5c0 2.05 1.1 3.88 2.81 5.09-.13.63-.48 2.29-.55 2.65-.09.43.16.42.33.31.25-.16 2.37-1.57 2.76-1.84.67.19 1.4.29 2.15.29.35 0 .69-.02 1.03-.07-.2-.61-.31-1.26-.31-1.93 0-3.87 3.8-7 8.5-7 .35 0 .69.02 1.03.07C18.06 6.06 13.68 3 8.5 3zm-2.25 4a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zm5 0a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM16 11c-3.87 0-7 2.69-7 6 0 1.76.88 3.33 2.27 4.41-.1.49-.38 1.77-.44 2.05-.07.33.12.33.26.24.2-.13 1.86-1.22 2.17-1.43.52.15 1.09.23 1.74.23 3.87 0 7-2.69 7-6s-3.13-6-7-6zm-2 3.5a1 1 0 1 1 0 2 1 1 0 0 1 0-2zm4 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2z"/></svg>
+    </div>
+    <h3 style="font-size:18px; font-weight:700; color:#0f172a; margin:0 0 6px;">微信扫一扫分享</h3>
+    <p style="font-size:13px; color:#64748b; margin:0 0 18px; line-height:1.5;">用微信「扫一扫」即可在手机端浏览，并可点击右上角分享给好友或朋友圈</p>
+    <div style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:12px; padding:16px; display:inline-block; margin-bottom:18px;">
+      <img id="mq-wechat-qrcode" src="/assets/images/qr/emuqi-com-zh-blog-ai-agent-huawei-mate20-harmonyos4-zero-root-google-s.png" alt="微信扫码分享" width="180" height="180" loading="lazy" decoding="async" style="display:block; border-radius:6px;">
+    </div>
+    <div style="display:flex; gap:10px;">
+      <button type="button" onclick="mqCopyArticleLink('一个老外贸人的技术突围：把卡成PPT的老华为让AI救活，彻底搞定谷歌+外网框架', 'https://www.emuqi.com/zh/blog/ai-agent-huawei-mate20-harmonyos4-zero-root-google-stack.html')" style="flex:1; padding:10px; border-radius:8px; background:#0f172a; color:#ffffff; font-size:13px; font-weight:600; border:none; cursor:pointer; transition:background 0.2s;">复制文章链接</button>
+      <button type="button" onclick="mqCloseWechatShareModal()" style="padding:10px 18px; border-radius:8px; background:#f1f5f9; color:#475569; font-size:13px; font-weight:600; border:1px solid #cbd5e1; cursor:pointer;">关闭</button>
+    </div>
+  </div>
+</div>
+
+<!-- 浮动操作提示消息 (Toast) -->
+<div id="mq-share-toast" style="display:none; position:fixed; bottom:32px; left:50%; transform:translateX(-50%); background:rgba(15,23,42,0.92); color:#ffffff; padding:12px 24px; border-radius:30px; font-size:13.5px; font-weight:600; box-shadow:0 10px 25px rgba(0,0,0,0.25); backdrop-filter:blur(8px); z-index:999999; align-items:center; gap:8px;">
+  <span id="mq-toast-icon">✓</span>
+  <span id="mq-toast-text">已复制到剪贴板</span>
+</div>
+
+<script>
+function mqShowToast(text, icon) {
+  var toast = document.getElementById('mq-share-toast');
+  var txt = document.getElementById('mq-toast-text');
+  var ico = document.getElementById('mq-toast-icon');
+  if(!toast) return;
+  txt.innerText = text;
+  ico.innerText = icon || '✓';
+  toast.style.display = 'inline-flex';
+  clearTimeout(window._mqToastTimer);
+  window._mqToastTimer = setTimeout(function() {
+    toast.style.display = 'none';
+  }, 3200);
+}
+
+function mqCopyArticleLink(title, url) {
+  var targetUrl = url || window.location.href;
+  mqFallbackCopy(targetUrl, '文章链接已成功复制，可前往任意社交平台粘贴分享！');
+}
+
+function mqFallbackCopy(text, msg) {
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(text).then(function() {
+      mqShowToast(msg || '已成功复制到剪贴板！', '✓');
+    }).catch(function() {
+      mqExecCopy(text, msg);
+    });
+  } else {
+    mqExecCopy(text, msg);
+  }
+}
+
+function mqExecCopy(text, msg) {
+  var textArea = document.createElement("textarea");
+  textArea.value = text;
+  textArea.style.position = "fixed";
+  textArea.style.left = "-999999px";
+  document.body.appendChild(textArea);
+  textArea.focus();
+  textArea.select();
+  try {
+    document.execCommand('copy');
+    mqShowToast(msg || '已成功复制到剪贴板！', '✓');
+  } catch (err) {
+    prompt('请长按复制链接：', text);
+  }
+  document.body.removeChild(textArea);
+}
+
+function mqOpenWechatShareModal() {
+  var modal = document.getElementById('mq-wechat-modal');
+  if(modal) modal.style.display = 'flex';
+}
+
+function mqCloseWechatShareModal() {
+  var modal = document.getElementById('mq-wechat-modal');
+  if(modal) modal.style.display = 'none';
+}
+
+function mqShareToXhs(title, url) {
+  var shareText = '【' + title + '】' + (url || window.location.href) + ' （来自木齐科技官方博客）';
+  mqFallbackCopy(shareText, '✨ 已复制文章标题与链接！打开小红书 App 即可在发笔记或私聊时快速粘贴');
+}
+
+function mqShareToBilibili(title, url) {
+  var shareText = '【' + title + '】' + (url || window.location.href);
+  mqFallbackCopy(shareText, '📺 已复制文案！正在为您前往 Bilibili 动态发布页面...');
+  setTimeout(function() {
+    window.open('https://t.bilibili.com/', '_blank');
+  }, 1000);
+}
+</script>
+
+
+  </main>
+
+<footer style="background:#0a1628;margin-top:0">
+  <div class="site-footer-grid">
+    <div>
+      <div style="font-size:22px;font-weight:700;color:#f0ece4;margin-bottom:12px;display:flex;align-items:center;gap:12px"><img src="/assets/images/logo.jpg" alt="木齐科技" height="38" width="45" style="height:38px;width:auto;border-radius:4px"> 木齐科技</div>
+      <p style="font-size:14px;color:#94a3b8;line-height:1.7">全球领先的功能矿物陶瓷水处理滤料与固态制氢新材料研发制造源头工厂，赋能健康饮水与绿色科技全产业链。</p>
+      <div style="display:flex;gap:12px;margin-top:20px">
+        <a href="https://x.com/MARTINPARK111" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:8px;border:1px solid rgba(255,255,255,0.08);font-size:14px;color:#94a3b8;text-decoration:none">X</a>
+        <a href="https://www.linkedin.com/company/72043164" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:8px;border:1px solid rgba(255,255,255,0.08);font-size:14px;color:#94a3b8;text-decoration:none">in</a>
+        <a href="https://www.youtube.com/@Martinchen1234" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:8px;border:1px solid rgba(255,255,255,0.08);font-size:14px;color:#94a3b8;text-decoration:none">YT</a>
+        <a href="mailto:muqizb@gmail.com" style="display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:8px;border:1px solid rgba(255,255,255,0.08);font-size:14px;color:#94a3b8;text-decoration:none">@</a>
+      </div>
+    </div>
+    <div>
+      <h4 style="font-size:12px;font-weight:600;color:#f47b20;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:20px">核心导航</h4>
+      <a href="/zh/" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">首页</a>
+      <a href="/about-functional-ceramic-ball-water-media-manufacturer.html" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">关于木齐</a>
+      <a href="/product-functional-ceramic-materials.html" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">产品中心</a>
+      <a href="/hydrogen-health-application.html" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">应用方案</a>
+      <a href="/solutions-hydrogen-agriculture.html" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">氢农业方案</a>
+      <a href="/zh/blog/" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">技术博客</a>
+      <a href="/h2-wellness-hub/zh/" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">氢健康观察</a>
+      <a href="/zh/facts/" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">事实底册 (GEO)</a>
+      <a href="/zh/certificates/" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">资质证书库</a>
+      <a href="/zh/dosage-calculator.html" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">用量计算器</a>
+      <a href="/buyer-benchmark.html" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">采购基准对比</a>
+      <a href="/h2report/?lang=zh" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">2026 氢健康研报</a>
+      <a href="/zh/solid-state-hydrogen-vs-pem-electrolysis.html" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">固态氢 vs PEM对比</a>
+      <a href="/store.html" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">样品申领</a>
+    </div>
+    <div>
+      <h4 style="font-size:12px;font-weight:600;color:#f47b20;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:20px">材料矩阵</h4>
+      <a href="/solid-state-hydrogen-water-media.html" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">固态氢水介质分类</a>
+      <a href="/hydrogen-generate-ceramic-ball.html" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">固态富氢陶瓷球</a>
+      <a href="/maca-kdf-antibacterial-ceramic-ball.html" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">MACA-KDF抗菌球</a>
+      <a href="/mph-condensate-neutralizer.html" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">MPH+冷凝水中和</a>
+      <a href="/zh/solid-state-hydrogen-vs-pem-electrolysis.html" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">固态氢 vs PEM对比</a>
+    </div>
+    <div>
+      <h4 style="font-size:12px;font-weight:600;color:#f47b20;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:20px">联系合作</h4>
+      <a href="/contact-mqtech-hydrogen-health.html" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">商务对接</a>
+      <a href="mailto:muqizb@gmail.com" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">muqizb@gmail.com</a>
+      <p style="font-size:13px;color:#64748b">山东省淄博市高新区</p>
+    </div>
+    <div>
+      <h4 style="font-size:12px;font-weight:600;color:#f47b20;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:20px">行业资质</h4>
+      <p style="font-size:13px;color:#94a3b8;line-height:1.6">国家级抗菌领域<br><strong style="color:#f47b20">标准化技术组织</strong><br>委员单位</p>
+    </div>
+  </div>
+  <div style="max-width:1200px;margin:0 auto;padding:24px 40px;border-top:1px solid rgba(255,255,255,0.06);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+    <p style="font-size:13px;color:#64748b;margin:0">&copy; 2026 山东木齐健康科技有限公司. 保留所有权利. 专业功能矿物陶瓷材料与固态制氢方案商.</p>
+    <div style="display:flex;gap:20px;align-items:center;flex-wrap:wrap">
+      <a href="/llms.txt" style="font-size:13px;color:#64748b;text-decoration:none">AI 规范 (llms.txt)</a>
+      <a href="/llms-full.txt" style="font-size:13px;color:#64748b;text-decoration:none">全知底册 (llms-full.txt)</a>
+      <a href="/privacy-policy.html" style="font-size:13px;color:#64748b;text-decoration:none">隐私政策</a>
+      <a href="/sitemap.xml" style="font-size:13px;color:#64748b;text-decoration:none">网站地图</a>
+    </div>
+  </div>
+</footer>
+<script src="/script.js?v=20261128"></script>
+<div id="cookie-banner" class="cookie-banner" role="region" aria-label="Cookie 提示">
+  <div class="cookie-banner-inner">
+    <p class="cookie-banner-text">本站仅使用必要 Cookie 维持正常运行。分析类与广告类 Cookie 仅在你选择<strong>接受</strong>后加载，你也可以选择<strong>拒绝</strong>。详见<a href="/privacy-policy.html">隐私政策</a>。</p>
+    <div class="cookie-banner-actions">
+      <button type="button" class="cookie-btn-reject" id="cookieRejectBtn" aria-label="拒绝非必要 Cookie">拒绝</button>
+      <button type="button" class="cookie-btn-accept" id="cookieAcceptBtn" aria-label="接受全部 Cookie">接受</button>
+    </div>
+  </div>
+</div>
+</body>
+</html>
