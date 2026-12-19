@@ -68,6 +68,41 @@
  ]
 }
 </script>
+
+<!-- zh-hub-faq-jsonld-start -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "为什么不能用 ORP 测试笔的负电位数值直接代表溶氢浓度？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ORP（氧化还原电位）反映的是水体中所有氧化剂与还原剂的综合电化学平衡，受水体 pH 值、溶解氧、余氯及矿物质离子影响极大。高碱性水即使不含氢气也可能显示明显负电位，因此 ORP 只能作为辅助参考，不能替代专门的溶氢定量检测。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "常温常压下，富氢水真的能达到 3.0 ppm 以上吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "在标准大气压（1 atm）和 20–25°C 纯水中，氢气的平衡溶解度上限约为 1.5–1.6 mg/L（ppm）。要实现更高浓度，通常需要密闭耐压容器加压溶解或微纳米气泡瞬时过饱和技术，且一旦开盖泄压，过饱和部分会迅速逸出。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "亚甲蓝胶体铂滴定试剂适合在什么场景下使用？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "亚甲蓝滴定法便携、直观，适合 B2B 展会现场演示、渠道培训或终端用户日常快速定性确认设备是否仍在产氢。但在研发定型、进料质检或争议仲裁时，仍须以气相色谱法或经校准的专用溶氢仪为准。"
+      }
+    }
+  ]
+}
+</script>
+<!-- zh-hub-faq-jsonld-end -->
 </head>
 <body class="hub-page">
 <a class="skip-link" href="#main-content">跳至主要内容</a>
@@ -139,7 +174,70 @@
         </div>
       </div>
     </section>
-  </main>
+
+<!-- zh-hub-depth-upgrade-start -->
+<section class="hub-depth-brief" style="padding: 36px 0 48px; background: #ffffff; border-top: 1px solid #e2e8f0;">
+  <div class="hub-wrap">
+    <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-left: 4px solid #1d4ed8; border-radius: 10px; padding: 22px 24px; margin-bottom: 28px;">
+      <span style="display: inline-block; font-size: 12px; font-weight: 700; color: #1d4ed8; letter-spacing: 0.04em; margin-bottom: 8px;">计量方法与标签校准</span>
+      <h2 style="font-size: 20px; font-weight: 700; color: #0f172a; margin: 0 0 12px; line-height: 1.4;">核心技术与证据边界速览：溶氢检测方法误差与标签规范</h2>
+      <p style="font-size: 15px; color: #334155; line-height: 1.75; margin: 0;">氢健康产品最容易引发争议的环节在于“测不准”与“标不清”。目前市面上常见三类溶氢检测手段，精度与适用场景差异极大：第一类是气相色谱法（GC，常配合顶空进样），属于实验室仲裁级金标准，直接定量氢气分子，不受水中矿物质、pH值或氧化还原物质干扰，但设备昂贵、操作周期长；第二类是电化学或膜式溶氢传感器，响应快、适合产线抽检与研发动态监测，但必须按周期用标准气体与零点水校准，且易受温度漂移与高离子浓度影响；第三类是亚甲蓝胶体铂滴定试剂与手持式 ORP（氧化还原电位）笔，滴定法适合现场半定量演示但易受操作滴速与试剂氧化影响，而 ORP 电极本质测量的是综合电位，受 pH 与溶解氧干扰极大，绝不能直接换算成准确的溶氢浓度。规范的产品标签应注明检测方法、测试水温、水样基质（纯水或市政自来水）以及取样时间点。</p>
+    </div>
+    <div style="margin-bottom: 32px;">
+      <h3 style="font-size: 18px; font-weight: 700; color: #0f172a; margin: 0 0 14px;">溶氢测试方法与标签合规 B2B 核查表</h3>
+      <div style="overflow-x: auto; border: 1px solid #e2e8f0; border-radius: 10px;">
+        <table style="width: 100%; border-collapse: collapse; font-size: 14px; background: #ffffff;">
+          <thead>
+            <tr style="background: #0f172a; color: #ffffff;">
+              <th scope="col" style="padding: 12px 14px; text-align: left; font-weight: 600;">评估维度</th>
+              <th scope="col" style="padding: 12px 14px; text-align: left; font-weight: 600;">核心技术标准与边界要点</th>
+              <th scope="col" style="padding: 12px 14px; text-align: left; font-weight: 600;">B2B 选品与研发实操核查</th>
+            </tr>
+          </thead>
+          <tbody>
+              <tr>
+                <th scope="row" style="padding: 12px 14px; text-align: left; font-weight: 600; color: #0f172a; background: #f8fafc; border-bottom: 1px solid #e2e8f0; width: 18%;">技术指标</th>
+                <td style="padding: 12px 14px; color: #334155; border-bottom: 1px solid #e2e8f0; line-height: 1.6;">明确区分 mg/L（ppm）与 ppb 换算关系（1.0 mg/L = 1000 ppb），常温常压下纯水饱和溶氢理论上限约 1.6 mg/L，超饱和数值须说明加压工艺。</td>
+                <td style="padding: 12px 14px; color: #475569; border-bottom: 1px solid #e2e8f0; line-height: 1.6; width: 34%;">警惕无加压结构却宣称常温常压达 3000–5000 ppb 的异常标称值。</td>
+              </tr>
+              <tr>
+                <th scope="row" style="padding: 12px 14px; text-align: left; font-weight: 600; color: #0f172a; background: #f8fafc; border-bottom: 1px solid #e2e8f0; width: 18%;">包装与载体稳定性</th>
+                <td style="padding: 12px 14px; color: #334155; border-bottom: 1px solid #e2e8f0; line-height: 1.6;">测试取样须记录容器材质与顶空体积；开口静置时氢气会以指数级逃逸，因此必须同步测试 0 分钟、15 分钟与 30 分钟留存曲线。</td>
+                <td style="padding: 12px 14px; color: #475569; border-bottom: 1px solid #e2e8f0; line-height: 1.6; width: 34%;">评估固态缓释材料时，应区分“瞬时峰值”与“持续平稳释氢区间”。</td>
+              </tr>
+              <tr>
+                <th scope="row" style="padding: 12px 14px; text-align: left; font-weight: 600; color: #0f172a; background: #f8fafc; border-bottom: 1px solid #e2e8f0; width: 18%;">第三方核验方法</th>
+                <td style="padding: 12px 14px; color: #334155; border-bottom: 1px solid #e2e8f0; line-height: 1.6;">出厂型式检验优先采用顶空气相色谱法（HS-GC）或经计量院溯源的电化学溶氢仪，严禁仅凭 ORP 负电位推算溶氢毫克数。</td>
+                <td style="padding: 12px 14px; color: #475569; border-bottom: 1px solid #e2e8f0; line-height: 1.6; width: 34%;">查验检测报告中的测试水温、水质电导率与仪器检定有效期。</td>
+              </tr>
+              <tr>
+                <th scope="row" style="padding: 12px 14px; text-align: left; font-weight: 600; color: #0f172a; background: #f8fafc; border-bottom: 1px solid #e2e8f0; width: 18%;">合规宣称红线</th>
+                <td style="padding: 12px 14px; color: #334155; border-bottom: 1px solid #e2e8f0; line-height: 1.6;">产品包装与详情页标注浓度数值时必须附带“实验室特定条件测得，实际受水温、水质与开盖时间影响”的清晰限定说明。</td>
+                <td style="padding: 12px 14px; color: #475569; border-bottom: 1px solid #e2e8f0; line-height: 1.6; width: 34%;">禁止将滴定变色演示夸大为临床指标，禁止虚标超出物理极限的浓度。</td>
+              </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div>
+      <h3 style="font-size: 18px; font-weight: 700; color: #0f172a; margin: 0 0 14px;">专题高频实务问答（FAQ）</h3>
+          <details style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 18px; margin-bottom: 12px;">
+            <summary style="font-size: 15px; font-weight: 600; color: #0f172a; cursor: pointer; line-height: 1.5;">为什么不能用 ORP 测试笔的负电位数值直接代表溶氢浓度？</summary>
+            <p style="font-size: 14px; color: #475569; line-height: 1.7; margin: 10px 0 0;">ORP（氧化还原电位）反映的是水体中所有氧化剂与还原剂的综合电化学平衡，受水体 pH 值、溶解氧、余氯及矿物质离子影响极大。高碱性水即使不含氢气也可能显示明显负电位，因此 ORP 只能作为辅助参考，不能替代专门的溶氢定量检测。</p>
+          </details>
+          <details style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 18px; margin-bottom: 12px;">
+            <summary style="font-size: 15px; font-weight: 600; color: #0f172a; cursor: pointer; line-height: 1.5;">常温常压下，富氢水真的能达到 3.0 ppm 以上吗？</summary>
+            <p style="font-size: 14px; color: #475569; line-height: 1.7; margin: 10px 0 0;">在标准大气压（1 atm）和 20–25°C 纯水中，氢气的平衡溶解度上限约为 1.5–1.6 mg/L（ppm）。要实现更高浓度，通常需要密闭耐压容器加压溶解或微纳米气泡瞬时过饱和技术，且一旦开盖泄压，过饱和部分会迅速逸出。</p>
+          </details>
+          <details style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 14px 18px; margin-bottom: 12px;">
+            <summary style="font-size: 15px; font-weight: 600; color: #0f172a; cursor: pointer; line-height: 1.5;">亚甲蓝胶体铂滴定试剂适合在什么场景下使用？</summary>
+            <p style="font-size: 14px; color: #475569; line-height: 1.7; margin: 10px 0 0;">亚甲蓝滴定法便携、直观，适合 B2B 展会现场演示、渠道培训或终端用户日常快速定性确认设备是否仍在产氢。但在研发定型、进料质检或争议仲裁时，仍须以气相色谱法或经校准的专用溶氢仪为准。</p>
+          </details>
+    </div>
+  </div>
+</section>
+<!-- zh-hub-depth-upgrade-end -->
+</main>
 
   <footer class="hub-footer">
     <div class="hub-wrap">

@@ -1,0 +1,77 @@
+{
+  "generated_at": "2026-12-19T03:27:48.766566+00:00",
+  "sitemap_urls": 194,
+  "sitemap_langs": {
+    "en": 108,
+    "zh": 86
+  },
+  "sitemap_categories": {
+    "product_oem": 12,
+    "other_core": 8,
+    "blog_en": 41,
+    "blog_zh": 42,
+    "hub_case": 36,
+    "hub_core": 10,
+    "homepage": 2,
+    "agriculture": 6,
+    "hub_tag": 32,
+    "h2report": 1,
+    "facts": 2,
+    "certificates": 2
+  },
+  "real_pages": {
+    "total": 195,
+    "en": 110,
+    "zh": 85
+  },
+  "thin_pages": {
+    "en_lt_350w_count": 0,
+    "zh_lt_400c_count": 0,
+    "en_sample": [],
+    "zh_sample": []
+  },
+  "aeo_geo_coverage": {
+    "en_direct_answer_pct": 13.6,
+    "zh_direct_answer_pct": 31.8,
+    "en_faq_pct": 73.6,
+    "zh_faq_pct": 72.9,
+    "forms_pages": 6,
+    "pdf_pages": 53,
+    "table_pages": 100
+  },
+  "schemas": {
+    "Product": 19,
+    "Offer": 2,
+    "AggregateOffer": 17,
+    "FAQPage": 143,
+    "Dataset": 2,
+    "WebApplication": 2,
+    "SpeakableSpecification": 80,
+    "DefinedTermSet": 1,
+    "VideoObject": 24,
+    "HowTo": 0,
+    "TechArticle": 72,
+    "Report": 1
+  },
+  "core_inlinks": {
+    "/hydrogen-generate-ceramic-ball.html": 117,
+    "/maca-kdf-antibacterial-ceramic-ball.html": 108,
+    "/mph-condensate-neutralizer.html": 108,
+    "/product-functional-ceramic-materials.html": 113,
+    "/hydrogen-health-application.html": 108,
+    "/solid-state-hydrogen-vs-pem-electrolysis.html": 60,
+    "/solid-state-hydrogen-water-media.html": 71,
+    "/buyer-benchmark.html": 97,
+    "/dosage-calculator.html": 55,
+    "/certificates": 54,
+    "/facts": 36,
+    "/h2report": 83,
+    "/contact-mqtech-hydrogen-health.html": 115,
+    "/hydrogen-water-bottle-or-hydrogen-health.html": 106,
+    "/hydrogen-healthhydrogen-foot-bath-tablet.html": 107,
+    "/hydrogen-healthhydrogen-water-filter-cartridge.html": 107,
+    "/hydrogen-healthceramic-hydrogen-tablet.html": 106,
+    "/hydrogen-health-hydrogen-alkaline-water-sachet.html": 106,
+    "/solutions-hydrogen-agriculture.html": 113
+  }
+}
