@@ -2515,3 +2515,11 @@ body.mq-mobilenav.mq-nav-open header nav .dropdown-menu {
    header had no z-index, letting later hero sections paint over the nav
    row and the mobile nav sheet. 5000 sits below cookie banner (99999). */
 header { z-index: 5000; }
+
+/* ===== Global Typographic Hygiene: Prevent Orphan / Widow Words (2026-12-19) ===== */
+h1, h2, h3, h4 {
+  text-wrap: balance;
+}
+p, figcaption, summary {
+  text-wrap: pretty;
+}

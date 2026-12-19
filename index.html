@@ -27,6 +27,22 @@
 .lang-pill-opt:not(.active) { color: #475569 !important; font-weight: 600 !important; }
 .lang-pill-opt:not(.active):hover { color: #0a1628 !important; background: rgba(10,22,40,0.08) !important; }
 .lang-pill-divider { display: inline-block !important; width: 1px !important; height: 10px !important; background: rgba(10,22,40,0.18) !important; margin: 0 1px !important; flex-shrink: 0 !important; }
+/* Value Chain Role Matrix Cards */
+.role-matrix-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+.role-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 18px; padding: 0; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 4px 16px rgba(10,22,40,0.04); transition: transform 0.25s cubic-bezier(0.22,1,0.36,1), box-shadow 0.25s cubic-bezier(0.22,1,0.36,1), border-color 0.25s ease; }
+.role-card:hover { transform: translateY(-4px); box-shadow: 0 16px 36px rgba(10,22,40,0.10); border-color: #cbd5e1; }
+.role-card-media { position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: #0a1628; border-bottom: 2px solid var(--role-accent, #f47b20); }
+.role-card-media img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.45s cubic-bezier(0.22,1,0.36,1); }
+.role-card:hover .role-card-media img { transform: scale(1.04); }
+.role-card-body { padding: 20px 22px 22px; display: flex; flex-direction: column; flex: 1; }
+.role-card-kicker { font-size: 11px; font-weight: 700; letter-spacing: 0.9px; text-transform: uppercase; margin-bottom: 8px; line-height: 1.35; }
+.role-card-title { font-size: 17px; font-weight: 700; color: #0a1628; margin: 0 0 10px; line-height: 1.3; letter-spacing: -0.2px; }
+.role-card-desc { font-size: 13.5px; color: #475569; line-height: 1.65; margin: 0 0 18px; }
+.role-card-links { margin-top: auto; padding-top: 14px; border-top: 1px solid #f1f5f9; display: flex; flex-direction: column; gap: 8px; font-size: 13px; font-weight: 600; }
+.role-card-links a { text-decoration: none; display: inline-flex; align-items: center; gap: 4px; transition: opacity 0.18s ease, transform 0.18s ease; }
+.role-card-links a:hover { opacity: 0.82; transform: translateX(2px); }
+@media (max-width: 960px) { .role-matrix-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; } }
+@media (max-width: 600px) { .role-matrix-grid { grid-template-columns: 1fr; gap: 16px; } }
 </style>
 <link rel="canonical" href="https://www.emuqi.com/">
 <link rel="alternate" hreflang="en" href="https://www.emuqi.com/">
@@ -466,56 +482,68 @@
 <!-- INDUSTRY ECOSYSTEM ROLE ROUTING (UPSTREAM R&D TO DOWNSTREAM BRANDS) -->
 <section aria-label="Choose Your Industry Path" style="background:#f8fafc;padding:64px 24px;border-bottom:1px solid #e2e8f0">
   <div style="max-width:1160px;margin:0 auto">
-    <div style="text-align:center;max-width:740px;margin:0 auto 36px">
+    <div style="text-align:center;max-width:1020px;margin:0 auto 36px">
       <div style="font-size:12px;font-weight:700;color:#f47b20;letter-spacing:1.6px;text-transform:uppercase;margin-bottom:8px">Global Solid-State Hydrogen Ecosystem</div>
       <h2 style="font-size:28px;font-weight:700;color:#0a1628;margin:0 0 10px;letter-spacing:-0.3px">Built for Every Role Across the Hydrogen &amp; Water Value Chain</h2>
       <p style="font-size:15px;color:#475569;margin:0;line-height:1.7">Whether you are sourcing bulk ceramic filter media, launching recurring-consumable wellness SKUs, or co-developing R&amp;D standards, start from your track below.</p>
     </div>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px">
-      <div style="background:#fff;border:1px solid #e2e8f0;border-top:4px solid #f47b20;border-radius:14px;padding:24px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 4px 14px rgba(10,22,40,0.04)">
-        <div>
-          <div style="font-size:11.5px;font-weight:700;color:#ea580c;letter-spacing:0.8px;text-transform:uppercase;margin-bottom:8px">Water &amp; Appliance OEMs</div>
-          <h3 style="font-size:17px;font-weight:700;color:#0a1628;margin:0 0 10px">Filter Media &amp; BOM Reduction</h3>
-          <p style="font-size:13.5px;color:#475569;line-height:1.65;margin:0 0 16px">2–10mm ORP hydrogen ceramic balls, MACA antibacterial media &amp; post-RO mineralization — zero-electricity integration cutting unit BOM by 35–50%.</p>
+    <div class="role-matrix-grid">
+      <article class="role-card">
+        <div class="role-card-media" style="--role-accent:#f47b20">
+          <img src="assets/images/home-roles/role-oem-media.webp" srcset="assets/images/home-roles/role-oem-media-w480.webp 480w, assets/images/home-roles/role-oem-media.webp 960w" sizes="(max-width: 600px) 100vw, (max-width: 960px) 50vw, 25vw" width="960" height="720" loading="lazy" decoding="async" alt="Precision OEM solid-state hydrogen ceramic filter core with food-grade seal and stainless mesh">
         </div>
-        <div style="display:flex;flex-direction:column;gap:8px;font-size:13px;font-weight:600">
-          <a href="hydrogen-generate-ceramic-ball.html" style="color:#0a1628;text-decoration:none">→ Hydrogen Ceramic Balls OEM</a>
-          <a href="dosage-calculator.html" style="color:#f47b20;text-decoration:none">→ Interactive Dosage Calculator</a>
+        <div class="role-card-body">
+          <div class="role-card-kicker" style="color:#ea580c">Water &amp; Appliance OEMs</div>
+          <h3 class="role-card-title">Filter Media &amp; BOM Reduction</h3>
+          <p class="role-card-desc">2–10mm ORP hydrogen ceramic balls, MACA antibacterial media &amp; post-RO mineralization — zero-electricity integration cutting unit BOM by 35–50%.</p>
+          <div class="role-card-links">
+            <a href="hydrogen-generate-ceramic-ball.html" style="color:#0a1628">→ Hydrogen Ceramic Balls OEM</a>
+            <a href="dosage-calculator.html" style="color:#f47b20">→ Interactive Dosage Calculator</a>
+          </div>
         </div>
-      </div>
-      <div style="background:#fff;border:1px solid #e2e8f0;border-top:4px solid #0284c7;border-radius:14px;padding:24px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 4px 14px rgba(10,22,40,0.04)">
-        <div>
-          <div style="font-size:11.5px;font-weight:700;color:#0284c7;letter-spacing:0.8px;text-transform:uppercase;margin-bottom:8px">Wellness &amp; Direct-Selling Brands</div>
-          <h3 style="font-size:17px;font-weight:700;color:#0a1628;margin:0 0 10px">Recurring Consumable SKUs</h3>
-          <p style="font-size:13.5px;color:#475569;line-height:1.65;margin:0 0 16px">Shift from one-off electric hardware to repeat-purchase bottles, sachets, tablets &amp; cartridges with 18–24h hydrogen retention half-life.</p>
+      </article>
+      <article class="role-card">
+        <div class="role-card-media" style="--role-accent:#0284c7">
+          <img src="assets/images/home-roles/role-wellness-skus.webp" srcset="assets/images/home-roles/role-wellness-skus-w480.webp 480w, assets/images/home-roles/role-wellness-skus.webp 960w" sizes="(max-width: 600px) 100vw, (max-width: 960px) 50vw, 25vw" width="960" height="720" loading="lazy" decoding="async" alt="Portable mineral hydrogen water flask with custom branded packaging for wellness and direct-selling SKU lines">
         </div>
-        <div style="display:flex;flex-direction:column;gap:8px;font-size:13px;font-weight:600">
-          <a href="solid-state-hydrogen-vs-pem-electrolysis.html" style="color:#0a1628;text-decoration:none">→ Solid-State vs. PEM Decision Guide</a>
-          <a href="buyer-benchmark.html" style="color:#0284c7;text-decoration:none">→ B2B Buyer Benchmark &amp; MOQ</a>
+        <div class="role-card-body">
+          <div class="role-card-kicker" style="color:#0284c7">Wellness &amp; Direct-Selling Brands</div>
+          <h3 class="role-card-title">Recurring Consumable SKUs</h3>
+          <p class="role-card-desc">Shift from one-off electric hardware to repeat-purchase bottles, sachets, tablets &amp; cartridges with 18–24h hydrogen retention half-life.</p>
+          <div class="role-card-links">
+            <a href="solid-state-hydrogen-vs-pem-electrolysis.html" style="color:#0a1628">→ Solid-State vs. PEM Decision Guide</a>
+            <a href="buyer-benchmark.html" style="color:#0284c7">→ B2B Buyer Benchmark &amp; MOQ</a>
+          </div>
         </div>
-      </div>
-      <div style="background:#fff;border:1px solid #e2e8f0;border-top:4px solid #10b981;border-radius:14px;padding:24px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 4px 14px rgba(10,22,40,0.04)">
-        <div>
-          <div style="font-size:11.5px;font-weight:700;color:#059669;letter-spacing:0.8px;text-transform:uppercase;margin-bottom:8px">Beauty, Skincare &amp; SPA</div>
-          <h3 style="font-size:17px;font-weight:700;color:#0a1628;margin:0 0 10px">Hydrogen Masks &amp; Bath Wellness</h3>
-          <p style="font-size:13.5px;color:#475569;line-height:1.65;margin:0 0 16px">Water-activated solid-state hydrogen nonwoven rolls, transdermal sheet masks, eye patches &amp; bath/foot-spa effervescent consumables.</p>
+      </article>
+      <article class="role-card">
+        <div class="role-card-media" style="--role-accent:#10b981">
+          <img src="assets/images/home-roles/role-beauty-spa.webp" srcset="assets/images/home-roles/role-beauty-spa-w480.webp 480w, assets/images/home-roles/role-beauty-spa.webp 960w" sizes="(max-width: 600px) 100vw, (max-width: 960px) 50vw, 25vw" width="960" height="720" loading="lazy" decoding="async" alt="Water-activated solid-state hydrogen sheet mask and beauty wellness consumables">
         </div>
-        <div style="display:flex;flex-direction:column;gap:8px;font-size:13px;font-weight:600">
-          <a href="blog/global-hydrogen-sheet-masks-three-b2b-solutions-en.html" style="color:#0a1628;text-decoration:none">→ Hydrogen Sheet Mask OEM Solutions</a>
-          <a href="hydrogen-healthhydrogen-foot-bath-tablet.html" style="color:#059669;text-decoration:none">→ Bath &amp; Foot-Spa Tablets</a>
+        <div class="role-card-body">
+          <div class="role-card-kicker" style="color:#059669">Beauty, Skincare &amp; SPA</div>
+          <h3 class="role-card-title">Hydrogen Masks &amp; Bath Wellness</h3>
+          <p class="role-card-desc">Water-activated solid-state hydrogen nonwoven rolls, transdermal sheet masks, eye patches &amp; bath/foot-spa effervescent consumables.</p>
+          <div class="role-card-links">
+            <a href="blog/global-hydrogen-sheet-masks-three-b2b-solutions-en.html" style="color:#0a1628">→ Hydrogen Sheet Mask OEM Solutions</a>
+            <a href="hydrogen-healthhydrogen-foot-bath-tablet.html" style="color:#059669">→ Bath &amp; Foot-Spa Tablets</a>
+          </div>
         </div>
-      </div>
-      <div style="background:#fff;border:1px solid #e2e8f0;border-top:4px solid #6366f1;border-radius:14px;padding:24px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 4px 14px rgba(10,22,40,0.04)">
-        <div>
-          <div style="font-size:11.5px;font-weight:700;color:#4f46e5;letter-spacing:0.8px;text-transform:uppercase;margin-bottom:8px">R&amp;D, Standards &amp; Agri-Tech</div>
-          <h3 style="font-size:17px;font-weight:700;color:#0a1628;margin:0 0 10px">Compliance, Reports &amp; Co-R&amp;D</h3>
-          <p style="font-size:13.5px;color:#475569;line-height:1.65;margin:0 0 16px">Access SGS/NSF/SAC-TC621 test certificates, our 2026 Industry Report, and agricultural/livestock hydrogen water pilot programs.</p>
+      </article>
+      <article class="role-card">
+        <div class="role-card-media" style="--role-accent:#6366f1">
+          <img src="assets/images/home-roles/role-rd-agri.webp" srcset="assets/images/home-roles/role-rd-agri-w480.webp 480w, assets/images/home-roles/role-rd-agri.webp 960w" sizes="(max-width: 600px) 100vw, (max-width: 960px) 50vw, 25vw" width="960" height="720" loading="lazy" decoding="async" alt="Hydrogen water agriculture and scientific co-R&amp;D pilot ecosystem">
         </div>
-        <div style="display:flex;flex-direction:column;gap:8px;font-size:13px;font-weight:600">
-          <a href="certificates/" style="color:#0a1628;text-decoration:none">→ Compliance &amp; Certificates Library</a>
-          <a href="solutions-hydrogen-agriculture.html" style="color:#4f46e5;text-decoration:none">→ Hydrogen Agriculture &amp; Co-R&amp;D</a>
+        <div class="role-card-body">
+          <div class="role-card-kicker" style="color:#4f46e5">R&amp;D, Standards &amp; Agri-Tech</div>
+          <h3 class="role-card-title">Compliance, Reports &amp; Co-R&amp;D</h3>
+          <p class="role-card-desc">Access SGS/NSF/SAC-TC621 test certificates, our 2026 Industry Report, and agricultural/livestock hydrogen water pilot programs.</p>
+          <div class="role-card-links">
+            <a href="certificates/" style="color:#0a1628">→ Compliance &amp; Certificates Library</a>
+            <a href="solutions-hydrogen-agriculture.html" style="color:#4f46e5">→ Hydrogen Agriculture &amp; Co-R&amp;D</a>
+          </div>
         </div>
-      </div>
+      </article>
     </div>
   </div>
 </section>
@@ -907,12 +935,12 @@
       </div>
 
       <div id="homeRfqSuccess" role="status" aria-live="polite" style="display:none;margin-top:20px;padding:16px;border-radius:8px;background:rgba(16,185,129,0.15);border:1px solid #10b981;color:#6ee7b7;font-size:14px;text-align:center">
-        Your email client has opened with your RFQ pre-filled — just hit Send to reach <strong>muqizb@gmail.com</strong>. If it didn't open, email us directly at <a href="mailto:muqizb@gmail.com" style="color:#6ee7b7;text-decoration:underline">muqizb@gmail.com</a> or WhatsApp <a href="https://__WA_ME_KEEP_WhatsApp Online__" target="_blank" rel="noopener noreferrer" style="color:#6ee7b7;text-decoration:underline">WhatsApp Online</a>.
+        Your email client has opened with your RFQ pre-filled — just hit Send to reach <strong>muqizb@gmail.com</strong>. If it didn't open, email us directly at <a href="mailto:muqizb@gmail.com" style="color:#6ee7b7;text-decoration:underline">muqizb@gmail.com</a> or WhatsApp <a href="https://wa.me/8613964416725" target="_blank" rel="noopener noreferrer" style="color:#6ee7b7;text-decoration:underline">WhatsApp Online</a>.
       </div>
     <input type="text" name="company_website_hp" class="mq-hp-field" style="position:absolute;left:-9999px;top:-9999px;height:0;width:0;opacity:0" tabindex="-1" autocomplete="off" aria-hidden="true">
       </form>
       <noscript>
-        <p style="text-align:center;color:#cbd5e1;font-size:14px;line-height:1.7;margin:20px 0 0">JavaScript is off. Email your inquiry directly to <a href="mailto:muqizb@gmail.com" style="color:#f47b20">muqizb@gmail.com</a> or contact <a href="https://__WA_ME_KEEP_WhatsApp Online__" target="_blank" rel="noopener noreferrer" style="color:#f47b20">WhatsApp WhatsApp Online</a>.</p>
+        <p style="text-align:center;color:#cbd5e1;font-size:14px;line-height:1.7;margin:20px 0 0">JavaScript is off. Email your inquiry directly to <a href="mailto:muqizb@gmail.com" style="color:#f47b20">muqizb@gmail.com</a> or contact <a href="https://wa.me/8613964416725" target="_blank" rel="noopener noreferrer" style="color:#f47b20">WhatsApp WhatsApp Online</a>.</p>
       </noscript>
   </div>
 </section>
@@ -965,7 +993,7 @@
     </div>
     <div>
       <h4 style="font-size:12px;font-weight:600;color:#f47b20;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:20px">Contact</h4>
-      <a href="https://__WA_ME_KEEP_WhatsApp Online__" target="_blank" rel="noopener noreferrer" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">WhatsApp Direct Chat</a>
+      <a href="https://wa.me/8613964416725" target="_blank" rel="noopener noreferrer" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">WhatsApp Direct Chat</a>
       <a href="mailto:muqizb@gmail.com" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">muqizb@gmail.com</a>
       <p style="font-size:13px;color:#94a3b8;line-height:1.7;margin-top:12px">Block B, Innovation Park<br>125 Liuquan Road<br>Zibo, Shandong, China</p>
     </div>
@@ -975,7 +1003,7 @@
 
 <!-- FLOATING WHATSAPP B2B QUICK CONNECT WIDGET -->
 <aside id="waWidget" aria-label="WhatsApp Quick Inquiry" style="position:fixed;bottom:24px;right:24px;z-index:9999;display:flex;align-items:center">
-  <a href="https://__WA_ME_KEEP_WhatsApp Online__?text=Hello%20MUQI%20Tech%2C%20I%20would%20like%20to%20inquire%20about%20your%20solid-state%20hydrogen%20ceramics%20and%20sample%20testing." target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:10px;background:#25D366;color:#ffffff;padding:11px 18px;border-radius:9999px;text-decoration:none;font-size:13.5px;font-weight:700;box-shadow:0 8px 24px rgba(37,211,102,0.45);transition:all 0.2s" onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 12px 28px rgba(37,211,102,0.55)'" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 8px 24px rgba(37,211,102,0.45)'">
+  <a href="https://wa.me/8613964416725?text=Hello%20MUQI%20Tech%2C%20I%20would%20like%20to%20inquire%20about%20your%20solid-state%20hydrogen%20ceramics%20and%20sample%20testing." target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:10px;background:#25D366;color:#ffffff;padding:11px 18px;border-radius:9999px;text-decoration:none;font-size:13.5px;font-weight:700;box-shadow:0 8px 24px rgba(37,211,102,0.45);transition:all 0.2s" onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 12px 28px rgba(37,211,102,0.55)'" onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 8px 24px rgba(37,211,102,0.45)'">
     <span style="display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.699c.97.529 1.771.815 2.796.815 3.182 0 5.768-2.586 5.769-5.766.001-3.181-2.584-5.768-5.769-5.768zm7.55 5.767c-.002 4.161-3.387 7.545-7.55 7.545-1.314 0-2.573-.342-3.676-.991l-4.081 1.07 1.09-3.98c-.719-1.144-1.1-2.474-1.1-3.844.002-4.161 3.387-7.546 7.55-7.546 4.162 0 7.549 3.385 7.55 7.546z"/></svg>
     </span>

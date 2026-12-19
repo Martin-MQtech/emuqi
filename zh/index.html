@@ -30,6 +30,22 @@
   .lang-pill-opt:not(.active) { color: #475569 !important; font-weight: 600 !important; }
   .lang-pill-opt:not(.active):hover { color: #0a1628 !important; background: rgba(10,22,40,0.08) !important; }
   .lang-pill-divider { display: inline-block !important; width: 1px !important; height: 10px !important; background: rgba(10,22,40,0.18) !important; margin: 0 1px !important; flex-shrink: 0 !important; }
+  /* Value Chain Role Matrix Cards */
+  .role-matrix-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+  .role-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 18px; padding: 0; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 4px 16px rgba(10,22,40,0.04); transition: transform 0.25s cubic-bezier(0.22,1,0.36,1), box-shadow 0.25s cubic-bezier(0.22,1,0.36,1), border-color 0.25s ease; }
+  .role-card:hover { transform: translateY(-4px); box-shadow: 0 16px 36px rgba(10,22,40,0.10); border-color: #cbd5e1; }
+  .role-card-media { position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: #0a1628; border-bottom: 2px solid var(--role-accent, #f47b20); }
+  .role-card-media img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.45s cubic-bezier(0.22,1,0.36,1); }
+  .role-card:hover .role-card-media img { transform: scale(1.04); }
+  .role-card-body { padding: 20px 22px 22px; display: flex; flex-direction: column; flex: 1; }
+  .role-card-kicker { font-size: 11.5px; font-weight: 700; letter-spacing: 0.4px; margin-bottom: 8px; line-height: 1.35; }
+  .role-card-title { font-size: 16.5px; font-weight: 700; color: #0a1628; margin: 0 0 10px; line-height: 1.35; }
+  .role-card-desc { font-size: 13.5px; color: #475569; line-height: 1.65; margin: 0 0 18px; }
+  .role-card-links { margin-top: auto; padding-top: 14px; border-top: 1px solid #f1f5f9; display: flex; flex-direction: column; gap: 8px; font-size: 13px; font-weight: 600; }
+  .role-card-links a { text-decoration: none; display: inline-flex; align-items: center; gap: 4px; transition: opacity 0.18s ease, transform 0.18s ease; }
+  .role-card-links a:hover { opacity: 0.82; transform: translateX(2px); }
+  @media (max-width: 960px) { .role-matrix-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; } }
+  @media (max-width: 600px) { .role-matrix-grid { grid-template-columns: 1fr; gap: 16px; } }
   </style>
 
 <link rel="stylesheet" href="/assets/css/fonts.css?v=20261129">
@@ -536,51 +552,63 @@
 <h2 style="font-size:26px;font-weight:700;color:#0a1628;margin:0 0 10px">按您的上下游业务角色，直达专属方案</h2>
 <p style="font-size:14.5px;color:#475569;margin:0;line-height:1.7">无论您是净水家电制造厂、大健康/直销品牌方、美妆个护 OEM，还是科研与标准合作机构，均可一键进入对应资源通道。</p>
 </div>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px">
-<div style="background:#fff;border:1px solid #e2e8f0;border-top:4px solid #f47b20;border-radius:14px;padding:22px;display:flex;flex-direction:column;justify-content:space-between">
-<div>
-<div style="font-size:11.5px;font-weight:700;color:#ea580c;margin-bottom:6px">净水 / 水杯 / 家电制造厂</div>
-<h3 style="font-size:16.5px;font-weight:700;color:#0a1628;margin:0 0 8px">功能陶瓷滤料与降本集成</h3>
-<p style="font-size:13.5px;color:#475569;line-height:1.65;margin:0 0 14px">2–10mm 固态富氢球、MACA 抗菌球与 RO 末端矿化方案，免插电集成，单机 BOM 降本 35–50%。</p>
+<div class="role-matrix-grid">
+<article class="role-card">
+<div class="role-card-media" style="--role-accent:#f47b20">
+<img src="../assets/images/home-roles/role-oem-media.webp" srcset="../assets/images/home-roles/role-oem-media-w480.webp 480w, ../assets/images/home-roles/role-oem-media.webp 960w" sizes="(max-width: 600px) 100vw, (max-width: 960px) 50vw, 25vw" width="960" height="720" loading="lazy" decoding="async" alt="固态矿物富氢陶瓷滤芯组件与精密不锈钢滤网微距实景" />
 </div>
-<div style="display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600">
-<a href="/hydrogen-generate-ceramic-ball.html" style="color:#0a1628;text-decoration:none">→ 固态富氢陶瓷球 OEM 参数</a>
-<a href="/zh/dosage-calculator.html" style="color:#f47b20;text-decoration:none">→ 投加量在线计算器</a>
-</div>
-</div>
-<div style="background:#fff;border:1px solid #e2e8f0;border-top:4px solid #0284c7;border-radius:14px;padding:22px;display:flex;flex-direction:column;justify-content:space-between">
-<div>
-<div style="font-size:11.5px;font-weight:700;color:#0284c7;margin-bottom:6px">大健康 / 直销 / 渠道品牌方</div>
-<h3 style="font-size:16.5px;font-weight:700;color:#0a1628;margin:0 0 8px">高复购快消耗材 SKU 矩阵</h3>
-<p style="font-size:13.5px;color:#475569;line-height:1.65;margin:0 0 14px">从一次性硬件切入滤芯、氢素片、冲泡包等复购耗材，18–24h 锁氢半衰期构建持续现金流。</p>
-</div>
-<div style="display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600">
-<a href="/zh/solid-state-hydrogen-vs-pem-electrolysis.html" style="color:#0a1628;text-decoration:none">→ 固态氢 vs PEM 9 维度决策页</a>
-<a href="/buyer-benchmark.html" style="color:#0284c7;text-decoration:none">→ 全球买家选型基准</a>
+<div class="role-card-body">
+<div class="role-card-kicker" style="color:#ea580c">净水 / 水杯 / 家电制造厂</div>
+<h3 class="role-card-title">功能陶瓷滤料与降本集成</h3>
+<p class="role-card-desc">2–10mm 固态富氢球、MACA 抗菌球与 RO 末端矿化方案，免插电集成，单机 BOM 降本 35–50%。</p>
+<div class="role-card-links">
+<a href="/hydrogen-generate-ceramic-ball.html" style="color:#0a1628">→ 固态富氢陶瓷球 OEM 参数</a>
+<a href="/zh/dosage-calculator.html" style="color:#f47b20">→ 投加量在线计算器</a>
 </div>
 </div>
-<div style="background:#fff;border:1px solid #e2e8f0;border-top:4px solid #10b981;border-radius:14px;padding:22px;display:flex;flex-direction:column;justify-content:space-between">
-<div>
-<div style="font-size:11.5px;font-weight:700;color:#059669;margin-bottom:6px">美妆个护 / SPA 康养品牌</div>
-<h3 style="font-size:16.5px;font-weight:700;color:#0a1628;margin:0 0 8px">氢面膜基材与泡浴个护方案</h3>
-<p style="font-size:13.5px;color:#475569;line-height:1.65;margin:0 0 14px">150cm 固态氢无纺布卷材、遇水激活干态氢面膜、氢眼贴及足浴/泡浴泡腾片交钥匙 OEM。</p>
+</article>
+<article class="role-card">
+<div class="role-card-media" style="--role-accent:#0284c7">
+<img src="../assets/images/home-roles/role-wellness-skus.webp" srcset="../assets/images/home-roles/role-wellness-skus-w480.webp 480w, ../assets/images/home-roles/role-wellness-skus.webp 960w" sizes="(max-width: 600px) 100vw, (max-width: 960px) 50vw, 25vw" width="960" height="720" loading="lazy" decoding="async" alt="大健康与渠道品牌便携式固态氢水杯及高复购替换耗材礼盒方案" />
 </div>
-<div style="display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600">
-<a href="/zh/blog/global-hydrogen-sheet-masks-three-b2b-solutions.html" style="color:#0a1628;text-decoration:none">→ 氢面膜三大 B2B 解决方案</a>
-<a href="/hydrogen-healthhydrogen-foot-bath-tablet.html" style="color:#059669;text-decoration:none">→ 氢足浴 / 泡浴耗材</a>
-</div>
-</div>
-<div style="background:#fff;border:1px solid #e2e8f0;border-top:4px solid #6366f1;border-radius:14px;padding:22px;display:flex;flex-direction:column;justify-content:space-between">
-<div>
-<div style="font-size:11.5px;font-weight:700;color:#4f46e5;margin-bottom:6px">科研院所 / 标委会 / 氢农业</div>
-<h3 style="font-size:16.5px;font-weight:700;color:#0a1628;margin:0 0 8px">检测认证、研报与产学研合作</h3>
-<p style="font-size:13.5px;color:#475569;line-height:1.65;margin:0 0 14px">一站查阅 SGS/NSF/SAC-TC621 权威检测库、2026 氢健康产业研报及氢农业示范合作。</p>
-</div>
-<div style="display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600">
-<a href="/zh/certificates/" style="color:#0a1628;text-decoration:none">→ 权威资质与检测报告库</a>
-<a href="/solutions-hydrogen-agriculture.html" style="color:#4f46e5;text-decoration:none">→ 氢农业与跨界联合研发</a>
+<div class="role-card-body">
+<div class="role-card-kicker" style="color:#0284c7">大健康 / 直销 / 渠道品牌方</div>
+<h3 class="role-card-title">高复购快消耗材 SKU 矩阵</h3>
+<p class="role-card-desc">从一次性硬件切入滤芯、氢素片、冲泡包等复购耗材，18–24h 锁氢半衰期构建持续现金流。</p>
+<div class="role-card-links">
+<a href="/zh/solid-state-hydrogen-vs-pem-electrolysis.html" style="color:#0a1628">→ 固态氢 vs PEM 9 维度决策页</a>
+<a href="/buyer-benchmark.html" style="color:#0284c7">→ 全球买家选型基准</a>
 </div>
 </div>
+</article>
+<article class="role-card">
+<div class="role-card-media" style="--role-accent:#10b981">
+<img src="../assets/images/home-roles/role-beauty-spa.webp" srcset="../assets/images/home-roles/role-beauty-spa-w480.webp 480w, ../assets/images/home-roles/role-beauty-spa.webp 960w" sizes="(max-width: 600px) 100vw, (max-width: 960px) 50vw, 25vw" width="960" height="720" loading="lazy" decoding="async" alt="遇水激活固态氢干态面膜与美妆个护 SPA 氢疗方案" />
+</div>
+<div class="role-card-body">
+<div class="role-card-kicker" style="color:#059669">美妆个护 / SPA 康养品牌</div>
+<h3 class="role-card-title">氢面膜基材与泡浴个护方案</h3>
+<p class="role-card-desc">150cm 固态氢无纺布卷材、遇水激活干态氢面膜、氢眼贴及足浴/泡浴泡腾片交钥匙 OEM。</p>
+<div class="role-card-links">
+<a href="/zh/blog/global-hydrogen-sheet-masks-three-b2b-solutions.html" style="color:#0a1628">→ 氢面膜三大 B2B 解决方案</a>
+<a href="/hydrogen-healthhydrogen-foot-bath-tablet.html" style="color:#059669">→ 氢足浴 / 泡浴耗材</a>
+</div>
+</div>
+</article>
+<article class="role-card">
+<div class="role-card-media" style="--role-accent:#6366f1">
+<img src="../assets/images/home-roles/role-rd-agri.webp" srcset="../assets/images/home-roles/role-rd-agri-w480.webp 480w, ../assets/images/home-roles/role-rd-agri.webp 960w" sizes="(max-width: 600px) 100vw, (max-width: 960px) 50vw, 25vw" width="960" height="720" loading="lazy" decoding="async" alt="氢农业应用示范与科研院所跨界联合研发体系" />
+</div>
+<div class="role-card-body">
+<div class="role-card-kicker" style="color:#4f46e5">科研院所 / 标委会 / 氢农业</div>
+<h3 class="role-card-title">检测认证、研报与产学研合作</h3>
+<p class="role-card-desc">一站查阅 SGS/NSF/SAC-TC621 权威检测库、2026 氢健康产业研报及氢农业示范合作。</p>
+<div class="role-card-links">
+<a href="/zh/certificates/" style="color:#0a1628">→ 权威资质与检测报告库</a>
+<a href="/solutions-hydrogen-agriculture.html" style="color:#4f46e5">→ 氢农业与跨界联合研发</a>
+</div>
+</div>
+</article>
 </div>
 </div>
 </section>
@@ -741,7 +769,7 @@
 <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:left;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);padding:28px;border-radius:16px;margin-bottom:32px">
 <div>
 <div style="font-size:12px;color:#94a3b8;margin-bottom:6px">官方联络电话 / 微信</div>
-<a href="https://__WA_ME_KEEP_WhatsApp 在线咨询__" target="_blank" rel="noopener noreferrer" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">WhatsApp 在线直连</a>
+<a href="https://wa.me/8613964416725" target="_blank" rel="noopener noreferrer" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">WhatsApp 在线直连</a>
 </div>
 <div>
 <div style="font-size:12px;color:#94a3b8;margin-bottom:6px">商务对接邮箱</div>
@@ -755,7 +783,7 @@
 <p style="font-size:13px;color:#64748b">合规声明：木齐科技系列固态氢及矿物材料为健康生活与日化个护消费级新材料，不涉及任何疾病治疗宣称。</p>
 <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-bottom:20px">
 <a href="/contact-mqtech-hydrogen-health.html#b2bInquiryForm" style="display:inline-flex;align-items:center;justify-content:center;padding:13px 24px;border-radius:10px;background:#f47b20;color:#fff;font-weight:700;text-decoration:none">提交询盘 / 申请样品</a>
-<a href="https://__WA_ME_KEEP_WhatsApp 在线咨询__?text=Hello%20MUQI%20Tech%2C%20I%20would%20like%20to%20request%20a%20B2B%20quote%20or%20evaluation%20sample." target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;justify-content:center;padding:13px 24px;border-radius:10px;border:1px solid rgba(255,255,255,.25);color:#fff;font-weight:700;text-decoration:none">WhatsApp 咨询</a>
+<a href="https://wa.me/8613964416725?text=Hello%20MUQI%20Tech%2C%20I%20would%20like%20to%20request%20a%20B2B%20quote%20or%20evaluation%20sample." target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;justify-content:center;padding:13px 24px;border-radius:10px;border:1px solid rgba(255,255,255,.25);color:#fff;font-weight:700;text-decoration:none">WhatsApp 咨询</a>
 </div>
 </div>
 </section>
@@ -800,7 +828,7 @@
 <h4 style="font-size:12px;font-weight:600;color:#f47b20;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:20px">联系合作</h4>
 <a href="/contact-mqtech-hydrogen-health.html" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">商务对接</a>
 <a href="mailto:muqizb@gmail.com" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">muqizb@gmail.com</a>
-<a href="https://__WA_ME_KEEP_WhatsApp 在线咨询__" target="_blank" rel="noopener noreferrer" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">WhatsApp 在线直连</a>
+<a href="https://wa.me/8613964416725" target="_blank" rel="noopener noreferrer" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">WhatsApp 在线直连</a>
 <p style="font-size:13px;color:#64748b">山东省淄博市高新区</p>
 </div>
 <div>
