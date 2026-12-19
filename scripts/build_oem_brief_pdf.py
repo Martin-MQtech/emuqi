@@ -299,7 +299,7 @@ HTML_DOC = """<!DOCTYPE html>
 <div class="footer-box">
   <div style="font-weight:800;color:#ffffff;font-size:9.5pt;margin-bottom:4px">Verify Online &amp; Contact MUQI Engineering Desk</div>
   <div><strong>Entity:</strong> Shandong MUQI Health Technology Co., Ltd. (USCC: 91370303MA3DC9D71R &middot; Block B, Innovation Park, High-Tech Zone, Zibo, Shandong, China) &middot; Legal Representative: Wang Jiasheng &middot; Partner &amp; CEO: Martin Chen</div>
-  <div style="margin-top:4px"><strong>Direct Contact:</strong> <a href="mailto:muqizb@gmail.com">muqizb@gmail.com</a> &middot; WhatsApp/Tel: +86-13964416725 &middot; <strong>RFQ Portal:</strong> <a href="https://www.emuqi.com/contact-mqtech-hydrogen-health.html">https://www.emuqi.com/contact-mqtech-hydrogen-health.html</a></div>
+  <div style="margin-top:4px"><strong>Direct Contact:</strong> <a href="mailto:muqizb@gmail.com">muqizb@gmail.com</a> &middot; <a href="https://wa.me/8613964416725">WhatsApp Direct Chat</a> &middot; <strong>RFQ Portal:</strong> <a href="https://www.emuqi.com/contact-mqtech-hydrogen-health.html">https://www.emuqi.com/contact-mqtech-hydrogen-health.html</a></div>
   <div style="margin-top:4px"><strong>Verification Anchors:</strong> <a href="https://www.emuqi.com/certificates/">/certificates/</a> &middot; <a href="https://www.emuqi.com/facts/">/facts/</a> &middot; <a href="https://www.emuqi.com/dosage-calculator.html">/dosage-calculator.html</a> &middot; <a href="https://www.emuqi.com/buyer-benchmark.html">/buyer-benchmark.html</a> &middot; <a href="https://www.emuqi.com/h2report/">/h2report/ (199p Report)</a></div>
 </div>
 
@@ -361,7 +361,7 @@ def main():
         text = "\n".join(page.get_text("text") for page in doc)
 
     assert pages == 2, f"Expected exact 2 pages, got {pages}"
-    for banned in ("广微测", "Guangdong Detection Center", "-400", "-800", "陈滨", "Founder", "h2well.eu.org"):
+    for banned in ("广微测", "Guangdong Detection Center", "-400", "-800", "陈滨", "Founder", "h2well.eu.org", "13964416725"):
         assert banned not in text, f"Forbidden string {banned!r} found in generated PDF!"
     for required in ("Intelligent Controlled Release", "1,000", "1,500 ppb", "SAC/TC621", "NSF/ANSI 42", "Ningbo Customs", "USD 10,000", "$12.00", "$15.00", "$8.00"):
         assert required in text, f"Required SSOT string {required!r} missing from generated PDF!"

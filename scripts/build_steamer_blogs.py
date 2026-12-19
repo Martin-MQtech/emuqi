@@ -23,12 +23,12 @@ zh_html = f"""<!DOCTYPE html>
   <title>熏蒸仪的“胶囊咖啡机”时刻：大功率热雾设备如何实现“零改电、免开模”升级高浓度分子氢 | 木齐科技 Blog</title>
   <meta name="description" content="针对传统大功率熏蒸仪百元内卷与后续无收益痛点，木齐科技推出长导雾管外置固态氢仓升级概念方案。零改动发热底座与电路，即时释出1000+ ppb高浓度分子氢，开创‘仪器低门槛+固态氢片/草本耗材高频复购’的剃刀刀片商业闭环。">
   <meta name="keywords" content="氢气熏蒸仪, 蒸脸仪升级, 固态氢材料, 分子氢美容, ICR技术, 美容仪器代工, 剃刀与刀片模式, SPA水疗设备, 全国抗菌标委会, SAC/TC621, 木齐科技, Martin Chen">
-  
+
   <link rel="canonical" href="{zh_url}">
   <link rel="alternate" hreflang="zh-CN" href="{zh_url}">
   <link rel="alternate" hreflang="en" href="https://www.emuqi.com/blog/solid-state-hydrogen-facial-steamer-upgrade-en.html">
   <link rel="alternate" hreflang="x-default" href="https://www.emuqi.com/blog/solid-state-hydrogen-facial-steamer-upgrade-en.html">
-  
+
   <meta property="og:type" content="article">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:site_name" content="MUQI Tech · 木齐科技">
@@ -40,12 +40,12 @@ zh_html = f"""<!DOCTYPE html>
   <meta name="twitter:title" content="熏蒸仪的“胶囊咖啡机”时刻：大功率设备如何零改电升级分子氢">
   <meta name="twitter:description" content="零改动底座电路，外置固态氢反应仓，打造美业硬件‘剃刀+刀片’长效收益模型。">
   <meta name="twitter:image" content="https://www.emuqi.com/assets/images/blog/steamer/hero-steamer-concept.png">
-  
+
   <link rel="stylesheet" href="../style.css?v=20261128">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
-  
+
   <script type="application/ld+json">
   {{
     "@context": "https://schema.org",
@@ -154,15 +154,15 @@ zh_html = f"""<!DOCTYPE html>
     ]
   }}
   </script>
-  
+
   <style>
     *, *::before, *::after {{ margin: 0; padding: 0; box-sizing: border-box; }}
     body {{ font-family: "Noto Sans SC", "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #f5f6f8; color: #1a1a2e; -webkit-font-smoothing: antialiased; }}
-    .hero {{ 
-      background: linear-gradient(135deg, rgba(10,22,40,0.88) 0%, rgba(18,48,94,0.82) 60%, rgba(10,22,40,0.92) 100%), 
-                  url('../assets/images/blog/steamer/hero-steamer-concept.png') center/cover no-repeat; 
-      padding: 160px 40px 100px; 
-      text-align: center; 
+    .hero {{
+      background: linear-gradient(135deg, rgba(10,22,40,0.88) 0%, rgba(18,48,94,0.82) 60%, rgba(10,22,40,0.92) 100%),
+                  url('../assets/images/blog/steamer/hero-steamer-concept.png') center/cover no-repeat;
+      padding: 160px 40px 100px;
+      text-align: center;
     }}
     .hero .badge {{ display: inline-block; padding: 5px 16px; background: rgba(244,123,32,0.25); border: 1px solid rgba(244,123,32,0.6); color: #f47b20; border-radius: 999px; font-size: 13px; font-weight: 700; letter-spacing: 1px; margin-bottom: 18px; text-transform: uppercase; }}
     .hero h1 {{ font-size: 34px; font-weight: 700; color: #fff; letter-spacing: -0.5px; line-height: 1.35; margin-bottom: 18px; text-shadow: 0 2px 12px rgba(0,0,0,0.5); max-width: 980px; margin-left: auto; margin-right: auto; }}
@@ -171,7 +171,7 @@ zh_html = f"""<!DOCTYPE html>
     .hero .sub {{ font-size: 16.5px; color: rgba(255,255,255,0.92); max-width: 820px; margin: 0 auto; line-height: 1.75; font-weight: 300; text-shadow: 0 1px 8px rgba(0,0,0,0.4); }}
     .hero .lang-pill {{ display: inline-flex; align-items: center; gap: 6px; padding: 7px 18px; background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.35); color: #fff; border-radius: 999px; text-decoration: none; font-size: 13px; font-weight: 600; margin-top: 26px; transition: all 0.2s; }}
     .hero .lang-pill:hover {{ background: #f47b20; border-color: #f47b20; }}
-    
+
     .wrap {{ max-width: 860px; margin: -48px auto 80px; padding: 0 24px; }}
     .card {{ background: #fff; border-radius: 18px; padding: 56px 48px; box-shadow: 0 4px 24px rgba(0,0,0,0.05); }}
     .card h2 {{ font-size: 23px; color: #1a3a6e; font-weight: 700; margin: 48px 0 20px; line-height: 1.35; border-left: 4px solid #f47b20; padding-left: 14px; }}
@@ -179,44 +179,44 @@ zh_html = f"""<!DOCTYPE html>
     .card p {{ font-size: 16px; line-height: 1.85; color: #334155; margin-bottom: 22px; }}
     .card ul, .card ol {{ margin: 0 0 24px 24px; color: #334155; line-height: 1.85; font-size: 15.5px; }}
     .card li {{ margin-bottom: 10px; }}
-    
+
     .card img {{ width: 100%; border-radius: 12px; margin: 32px 0 10px; box-shadow: 0 4px 18px rgba(0,0,0,0.08); display: block; }}
     .card .img-caption {{ font-size: 13px; color: #64748b; text-align: center; margin: 0 0 32px; font-weight: 500; }}
-    
+
     .takeaway-box {{ background: #EFF6FF; border: 1px solid #BFDBFE; border-left: 5px solid #2563eb; border-radius: 12px; padding: 24px 28px; margin-bottom: 36px; }}
     .takeaway-box h4 {{ font-size: 16px; color: #1e40af; font-weight: 700; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }}
     .takeaway-box p {{ font-size: 15px; color: #1e3a8a; line-height: 1.8; margin: 0; }}
-    
+
     .alert-box {{ background: #FFFBEB; border: 1px solid #FDE68A; border-left: 5px solid #D97706; border-radius: 12px; padding: 20px 24px; margin: 28px 0; }}
     .alert-box p {{ font-size: 14.5px; color: #92400E; margin: 0; line-height: 1.75; }}
-    
+
     .stats-grid {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin: 28px 0 36px; }}
     .stat-card {{ background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 12px; padding: 20px 16px; text-align: center; }}
     .stat-card .num {{ font-size: 26px; font-weight: 800; color: #1d4ed8; margin-bottom: 4px; }}
     .stat-card .label {{ font-size: 12.5px; color: #64748b; font-weight: 600; text-transform: uppercase; }}
-    
+
     .table-container {{ overflow-x: auto; margin: 24px 0 32px; }}
     .card table {{ width: 100%; border-collapse: collapse; font-size: 13.5px; }}
     .card table th {{ padding: 12px 14px; border: 1px solid #E2E8F0; background: #1E3A8A; color: #fff; font-weight: 600; text-align: left; }}
     .card table td {{ padding: 11px 14px; border: 1px solid #E2E8F0; color: #334155; }}
     .card table tr:nth-child(even) td {{ background: #F8FAFC; }}
     .card table tr:hover td {{ background: #F1F5F9; }}
-    
+
     .cta-box {{ background: #0A1628; border-radius: 14px; padding: 44px 36px; text-align: center; margin: 48px 0; color: #fff; }}
     .cta-box h3 {{ color: #F47B20; font-size: 20px; font-weight: 700; margin-bottom: 12px; }}
     .cta-box p {{ color: #94A3B8; font-size: 15px; margin-bottom: 24px; max-width: 600px; margin-left: auto; margin-right: auto; line-height: 1.7; }}
     .cta-box .btn-cta {{ display: inline-block; padding: 13px 36px; background: #F47B20; color: #fff; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 15px; transition: all 0.2s; box-shadow: 0 4px 14px rgba(244,123,32,0.3); }}
     .cta-box .btn-cta:hover {{ background: #EA580C; transform: translateY(-2px); }}
-    
+
     .faq-section {{ margin-top: 48px; border-top: 2px solid #E2E8F0; padding-top: 36px; }}
     .faq-item {{ padding: 20px 0; border-bottom: 1px solid #F1F5F9; }}
     .faq-item h4 {{ font-size: 16.5px; color: #1E3A8A; font-weight: 700; margin-bottom: 10px; }}
     .faq-item p {{ font-size: 15px; color: #475569; margin: 0; line-height: 1.8; }}
-    
+
     .tags-cloud {{ display: flex; flex-wrap: wrap; gap: 8px; margin-top: 36px; padding-top: 24px; border-top: 1px dashed #E2E8F0; }}
     .tag-pill {{ display: inline-block; padding: 5px 12px; background: #F1F5F9; color: #475569; border-radius: 6px; font-size: 12.5px; text-decoration: none; font-weight: 500; }}
     .tag-pill:hover {{ background: #E2E8F0; color: #1E293B; }}
-    
+
     /* Footer */
     .footer {{ background: #0a1628; margin-top: 80px; }}
     .footer-in {{ max-width: 1200px; margin: 0 auto; padding: 60px 40px 0; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr 1fr; gap: 36px; }}
@@ -227,7 +227,7 @@ zh_html = f"""<!DOCTYPE html>
     .footer-in .brand {{ font-size: 18px; font-weight: 700; color: #f0ece4; margin-bottom: 12px; display: flex; align-items: center; gap: 12px; }}
     .footer-in .brand img {{ border-radius: 4px; }}
     .footer-b {{ border-top: 1px solid rgba(255,255,255,0.06); text-align: center; padding: 24px; font-size: 13px; color: #475569; margin-top: 48px; }}
-    
+
     @media (max-width: 768px) {{
       .hero {{ padding: 120px 20px 80px; }}
       .hero h1 {{ font-size: 26px; }}
@@ -274,7 +274,7 @@ zh_html = f"""<!DOCTYPE html>
 <!-- ARTICLE BODY -->
 <div class="wrap">
   <article class="card">
-    
+
     <!-- 结论先行 -->
     <div class="takeaway-box">
       <h4>💡 结论先行 (Key Takeaways)</h4>
@@ -408,7 +408,7 @@ zh_html = f"""<!DOCTYPE html>
     <h2>二、为什么在发热底座里加电解槽行不通？</h2>
     <p>面对在熏蒸仪中加氢的需求，许多代工厂研发工程师的第一直觉通常是：“能不能在底座加热锅炉里直接塞进一套电解槽？”</p>
     <p>这个思路看似直接，但在实际量产与售后层面却是一条成本与风险极高的死胡同：</p>
-    
+
     <ol>
       <li><strong>水垢在 20~30 小时内迅速糊死电极</strong>：大功率熏蒸仪必须将水快速煮沸。普通自来水中的钙、镁离子在高温环境下会呈指数级结晶析出。运行仅数十小时，电解电极表面便会附着一层厚厚的致密硬水垢，产氢效率断崖式下跌至零。</li>
       <li><strong>高温密闭电解伴生的微量副产物隐患</strong>：密闭受热沸腾的水体在电解过程中极易产生微量臭氧或酸性气体。这些成分一旦随着 50~60℃ 的热蒸汽扑向面部或吸入呼吸道，对娇嫩的皮肤黏膜具有刺激性。</li>
@@ -526,7 +526,7 @@ zh_html = f"""<!DOCTYPE html>
     <!-- FAQ -->
     <div class="faq-section">
       <h2 style="margin-top:0;border:none;padding:0;">常见问题解答 (FAQ)</h2>
-      
+
       <div class="faq-item">
         <h4>为什么在熏蒸仪发热锅炉内直接加装电解槽难以工程量产？</h4>
         <p>大功率锅炉持续沸水会导致自来水中的钙镁离子在高温电极表面极速结垢，运行20-30小时即大幅钝化；且高温密闭电解存在伴生微量臭氧与酸性气体的安全风险；此外在强电底座改动水电路会导致原有CE/CB/FCC电气安全认证全部失效，推高模具与认证成本。</p>
@@ -593,7 +593,7 @@ zh_html = f"""<!DOCTYPE html>
       <h4>全球商务直通</h4>
       <p>合伙人兼 CEO: Martin Chen</p>
       <p>商务邮箱: muqizb@gmail.com</p>
-      <p>业务电话: +86 139 6441 6725</p>
+      <p>业务电话: https://wa.me/8613964416725</p>
       <p>总部基地: 山东省淄博市先进陶瓷产业创新园</p>
     </div>
   </div>
@@ -626,12 +626,12 @@ en_html = f"""<!DOCTYPE html>
   <title>The 'Nespresso Moment' for Beauty Hardware: How Solid-State Hydrogen Unlocks High-Power Steamers Without Retooling | MUQI Tech</title>
   <meta name="description" content="Why in-boiler electrolysis fails in high-power facial steamers and how a wand-mounted solid-state hydrogen chamber enables zero-retooling upgrades, delivering 1000+ ppb molecular hydrogen and recurring consumable revenue.">
   <meta name="keywords" content="Hydrogen Facial Steamer, Beauty Hardware OEM, Solid-State Hydrogen, Molecular Hydrogen Wellness, Razor and Blade Model, Wand-Mounted Chamber, ICR Technology, SAC/TC621, MUQI Tech, Martin Chen">
-  
+
   <link rel="canonical" href="{en_url}">
   <link rel="alternate" hreflang="en" href="{en_url}">
   <link rel="alternate" hreflang="zh-CN" href="https://www.emuqi.com/blog/solid-state-hydrogen-facial-steamer-upgrade.html">
   <link rel="alternate" hreflang="x-default" href="{en_url}">
-  
+
   <meta property="og:type" content="article">
   <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="MUQI Tech">
@@ -643,12 +643,12 @@ en_html = f"""<!DOCTYPE html>
   <meta name="twitter:title" content="The 'Nespresso Moment' for Beauty Hardware: Solid-State Hydrogen Steamer Upgrade">
   <meta name="twitter:description" content="Zero electrical modification, external solid-state hydrogen chamber, and razor-and-blade economics for personal care appliances.">
   <meta name="twitter:image" content="https://www.emuqi.com/assets/images/blog/steamer/hero-steamer-concept.png">
-  
+
   <link rel="stylesheet" href="../style.css?v=20261128">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  
+
   <script type="application/ld+json">
   {{
     "@context": "https://schema.org",
@@ -757,15 +757,15 @@ en_html = f"""<!DOCTYPE html>
     ]
   }}
   </script>
-  
+
   <style>
     *, *::before, *::after {{ margin: 0; padding: 0; box-sizing: border-box; }}
     body {{ font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f5f6f8; color: #1a1a2e; -webkit-font-smoothing: antialiased; }}
-    .hero {{ 
-      background: linear-gradient(135deg, rgba(10,22,40,0.88) 0%, rgba(18,48,94,0.82) 60%, rgba(10,22,40,0.92) 100%), 
-                  url('../assets/images/blog/steamer/hero-steamer-concept.png') center/cover no-repeat; 
-      padding: 160px 40px 100px; 
-      text-align: center; 
+    .hero {{
+      background: linear-gradient(135deg, rgba(10,22,40,0.88) 0%, rgba(18,48,94,0.82) 60%, rgba(10,22,40,0.92) 100%),
+                  url('../assets/images/blog/steamer/hero-steamer-concept.png') center/cover no-repeat;
+      padding: 160px 40px 100px;
+      text-align: center;
     }}
     .hero .badge {{ display: inline-block; padding: 5px 16px; background: rgba(244,123,32,0.25); border: 1px solid rgba(244,123,32,0.6); color: #f47b20; border-radius: 999px; font-size: 13px; font-weight: 700; letter-spacing: 1px; margin-bottom: 18px; text-transform: uppercase; }}
     .hero h1 {{ font-size: 34px; font-weight: 700; color: #fff; letter-spacing: -0.5px; line-height: 1.35; margin-bottom: 18px; text-shadow: 0 2px 12px rgba(0,0,0,0.5); max-width: 980px; margin-left: auto; margin-right: auto; }}
@@ -774,7 +774,7 @@ en_html = f"""<!DOCTYPE html>
     .hero .sub {{ font-size: 16.5px; color: rgba(255,255,255,0.92); max-width: 820px; margin: 0 auto; line-height: 1.75; font-weight: 300; text-shadow: 0 1px 8px rgba(0,0,0,0.4); }}
     .hero .lang-pill {{ display: inline-flex; align-items: center; gap: 6px; padding: 7px 18px; background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.35); color: #fff; border-radius: 999px; text-decoration: none; font-size: 13px; font-weight: 600; margin-top: 26px; transition: all 0.2s; }}
     .hero .lang-pill:hover {{ background: #f47b20; border-color: #f47b20; }}
-    
+
     .wrap {{ max-width: 860px; margin: -48px auto 80px; padding: 0 24px; }}
     .card {{ background: #fff; border-radius: 18px; padding: 56px 48px; box-shadow: 0 4px 24px rgba(0,0,0,0.05); }}
     .card h2 {{ font-size: 23px; color: #1a3a6e; font-weight: 700; margin: 48px 0 20px; line-height: 1.35; border-left: 4px solid #f47b20; padding-left: 14px; }}
@@ -782,44 +782,44 @@ en_html = f"""<!DOCTYPE html>
     .card p {{ font-size: 16px; line-height: 1.85; color: #334155; margin-bottom: 22px; }}
     .card ul, .card ol {{ margin: 0 0 24px 24px; color: #334155; line-height: 1.85; font-size: 15.5px; }}
     .card li {{ margin-bottom: 10px; }}
-    
+
     .card img {{ width: 100%; border-radius: 12px; margin: 32px 0 10px; box-shadow: 0 4px 18px rgba(0,0,0,0.08); display: block; }}
     .card .img-caption {{ font-size: 13px; color: #64748b; text-align: center; margin: 0 0 32px; font-weight: 500; }}
-    
+
     .takeaway-box {{ background: #EFF6FF; border: 1px solid #BFDBFE; border-left: 5px solid #2563eb; border-radius: 12px; padding: 24px 28px; margin-bottom: 36px; }}
     .takeaway-box h4 {{ font-size: 16px; color: #1e40af; font-weight: 700; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }}
     .takeaway-box p {{ font-size: 15px; color: #1e3a8a; line-height: 1.8; margin: 0; }}
-    
+
     .alert-box {{ background: #FFFBEB; border: 1px solid #FDE68A; border-left: 5px solid #D97706; border-radius: 12px; padding: 20px 24px; margin: 28px 0; }}
     .alert-box p {{ font-size: 14.5px; color: #92400E; margin: 0; line-height: 1.75; }}
-    
+
     .stats-grid {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin: 28px 0 36px; }}
     .stat-card {{ background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 12px; padding: 20px 16px; text-align: center; }}
     .stat-card .num {{ font-size: 26px; font-weight: 800; color: #1d4ed8; margin-bottom: 4px; }}
     .stat-card .label {{ font-size: 12.5px; color: #64748b; font-weight: 600; text-transform: uppercase; }}
-    
+
     .table-container {{ overflow-x: auto; margin: 24px 0 32px; }}
     .card table {{ width: 100%; border-collapse: collapse; font-size: 13.5px; }}
     .card table th {{ padding: 12px 14px; border: 1px solid #E2E8F0; background: #1E3A8A; color: #fff; font-weight: 600; text-align: left; }}
     .card table td {{ padding: 11px 14px; border: 1px solid #E2E8F0; color: #334155; }}
     .card table tr:nth-child(even) td {{ background: #F8FAFC; }}
     .card table tr:hover td {{ background: #F1F5F9; }}
-    
+
     .cta-box {{ background: #0A1628; border-radius: 14px; padding: 44px 36px; text-align: center; margin: 48px 0; color: #fff; }}
     .cta-box h3 {{ color: #F47B20; font-size: 20px; font-weight: 700; margin-bottom: 12px; }}
     .cta-box p {{ color: #94A3B8; font-size: 15px; margin-bottom: 24px; max-width: 600px; margin-left: auto; margin-right: auto; line-height: 1.7; }}
     .cta-box .btn-cta {{ display: inline-block; padding: 13px 36px; background: #F47B20; color: #fff; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 15px; transition: all 0.2s; box-shadow: 0 4px 14px rgba(244,123,32,0.3); }}
     .cta-box .btn-cta:hover {{ background: #EA580C; transform: translateY(-2px); }}
-    
+
     .faq-section {{ margin-top: 48px; border-top: 2px solid #E2E8F0; padding-top: 36px; }}
     .faq-item {{ padding: 20px 0; border-bottom: 1px solid #F1F5F9; }}
     .faq-item h4 {{ font-size: 16.5px; color: #1E3A8A; font-weight: 700; margin-bottom: 10px; }}
     .faq-item p {{ font-size: 15px; color: #475569; margin: 0; line-height: 1.8; }}
-    
+
     .tags-cloud {{ display: flex; flex-wrap: wrap; gap: 8px; margin-top: 36px; padding-top: 24px; border-top: 1px dashed #E2E8F0; }}
     .tag-pill {{ display: inline-block; padding: 5px 12px; background: #F1F5F9; color: #475569; border-radius: 6px; font-size: 12.5px; text-decoration: none; font-weight: 500; }}
     .tag-pill:hover {{ background: #E2E8F0; color: #1E293B; }}
-    
+
     /* Footer */
     .footer {{ background: #0a1628; margin-top: 80px; }}
     .footer-in {{ max-width: 1200px; margin: 0 auto; padding: 60px 40px 0; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr 1fr; gap: 36px; }}
@@ -830,7 +830,7 @@ en_html = f"""<!DOCTYPE html>
     .footer-in .brand {{ font-size: 18px; font-weight: 700; color: #f0ece4; margin-bottom: 12px; display: flex; align-items: center; gap: 12px; }}
     .footer-in .brand img {{ border-radius: 4px; }}
     .footer-b {{ border-top: 1px solid rgba(255,255,255,0.06); text-align: center; padding: 24px; font-size: 13px; color: #475569; margin-top: 48px; }}
-    
+
     @media (max-width: 768px) {{
       .hero {{ padding: 120px 20px 80px; }}
       .hero h1 {{ font-size: 26px; }}
@@ -877,7 +877,7 @@ en_html = f"""<!DOCTYPE html>
 <!-- ARTICLE BODY -->
 <div class="wrap">
   <article class="card">
-    
+
     <!-- Key Takeaways -->
     <div class="takeaway-box">
       <h4>💡 Executive Summary / Key Takeaways</h4>
@@ -1011,7 +1011,7 @@ en_html = f"""<!DOCTYPE html>
     <h2>2. The Engineering Dead-End: Why In-Boiler Electrolysis Fails</h2>
     <p>When tasked with adding molecular hydrogen to a facial steamer, the immediate reflex of most electrical engineering teams is straightforward: <em>"Can't we simply drop an electrolytic cell into the boiling chamber?"</em></p>
     <p>While intuitive on paper, mass production audits and warranty data reveal that this approach is an engineering and commercial trap:</p>
-    
+
     <ol>
       <li><strong>Electrode Passivation via Rapid Calcification (20–30 Hours)</strong>: High-power steamers must boil water continuously. When municipal tap water reaches boiling temperatures, dissolved calcium and magnesium ions precipitate exponentially. Within 20 to 30 operating hours, a chalky crust of hard scale covers the platinum-plated titanium electrodes, causing hydrogen generation efficiency to collapse to near zero.</li>
       <li><strong>Electrochemical Byproducts in High-Temperature Enclosures</strong>: Boiling water electrolysis within enclosed chambers carries significant risks of generating trace ozone or acidic hypochlorous species. When dispersed into warm 55°C vapor directed at facial skin and ocular membranes, these volatile byproducts cause severe mucosal irritation.</li>
@@ -1129,7 +1129,7 @@ en_html = f"""<!DOCTYPE html>
     <!-- FAQ -->
     <div class="faq-section">
       <h2 style="margin-top:0;border:none;padding:0;">Frequently Asked Questions (FAQ)</h2>
-      
+
       <div class="faq-item">
         <h4>Why is integrating electrolysis cells inside high-power steamer boilers an engineering dead-end?</h4>
         <p>High-power steamers (500W to 800W+) boil water vigorously, causing dissolved calcium and magnesium ions in tap water to crystallize rapidly onto hot electrode surfaces. Within 20 to 30 operating hours, dense scale completely calcifies the plates, collapsing hydrogen production to near zero. Furthermore, enclosed boiling-water electrolysis risks releasing trace ozone and acidic byproducts into warm facial vapor, while redesigning high-voltage boilers destroys existing CE, FCC, and CB electrical certifications.</p>
@@ -1196,7 +1196,7 @@ en_html = f"""<!DOCTYPE html>
       <h4>Global Executive Direct</h4>
       <p>Partner & CEO: Martin Chen</p>
       <p>Direct Email: muqizb@gmail.com</p>
-      <p>Direct Phone: +86 139 6441 6725</p>
+      <p>Direct Phone: https://wa.me/8613964416725</p>
       <p>HQ: Advanced Ceramics Innovation Park, Zibo, Shandong, China</p>
     </div>
   </div>

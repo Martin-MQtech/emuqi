@@ -31,6 +31,9 @@ BANNED_PATTERNS = [
     ("orp_minus_mv_range", re.compile(r"-[3-9]\d\d\s*(?:to|~|-|–|—)\s*-?\d+\s*mV", re.I)),
     ("free_sample_zh", re.compile(r"免费送样|免费寄样")),
     ("banned_cn_name", re.compile(r"陈滨")),
+    ("exposed_phone_tel", re.compile(r"tel:\+?86[-\s]*139[-\s]*6441[-\s]*6725", re.I)),
+    ("exposed_phone_jsonld", re.compile(r'"telephone"\s*:\s*"[^"]*139[^"]*6725"', re.I)),
+    ("exposed_phone_text", re.compile(r"(?<!wa\.me/)(?<!wa\.me/86)(?:0086|\+?86)?[-\s]*139\s*[-\s]?\s*6\s*[-\s]?\s*441\s*[-\s]?\s*6725")),
 ]
 
 SECRET_PATTERNS = [

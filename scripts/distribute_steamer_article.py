@@ -53,7 +53,7 @@ publisher_block = """
 🌐 <strong>Official Portal:</strong> <a href="https://www.emuqi.com" target="_blank" rel="noopener">www.emuqi.com</a><br>
 🔬 <strong>H2 Wellness Hub:</strong> <a href="https://www.emuqi.com/h2-wellness-hub/" target="_blank" rel="noopener">www.emuqi.com/h2-wellness-hub/</a><br>
 📑 <strong>Original Technical Whitepaper:</strong> <a href="https://www.emuqi.com/blog/solid-state-hydrogen-facial-steamer-upgrade-en.html" target="_blank" rel="noopener">https://www.emuqi.com/blog/solid-state-hydrogen-facial-steamer-upgrade-en.html</a><br>
-📧 <strong>Direct Engineering & Commercial Inquiries:</strong> Martin Chen (Partner & CEO) · <a href="mailto:muqizb@gmail.com">muqizb@gmail.com</a> | WhatsApp: +86 139 6441 6725</p>
+📧 <strong>Direct Engineering & Commercial Inquiries:</strong> Martin Chen (Partner & CEO) · <a href="mailto:muqizb@gmail.com">muqizb@gmail.com</a> | WhatsApp: https://wa.me/8613964416725</p>
 </blockquote>
 """
 
@@ -90,7 +90,7 @@ substack_md = f"""# The "Nespresso Moment" for Beauty Hardware: How Solid-State 
 
 *Bridging the 800W gap between heavy-steam output and pure molecular hydrogen: a zero-electrical-modification concept transforming one-off hardware sales into recurring consumable revenue.*
 
-**By Martin Chen (Partner & CEO, MQ Health Tech)**  
+**By Martin Chen (Partner & CEO, MQ Health Tech)**
 *Published on September 6, 2026*
 
 ---
@@ -184,10 +184,10 @@ Moving from a one-off commoditized hardware sale ($2-$4 OEM margin) to an access
 
 ---
 
-**Published by MQ Health Tech (Shandong MUQI Health Technology Co., Ltd.)**  
-*National High-Tech Enterprise | SAC/TC621 Committee Member*  
-Official Portal: [www.emuqi.com](https://www.emuqi.com) | H2 Wellness Hub: [www.emuqi.com/h2-wellness-hub/](https://www.emuqi.com/h2-wellness-hub/)  
-Direct Engineering & OEM Inquiries: Martin Chen (Partner & CEO) · muqizb@gmail.com | WhatsApp: +86 139 6441 6725
+**Published by MQ Health Tech (Shandong MUQI Health Technology Co., Ltd.)**
+*National High-Tech Enterprise | SAC/TC621 Committee Member*
+Official Portal: [www.emuqi.com](https://www.emuqi.com) | H2 Wellness Hub: [www.emuqi.com/h2-wellness-hub/](https://www.emuqi.com/h2-wellness-hub/)
+Direct Engineering & OEM Inquiries: Martin Chen (Partner & CEO) · muqizb@gmail.com | WhatsApp: https://wa.me/8613964416725
 """
 
 substack_file = os.path.join(DIST_DIR, "substack_steamer_newsletter.md")

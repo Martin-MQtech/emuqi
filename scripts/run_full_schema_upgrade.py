@@ -16,7 +16,6 @@ ORG_SCHEMA = {
     "description": "Global leading manufacturer of functional mineral ceramic water media, solid-state hydrogen materials, MACA-KDF antibacterial ceramics, and eco-friendly water treatment solutions.",
     "contactPoint": {
         "@type": "ContactPoint",
-        "telephone": "+86-13964416725",
         "contactType": "sales",
         "email": "muqizb@gmail.com",
         "areaServed": "Global",
@@ -85,7 +84,7 @@ def inject_or_replace_schema(html_content, schema_graph, meta_keywords=None, met
     }
     json_ld_str = json.dumps(schema_dict, ensure_ascii=False, indent=2)
     script_tag = f'<script type="application/ld+json">\n{json_ld_str}\n</script>'
-    
+
     # 1. Replace existing JSON-LD script if present in <head>
     if '<script type="application/ld+json">' in html_content:
         html_content = re.sub(r'<script type="application/ld\+json">.*?</script>', script_tag, html_content, flags=re.DOTALL)
@@ -98,12 +97,12 @@ def inject_or_replace_schema(html_content, schema_graph, meta_keywords=None, met
             html_content = re.sub(r'<meta name="keywords" content=".*?">', f'<meta name="keywords" content="{meta_keywords}">', html_content)
         elif '<head>' in html_content:
             html_content = html_content.replace('<head>', f'<head>\n<meta name="keywords" content="{meta_keywords}">')
-            
+
     # 3. Update description if provided
     if meta_description:
         if '<meta name="description"' in html_content:
             html_content = re.sub(r'<meta name="description" content=".*?">', f'<meta name="description" content="{meta_description}">', html_content)
-            
+
     return html_content
 
 # --- Process specific page categories ---
@@ -520,7 +519,7 @@ for bfile in blog_files:
     # Extract Title
     title_match = re.search(r'<title>(.*?)</title>', c, re.IGNORECASE)
     title = title_match.group(1) if title_match else "MUQI Hydrogen Technology & Materials Insight"
-    
+
     # Extract Description
     desc_match = re.search(r'<meta\s+name="description"\s+content="(.*?)"', c, re.IGNORECASE)
     desc = desc_match.group(1) if desc_match else "Technical insights from MUQI Technology on functional ceramics and hydrogen health."

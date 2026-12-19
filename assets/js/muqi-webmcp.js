@@ -4,7 +4,7 @@
  * Standard: W3C WebMCP / Agentic Web Protocol
  * Official Domain: https://www.emuqi.com
  * Authority: SAC/TC621 National Antimicrobial Committee Member
- * 
+ *
  * Enriched with Deep Domain Keywords extracted from MUQI Technical Blog:
  * - Biohacking / Gary Brecka Selective Antioxidant Revolution
  * - ICR (Intelligent Controlled Release) Sintered Matrix
@@ -215,7 +215,7 @@
         const ratio = W / V; // g/ml
         const tempFactor = 1.0 + (temp - 25) * 0.015;
         const k = 0.18; // ICR kinetic coefficient
-        
+
         let estimatedPpb = Math.round(1750 * (1 - Math.exp(-k * T * (ratio * 15))) * tempFactor);
         if (estimatedPpb > 1850) estimatedPpb = 1850; // Saturated dissolved H2 at ambient atmospheric pressure
 
@@ -413,7 +413,7 @@
           next_steps: [
             "Email client opened with the RFQ pre-filled to muqizb@gmail.com — send it to reach Martin Chen (Partner & CEO)",
             "No server-side ticket is issued; delivery depends on the generated email being sent",
-            "If the email client did not open, use muqizb@gmail.com or WhatsApp +86 139 6441 6725"
+            "If the email client did not open, use muqizb@gmail.com or WhatsApp https://wa.me/8613964416725"
           ],
           mailto_url: mailtoUrl,
           direct_executive_channel: "muqizb@gmail.com"
@@ -453,7 +453,7 @@
         syncFromPageData: function() {
           // Dynamic Discovery: Parse JSON-LD and data-webmcp-* DOM attributes
           if (typeof document === 'undefined') return;
-          
+
           // 1. Ingest JSON-LD Product & MedicalBusiness Schemas
           const jsonLdScripts = document.querySelectorAll('script[type="application/ld+json"]');
           jsonLdScripts.forEach(script => {

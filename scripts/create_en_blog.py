@@ -31,7 +31,6 @@ en_content = """<!DOCTYPE html>
         "logo": "https://www.emuqi.com/assets/images/logo.jpg",
         "contactPoint": {
           "@type": "ContactPoint",
-          "telephone": "+86-13964416725",
           "contactType": "sales",
           "email": "muqizb@gmail.com"
         },

@@ -93,8 +93,8 @@ def unify_blogs(check=False):
     tpl_footer_zh = tpl_footer_zh.rstrip('\n')
     tpl_header_en = tpl_header_en.rstrip('\n')
     tpl_footer_en = tpl_footer_en.rstrip('\n')
-    tpl_footer_zh_redacted = tpl_footer_zh.replace('      <p style="font-size:14px;color:#94a3b8;margin-bottom:6px">+86-13964416725</p>\n', '')
-    tpl_footer_en_redacted = tpl_footer_en.replace('      <p style="font-size:14px;color:#94a3b8;margin-bottom:6px">+86-13964416725</p>\n', '')
+    tpl_footer_zh_redacted = tpl_footer_zh.replace('      <p style="font-size:14px;color:#94a3b8;margin-bottom:6px">https://wa.me/8613964416725</p>\n', '')
+    tpl_footer_en_redacted = tpl_footer_en.replace('      <p style="font-size:14px;color:#94a3b8;margin-bottom:6px">https://wa.me/8613964416725</p>\n', '')
 
     stale = []
 
