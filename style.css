@@ -415,9 +415,9 @@ header nav > a.nav-store:hover {
 }
 
 header nav > a.nav-contact {
-  min-width: 94px;
+  min-width: 90px;
   justify-content: center;
-  margin-left: 16px !important;
+  margin-left: 10px !important;
   background: #0a1628 !important;
   color: #fff !important;
   box-shadow: 0 4px 12px rgba(10,22,40,.16);
@@ -443,7 +443,7 @@ header nav > a.nav-contact:hover {
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 2px 6px rgba(10, 22, 40, 0.04);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  margin-left: 10px;
+  margin-left: 6px;
   box-sizing: border-box;
   user-select: none;
   transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
@@ -516,6 +516,39 @@ header nav > a.nav-contact:hover {
   background: rgba(10, 22, 40, 0.14);
   margin: 0 1px;
   flex-shrink: 0;
+}
+
+/* Medium desktop viewports (1024px-1200px): tighten header spacing so .lang-pill-switch never clips */
+@media (max-width: 1200px) and (min-width: 821px) {
+  body > header > div,
+  header.site-header > div {
+    padding: 0 14px !important;
+    gap: 8px;
+  }
+  header nav {
+    gap: 1px !important;
+  }
+  header nav > a,
+  header nav > div > a {
+    padding: 6px 7px !important;
+    font-size: 13px !important;
+  }
+  header nav > a.nav-store {
+    min-width: 64px !important;
+    padding: 6px 10px !important;
+  }
+  header nav > a.nav-contact {
+    min-width: 78px !important;
+    margin-left: 6px !important;
+    padding: 6px 10px !important;
+  }
+  .lang-pill-switch {
+    margin-left: 4px !important;
+    padding: 2px 3px 2px 6px !important;
+  }
+  .lang-pill-opt {
+    padding: 0 7px !important;
+  }
 }
 
 /* Backward-compatibility for any legacy dropdown elements */
