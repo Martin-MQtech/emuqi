@@ -44,6 +44,14 @@
       "name": "2026 China Hydrogen Health Industry Research Report (v1.0)",
       "headline": "China's Hydrogen Health Industry Research Report (2026) - Strategic Industry Monograph",
       "description": "Consulting-grade audit of 200+ Chinese manufacturers, clinical trial gaps, and FMCG migration into hydrogen wellness.",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "xpath": [
+          "/html/head/title",
+          "/html/body//h1",
+          "/html/body//*[@id='direct-answer']"
+        ]
+      },
       "url": "https://www.emuqi.com/h2report/",
       "inLanguage": [
         "en",
@@ -137,6 +145,43 @@
           "@type": "DataDownload",
           "encodingFormat": "application/pdf",
           "contentUrl": "https://www.emuqi.com/h2report/downloads/China_Hydrogen_Health_Landscape_ZH.pdf"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does the 2026 China Hydrogen Health Industry Development Research Report cover?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The v1.0 monograph audits 200+ Chinese hydrogen health supply-chain manufacturers, 39 registered clinical trials, and 5,120 global molecular hydrogen publications across China, Japan, and South Korea, analyzing unit economics across hardware vs. consumables and the shift toward FMCG and hydrogen beauty applications."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "In which languages is the 2026 report available for online reading and PDF download?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Both the landing page and the interactive digital reader support four full language editions: English (EN), Japanese (JA), Korean (KO), and Simplified Chinese (ZH), alongside direct full-text PDF downloads."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does the report compare PEM electrolysis hardware against solid-state hydrogen consumables?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The report contrasts one-time electrolytic hardware (long replacement cycles and high customer acquisition cost) with high-frequency solid-state consumables and mineral media (effervescent tablets, filter media, mists, and bath care achieving 38-52% gross margins and recurring repurchase velocity)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can B2B OEM buyers request solid-state hydrogen ceramic samples or engineering consultations?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "B2B appliance brands, water-treatment integrators, and distributors can contact Shandong MUQI Health Technology via the Contact page or WhatsApp Direct Chat to request material samples, SGS test dossiers, and custom cartridge prototyping."
+          }
         }
       ]
     }
@@ -765,12 +810,115 @@ header {
   position: relative;
   border-radius: 10px;
   overflow: hidden;
-  background: #02060d;
+  background: #f8fafc;
+  padding: 10px;
   aspect-ratio: 16 / 11;
   min-height: 200px;
   cursor: pointer;
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  box-shadow: inset 0 0 0 1px rgba(10, 22, 40, 0.06);
   margin-bottom: 0.65rem;
+}
+.h2r-pillar-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.h2r-pillar-link {
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(56, 189, 248, 0.2);
+  background: rgba(255, 255, 255, 0.04);
+  transition: all 0.15s ease;
+  white-space: nowrap;
+}
+.h2r-pillar-link:hover {
+  color: #ffffff;
+  border-color: var(--cyan-bright);
+  background: rgba(56, 189, 248, 0.14);
+}
+.h2r-direct-answer {
+  max-width: 1320px;
+  margin: 0 auto 2.5rem;
+  padding: 1.5rem 1.75rem;
+  background: rgba(12, 24, 45, 0.85);
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  border-left: 4px solid var(--cyan-bright);
+  border-radius: 12px;
+}
+.h2r-direct-answer h2 {
+  font-size: 1.15rem;
+  color: #ffffff;
+  margin-bottom: 0.5rem;
+}
+.h2r-direct-answer p {
+  font-size: 0.95rem;
+  color: #cbd5e1;
+  line-height: 1.7;
+}
+.h2r-b2b-cta {
+  max-width: 1320px;
+  margin: 2.5rem auto;
+  padding: 2rem 2.25rem;
+  background: linear-gradient(135deg, rgba(10, 37, 64, 0.95) 0%, rgba(2, 132, 199, 0.35) 100%);
+  border: 1px solid rgba(56, 189, 248, 0.38);
+  border-radius: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+.h2r-b2b-cta h2 {
+  font-size: 1.35rem;
+  color: #ffffff;
+  margin-bottom: 0.45rem;
+}
+.h2r-b2b-cta p {
+  font-size: 0.92rem;
+  color: #cbd5e1;
+  max-width: 700px;
+}
+.h2r-b2b-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.h2r-faq-wrap {
+  max-width: 1320px;
+  margin: 0 auto 2.5rem;
+}
+.h2r-faq-wrap h2 {
+  font-size: 1.3rem;
+  color: #ffffff;
+  margin-bottom: 1rem;
+}
+.h2r-faq-wrap details {
+  background: rgba(12, 24, 45, 0.78);
+  border: 1px solid rgba(56, 189, 248, 0.2);
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 0.75rem;
+}
+.h2r-faq-wrap summary {
+  font-weight: 700;
+  color: #f1f5f9;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+.h2r-faq-wrap details p {
+  margin-top: 0.65rem;
+  color: #cbd5e1;
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+@media (max-width: 1024px) {
+  .h2r-pillar-bar { display: none; }
 }
 .card-chart-img {
   width: 100%;
@@ -1743,6 +1891,12 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
         <span class="brand-sub">Think Tank</span>
       </a>
       <a href="/" class="back-link" id="nav-back-text">← Back to E-Muqi Home</a>
+      <nav class="h2r-pillar-bar" aria-label="Three-Pillar Solutions">
+        <a href="/solutions-antimicrobial-functional-ceramics.html" class="h2r-pillar-link">Antimicrobial Ceramics</a>
+        <a href="/solutions-medical-dental-food-waterline.html" class="h2r-pillar-link">Medical &amp; Dental</a>
+        <a href="/solutions-hydrogen-agriculture.html" class="h2r-pillar-link">H2 Agriculture</a>
+        <a href="/contact-mqtech-hydrogen-health.html" class="h2r-pillar-link" style="border-color:rgba(244,123,32,0.55);color:#fdba74;">B2B Samples</a>
+      </nav>
     </div>
     
     <div class="nav-right">
@@ -1853,6 +2007,12 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 <!-- MAIN CONTENT SECTION -->
 <div class="section">
   
+  <!-- DIRECT ANSWER BLOCK (GEO / SPEAKABLE) -->
+  <section id="direct-answer" class="h2r-direct-answer" aria-labelledby="direct-answer-heading">
+    <h2 id="direct-answer-heading">Direct Answer: Key Findings of the 2026 China Hydrogen Health Industry Report</h2>
+    <p>Premiered jointly by E-MUQI Global Intelligence (Martin Chen) and BIOCERA (Dr. Jeon Hyoung-tag) at Aquatech China, this 2026 v1.0 strategic monograph audits <strong>200+ Chinese supply-chain manufacturers</strong>, <strong>39 registered clinical trials</strong>, and <strong>5,120 global molecular hydrogen papers</strong> (22.3% authored in China). Its central finding is a decisive commercial divergence: while one-off electrolytic hardware faces high CAC and long replacement cycles, solid-state mineral consumables and hydrogen beauty formats achieve <strong>38–52% gross margins</strong> and recurring repurchase velocity.</p>
+  </section>
+
   <!-- 1. EXECUTIVE INTELLIGENCE HIGHLIGHTS (4 CONSULTING CHARTS) -->
   <div class="section-header">
     <span class="section-tag" id="sec-findings-tag">CORE INTELLIGENCE // 4 PILLARS</span>
@@ -1864,7 +2024,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
     <!-- Card 1 -->
     <div class="card">
       <div class="card-chart-wrap" id="card1-wrap" onclick="openLightbox('assets/charts/chart_pubmed_hydrogen_literature_en.webp', 'Fig 1-2: PubMed Global Literature (5,120 papers) & China 22.3% Share')" role="button" tabindex="0" aria-label="Open full-resolution preview">
-        <img src="assets/charts/chart_pubmed_hydrogen_literature_en-w1600.webp" alt="PubMed Literature Trend" width="3600" height="2025" loading="lazy" decoding="async" id="card1-img" class="card-chart-img" srcset="assets/charts/chart_pubmed_hydrogen_literature_en-w1600.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 80vw, 1200px">
+        <img src="assets/charts/chart_pubmed_hydrogen_literature_en-w1600.webp" alt="PubMed Literature Trend" width="1600" height="900" loading="lazy" decoding="async" id="card1-img" class="card-chart-img" srcset="assets/charts/chart_pubmed_hydrogen_literature_en-w1600.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 80vw, 1200px">
         <span class="card-chart-zoom-badge"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Zoom</span>
       </div>
       <div class="card-chart-caption" id="card1-chart-cap">Fig 1-2: 5,120 Global Papers & Clinical Gap</div>
@@ -1878,7 +2038,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
     <!-- Card 2 -->
     <div class="card">
       <div class="card-chart-wrap" id="card2-wrap" onclick="openLightbox('assets/charts/chart_unit_economics_hardware_vs_consumable_trim_en.webp', 'Fig 4-1: Unit Economics: Hardware vs Consumables')" role="button" tabindex="0" aria-label="Open full-resolution preview">
-        <img src="assets/charts/chart_unit_economics_hardware_vs_consumable_trim_en-w1600.webp" alt="Hardware vs Consumables Economics" width="3498" height="1981" loading="lazy" decoding="async" id="card2-img" class="card-chart-img" srcset="assets/charts/chart_unit_economics_hardware_vs_consumable_trim_en-w1600.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 80vw, 1200px">
+        <img src="assets/charts/chart_unit_economics_hardware_vs_consumable_trim_en-w1600.webp" alt="Hardware vs Consumables Economics" width="1600" height="906" loading="lazy" decoding="async" id="card2-img" class="card-chart-img" srcset="assets/charts/chart_unit_economics_hardware_vs_consumable_trim_en-w1600.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 80vw, 1200px">
         <span class="card-chart-zoom-badge"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Zoom</span>
       </div>
       <div class="card-chart-caption" id="card2-chart-cap">Fig 4-1: Hardware vs Consumable Unit Economics</div>
@@ -1906,7 +2066,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
     <!-- Card 4 -->
     <div class="card">
       <div class="card-chart-wrap" id="card4-wrap" onclick="openLightbox('assets/charts/chart_market_size_tam_sam_som_light_trim_en.webp', 'Fig 3-1: Market Size & Regulatory Benchmarks')" role="button" tabindex="0" aria-label="Open full-resolution preview">
-        <img src="assets/charts/chart_market_size_tam_sam_som_light_trim_en-w1600.webp" alt="TAM SAM SOM Market Size" width="3538" height="1841" loading="lazy" decoding="async" id="card4-img" class="card-chart-img" srcset="assets/charts/chart_market_size_tam_sam_som_light_trim_en-w1600.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 80vw, 1200px">
+        <img src="assets/charts/chart_market_size_tam_sam_som_light_trim_en-w1600.webp" alt="TAM SAM SOM Market Size" width="1600" height="833" loading="lazy" decoding="async" id="card4-img" class="card-chart-img" srcset="assets/charts/chart_market_size_tam_sam_som_light_trim_en-w1600.webp 1600w" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 80vw, 1200px">
         <span class="card-chart-zoom-badge"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg> Zoom</span>
       </div>
       <div class="card-chart-caption" id="card4-chart-cap">Fig 3-1: Market Size TAM/SAM/SOM Projection</div>
@@ -2296,22 +2456,65 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
     </div>
   </div>
 
+  <!-- B2B CONVERSION CTA -->
+  <section class="h2r-b2b-cta" aria-labelledby="h2r-cta-title">
+    <div>
+      <h2 id="h2r-cta-title">Request B2B Samples or Solid-State Hydrogen OEM Consultation</h2>
+      <p>Turn report insights into commercial products. Contact MUQI's Zibo materials engineering team for solid-state hydrogen ceramics, antimicrobial water media, or custom OEM/ODM filter cartridge prototyping.</p>
+    </div>
+    <div class="h2r-b2b-actions">
+      <a href="/contact-mqtech-hydrogen-health.html" class="btn-primary" style="background:#f47b20;border-color:#f47b20;">Request B2B Samples →</a>
+      <a href="/solutions-antimicrobial-functional-ceramics.html" class="btn-secondary">Explore 3-Pillar Solutions</a>
+    </div>
+  </section>
+
+  <!-- FAQ SECTION (1:1 WITH FAQPAGE JSON-LD) -->
+  <section class="h2r-faq-wrap" aria-labelledby="h2r-faq-title">
+    <h2 id="h2r-faq-title">Frequently Asked Questions About the 2026 Report</h2>
+    <details open>
+      <summary>What does the 2026 China Hydrogen Health Industry Development Research Report cover?</summary>
+      <p>The v1.0 monograph audits 200+ Chinese hydrogen health supply-chain manufacturers, 39 registered clinical trials, and 5,120 global molecular hydrogen publications across China, Japan, and South Korea, analyzing unit economics across hardware vs. consumables and the shift toward FMCG and hydrogen beauty applications.</p>
+    </details>
+    <details>
+      <summary>In which languages is the 2026 report available for online reading and PDF download?</summary>
+      <p>Both the landing page and the interactive digital reader support four full language editions: English (EN), Japanese (JA), Korean (KO), and Simplified Chinese (ZH), alongside direct full-text PDF downloads.</p>
+    </details>
+    <details>
+      <summary>How does the report compare PEM electrolysis hardware against solid-state hydrogen consumables?</summary>
+      <p>The report contrasts one-time electrolytic hardware (long replacement cycles and high customer acquisition cost) with high-frequency solid-state consumables and mineral media (effervescent tablets, filter media, mists, and bath care achieving 38-52% gross margins and recurring repurchase velocity).</p>
+    </details>
+    <details>
+      <summary>How can B2B OEM buyers request solid-state hydrogen ceramic samples or engineering consultations?</summary>
+      <p>B2B appliance brands, water-treatment integrators, and distributors can contact Shandong MUQI Health Technology via the <a href="/contact-mqtech-hydrogen-health.html" style="color:#38bdf8;">Contact page</a> or <a href="https://wa.me/8613964416725" target="_blank" rel="noopener noreferrer" style="color:#38bdf8;">WhatsApp Direct Chat</a> to request material samples, SGS test dossiers, and custom cartridge prototyping.</p>
+    </details>
+  </section>
+
 </div>
 
 <!-- FOOTER -->
 </main>
-<footer>
+<footer style="padding:2rem 140px 2rem 2rem">
   <div class="footer-links">
     <a href="/" id="ft-home">E-MUQI Home</a>
+    <span style="opacity:0.3">·</span>
+    <a href="/solutions-antimicrobial-functional-ceramics.html">Antimicrobial Ceramics</a>
+    <span style="opacity:0.3">·</span>
+    <a href="/solutions-medical-dental-food-waterline.html">Medical &amp; Dental</a>
+    <span style="opacity:0.3">·</span>
+    <a href="/solutions-hydrogen-agriculture.html">Hydrogen Agriculture</a>
     <span style="opacity:0.3">·</span>
     <a href="/store.html" id="ft-store">Store</a>
     <span style="opacity:0.3">·</span>
     <a href="/contact-mqtech-hydrogen-health.html" id="ft-contact">Contact MUQI</a>
     <span style="opacity:0.3">·</span>
+    <a href="https://wa.me/8613964416725" target="_blank" rel="noopener noreferrer">WhatsApp Direct Chat</a>
+    <span style="opacity:0.3">·</span>
     <a href="reader/?lang=en" id="ft-reader">Interactive Reader</a>
+    <span style="opacity:0.3">·</span>
+    <a href="/privacy-policy.html">Privacy Policy</a>
   </div>
   <p id="ft-note">E-MUQI Global Intelligence ｜ Independent Analyst Monograph ｜ Aquatech China 2026 (Shanghai) Joint Launch ｜ Contact: muqizb@gmail.com</p>
-  <p style="margin-top:6px;font-size:0.75rem;opacity:0.6">&copy; 2026 E-MUQI. All Rights Reserved. Monograph Title: 2026 China Hydrogen Health Industry Development Research Report (v1.0).</p>
+  <p style="margin-top:6px;font-size:0.75rem;opacity:0.6">&copy; 2026 Shandong MUQI Health Technology Co., Ltd. All Rights Reserved.</p>
 </footer>
 
 <!-- 4K LIGHTBOX MODAL -->
