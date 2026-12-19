@@ -110,6 +110,63 @@
       "publisher": {
         "@id": "https://www.emuqi.com/#organization"
       }
+    },
+    {
+      "@type": "WebPage",
+      "url": "https://www.emuqi.com/zh/",
+      "name": "木齐科技 (MUQI) — 固态氢新材料与功能矿物陶瓷领先制造商",
+      "description": "山东木齐健康科技有限公司专注第三代ICR智控释溶固态氢材料、MACA抗菌陶瓷球与微矿化水处理滤料。",
+      "isPartOf": {
+        "@id": "https://www.emuqi.com/zh/#website"
+      },
+      "about": {
+        "@id": "https://www.emuqi.com/#organization"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "title",
+          "h1",
+          "#direct-answer"
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "木齐科技第三代 ICR 智控释溶固态氢材料如何实现免插电产氢？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ICR（智控释溶）技术将微纳米活性镁矿物晶格烧结于微孔陶瓷基体中，遇水即可平稳释放 1,000–1,500 ppb 微纳米气泡溶解氢并呈现负电位（ORP），无需外接电源或电极模组，水体溶氢半衰期可达 18–24 小时。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "MACA-KDF 抗菌陶瓷球的抑菌率与权威检测标准是什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "作为全国抗菌表面性能标准化技术委员会（SAC/TC621）委员单位，木齐 MACA-KDF 抗菌陶瓷球依据 QB/T 2591-2003 及国家标准，对大肠杆菌、金黄色葡萄球菌等常见致病菌抑菌率 ≥99%，并支持 SGS NSF/ANSI 42 涉水溶出安全检测。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "智能小家电与大健康品牌如何通过木齐材料实现“硬件×耗材”复购升级？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "针对足浴桶、熏蒸仪、净水器与便携水杯等品类，采用固态氢压片、富氢滤芯或外置反应仓方案，无需改动原有高压电路与模具结构，即可将一次性硬件转化为高频复购耗材，降低单机 BOM 成本 35–50%。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "木齐科技支持哪些 OEM/ODM 定制规格与打样周期？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "依托淄博源头烧结窑炉与 37 项专利体系，木齐支持 2–20mm 球径定制、产氢速率与 pH 曲线定制及私模耗材包装，常规评估样品打样周期为 5–22 天，并随批提供检测报告与技术支持。"
+          }
+        }
+      ]
     }
   ]
 }
@@ -144,8 +201,9 @@
       font-weight: 700;
       letter-spacing: -0.5px;
       line-height: 1.3;
-      max-width: 960px;
+      max-width: 980px;
       margin: 0 auto 20px;
+      text-wrap: balance;
       text-shadow: 0 4px 20px rgba(0,0,0,0.5);
     }
     .zh-hero p.sub {
@@ -393,12 +451,39 @@
       gap: 16px;
     }
 
+    .zh-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+    .zh-direct-wrap { max-width: 1160px; margin: 0 auto; padding: 32px 24px 0; }
+    .zh-direct-card { background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #f47b20; border-radius: 12px; padding: 20px 24px; box-shadow: 0 2px 10px rgba(10,22,40,0.03); }
+    .zh-direct-label { font-size: 11.5px; font-weight: 700; letter-spacing: 1px; color: #c2410c; margin-bottom: 8px; }
+    .zh-direct-card p { font-size: 14.5px; line-height: 1.75; color: #334155; margin: 0; }
+    .zh-card-media { aspect-ratio: 4 / 3; background: #f8fafc; border-radius: 12px; overflow: hidden; margin-bottom: 18px; border: 1px solid #e2e8f0; display: flex; align-items: center; justify-content: center; }
+    .zh-card-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .zh-card-media.contain { padding: 12px; }
+    .zh-card-media.contain img { object-fit: contain; }
+    .zh-faq-item { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 20px 24px; box-shadow: 0 4px 12px rgba(10,22,40,0.03); }
+    .zh-faq-item summary { font-size: 16px; font-weight: 700; color: #0a1628; cursor: pointer; list-style: none; display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; line-height: 1.45; }
+    .zh-faq-item summary::-webkit-details-marker { display: none; }
+    .zh-faq-item summary::after { content: "+"; color: #f47b20; font-size: 20px; font-weight: 700; line-height: 1; flex-shrink: 0; }
+    .zh-faq-item[open] summary::after { content: "−"; }
+    .zh-faq-item p { font-size: 14.5px; color: #475569; line-height: 1.75; margin: 12px 0 0; }
+    .zh-related-section { background: #f8fafc; border-top: 1px solid #e2e8f0; padding: 64px 24px; }
+    .zh-related-inner { max-width: 1200px; margin: 0 auto; }
+    .zh-related-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 20px; text-decoration: none; display: flex; flex-direction: column; gap: 8px; transition: border-color 0.15s ease, transform 0.15s ease; }
+    .zh-related-card:hover { border-color: #f47b20; transform: translateY(-2px); }
+    .zh-related-tag { font-size: 11px; font-weight: 700; letter-spacing: 0.8px; color: #f47b20; }
+    .zh-related-title { font-size: 15px; font-weight: 700; color: #0a1628; line-height: 1.4; }
+    .zh-related-desc { font-size: 13px; color: #475569; line-height: 1.6; }
+    .zh-kw-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; padding-top: 20px; border-top: 1px solid #e2e8f0; }
+    .zh-kw-pill { display: inline-block; font-size: 12px; font-weight: 600; color: #334155; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 999px; padding: 5px 12px; }
+
     @media (max-width: 900px) {
-      .zh-trust-wrap { grid-template-columns: repeat(2, 1fr); gap: 24px; }
+      .zh-trust-wrap { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
       .zh-grid-3 { grid-template-columns: 1fr; }
+      .zh-grid-2 { grid-template-columns: 1fr; }
       .zh-footer-wrap { grid-template-columns: 1fr; gap: 32px; }
       .zh-hero h1 { font-size: 30px; }
       .zh-compare-box { padding: 28px 20px; overflow-x: auto; }
+      .zh-footer-bottom-bar { padding-right: 24px !important; padding-left: 24px !important; }
     }
   </style>
 <link rel="preload" as="image" href="../assets/images/hero-bg-w1600.webp" type="image/webp" fetchpriority="high">
@@ -443,8 +528,15 @@
 <a href="/hydrogen-healthhydrogen-foot-bath-tablet.html" onmouseout="this.style.background='transparent';this.style.color='#cbd5e1'" onmouseover="this.style.background='rgba(255,255,255,0.06)';this.style.color='#fff'" style="display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:13.5px;color:#cbd5e1;text-decoration:none;border-radius:8px;transition:all 0.15s"><span>🛁</span> 富氢足浴泡腾片</a>
 </div>
 </div>
-<!-- 4. 解决方案 -->
-<a href="/solutions-hydrogen-agriculture.html" onmouseout="this.style.background='transparent';this.style.color='#4a4a5a'" onmouseover="this.style.background='#0a1628';this.style.color='#fff'" style="font-size:13.5px;font-weight:500;color:#4a4a5a;text-decoration:none;padding:7px 11px;border-radius:8px;transition:all 0.15s;background:transparent;white-space:nowrap;flex-shrink:0">解决方案</a>
+<!-- 4. 解决方案 (三大并行方案矩阵) -->
+<div onmouseout="var t=this;this._ht=setTimeout(function(){t.querySelector('.dd').style.display='none'},400)" onmouseover="var t=this;clearTimeout(this._ht);t.querySelector('.dd').style.display='block'" style="position:relative;flex-shrink:0">
+<a href="/zh/solutions-antimicrobial-functional-ceramics.html" onmouseout="this.style.background='transparent';this.style.color='#4a4a5a'" onmouseover="this.style.background='#0a1628';this.style.color='#fff'" style="font-size:13.5px;font-weight:500;color:#4a4a5a;text-decoration:none;padding:7px 11px;border-radius:8px;transition:all 0.15s;display:flex;align-items:center;gap:4px;background:transparent;white-space:nowrap">解决方案 <svg fill="none" height="5" style="opacity:0.7" viewbox="0 0 10 6" width="9"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path></svg></a>
+<div class="dd" style="display:none;position:absolute;top:100%;left:0;background:#0a1628;border-radius:14px;padding:10px;min-width:270px;box-shadow:0 20px 40px rgba(0,0,0,0.35);border:1px solid rgba(255,255,255,0.08);backdrop-filter:blur(20px);z-index:1000">
+<a href="/zh/solutions-antimicrobial-functional-ceramics.html" onmouseout="this.style.background='transparent';this.style.color='#cbd5e1'" onmouseover="this.style.background='rgba(255,255,255,0.06)';this.style.color='#fff'" style="display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:13.5px;color:#cbd5e1;text-decoration:none;border-radius:8px;transition:all 0.15s"><span>🛡️</span> 抗菌与氢矿复合功能陶瓷</a>
+<a href="/zh/solutions-medical-dental-food-waterline.html" onmouseout="this.style.background='transparent';this.style.color='#cbd5e1'" onmouseover="this.style.background='rgba(255,255,255,0.06)';this.style.color='#fff'" style="display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:13.5px;color:#cbd5e1;text-decoration:none;border-radius:8px;transition:all 0.15s"><span>🦷</span> 医疗口腔与食品水路抑菌</a>
+<a href="/solutions-hydrogen-agriculture.html" onmouseout="this.style.background='transparent';this.style.color='#cbd5e1'" onmouseover="this.style.background='rgba(255,255,255,0.06)';this.style.color='#fff'" style="display:flex;align-items:center;gap:10px;padding:10px 14px;font-size:13.5px;color:#cbd5e1;text-decoration:none;border-radius:8px;transition:all 0.15s;border-top:1px solid rgba(255,255,255,0.06);margin-top:4px"><span>🌱</span> 氢农业科研应用方案</a>
+</div>
+</div>
 <!-- 5. 技术博客 -->
 <a href="/zh/blog/" onmouseout="this.style.background='transparent';this.style.color='#4a4a5a'" onmouseover="this.style.background='#0a1628';this.style.color='#fff'" style="font-size:13.5px;font-weight:500;color:#4a4a5a;text-decoration:none;padding:7px 11px;border-radius:8px;transition:all 0.15s;background:transparent;white-space:nowrap;flex-shrink:0">技术博客</a>
 <!-- 6. 氢健康观察 (H2 Wellness Hub Dropdown) -->
@@ -544,12 +636,21 @@
 </div>
 </div>
 </div>
+<!-- AEO / GEO 核心直答区 -->
+<div style="background:#f8fafc">
+<div class="zh-direct-wrap">
+<section id="direct-answer" class="zh-direct-card" aria-label="木齐科技核心直答摘要">
+<div class="zh-direct-label">核心直答 · 木齐科技 (MUQI Tech) 概览</div>
+<p><strong>山东木齐健康科技有限公司（创立于 2011 年，山东淄博）</strong>是国家级高新技术企业与全国抗菌表面性能标准化技术委员会（SAC/TC621）委员单位，拥有 37 项专利并服务全球 1,800+ B 端客户。公司专注<strong>第三代 ICR 智控释溶固态氢陶瓷滤料</strong>（1,000–1,500 ppb 溶解氢、18–24 小时锁氢半衰期、免插电）、<strong>MACA-KDF 抗菌微孔合金球</strong>（抑菌率 ≥99%）及 <strong>MPH+ 碱化/冷凝水中和材料</strong>，通过 SGS NSF/ANSI 42 涉水溶出检测，为净水家电与大健康品牌提供 OEM/ODM 耗材全案。</p>
+</section>
+</div>
+</div>
 <!-- 上下游产业生态角色分流入口 -->
-<section aria-label="按业务角色进入" style="background:#f8fafc;padding:60px 24px;border-bottom:1px solid #e2e8f0">
+<section aria-label="按业务角色进入" style="background:#f8fafc;padding:52px 24px 60px;border-bottom:1px solid #e2e8f0">
 <div style="max-width:1160px;margin:0 auto">
-<div style="text-align:center;max-width:720px;margin:0 auto 32px">
+<div style="text-align:center;max-width:980px;margin:0 auto 32px">
 <div style="font-size:12px;font-weight:700;color:#f47b20;letter-spacing:1.6px;text-transform:uppercase;margin-bottom:8px">全球固态氢产业生态平台</div>
-<h2 style="font-size:26px;font-weight:700;color:#0a1628;margin:0 0 10px">按您的上下游业务角色，直达专属方案</h2>
+<h2 style="font-size:26px;font-weight:700;color:#0a1628;margin:0 0 10px;text-wrap:balance">按您的上下游业务角色，直达专属方案</h2>
 <p style="font-size:14.5px;color:#475569;margin:0;line-height:1.7">无论您是净水家电制造厂、大健康/直销品牌方、美妆个护 OEM，还是科研与标准合作机构，均可一键进入对应资源通道。</p>
 </div>
 <div class="role-matrix-grid">
@@ -684,42 +785,42 @@
 <div class="zh-grid-3">
 <!-- Card 1: 智能小家电 -->
 <div class="zh-card">
-<div class="zh-card-icon">🛁</div>
+<div class="zh-card-media contain"><img src="../assets/images/foot-bath-1.webp" alt="固态氢足浴泡腾片与智能小家电耗材方案" width="1540" height="792" loading="lazy" decoding="async" /></div>
 <h3>智能小家电 × 耗材共建</h3>
 <p>针对智能足浴桶、面部熏蒸仪、加湿器等成熟品类，以零开模固态氢片剂耗材替代传统劣质发霉草本包，单机年带动 300~800 元耗材复购。</p>
 <a class="zh-card-link" href="/zh/blog/solid-state-hydrogen-foot-spa-consumables.html">阅读足浴耗材深度白皮书 →</a>
 </div>
 <!-- Card 2: 抗菌水路陶瓷 -->
 <div class="zh-card">
-<div class="zh-card-icon">🛡️</div>
+<div class="zh-card-media contain"><img src="../assets/images/maca-kdf-1.webp" alt="MACA-KDF 抗菌微孔合金陶瓷球实拍" width="2316" height="1180" loading="lazy" decoding="async" /></div>
 <h3>MACA-KDF 抗菌微孔合金</h3>
 <p>全国抗菌标委会委员单位背书。长效恒速释放微量银离子，彻底解决扫地机/洗地机污水箱异味发酸及净水二次污染，抑菌率 ≥99%。</p>
 <a class="zh-card-link" href="/zh/blog/antimicrobial-ceramic-balls-home-appliances-icr-technology.html">查看抗菌陶瓷大厂应用白皮书 →</a>
 </div>
 <!-- Card 3: 健康饮水与滤芯 -->
 <div class="zh-card">
-<div class="zh-card-icon">💧</div>
+<div class="zh-card-media contain"><img src="../assets/images/filter-cartridge-1.webp" alt="富氢陶瓷球与净水机末端微孔矿化滤芯" width="1093" height="979" loading="lazy" decoding="async" /></div>
 <h3>富氢陶瓷球与微孔滤芯</h3>
 <p>为净水器厂商、便携随行水杯品牌提供高纯度镁基/硅基产氢球及“元气红芯”复合矿化滤料，持续释放 1000~1500ppb 富氢好水。</p>
 <a class="zh-card-link" href="../hydrogen-generate-ceramic-ball.html">查看富氢陶瓷材料参数 →</a>
 </div>
 <!-- Card 4: 透皮敷贴与护肤 -->
 <div class="zh-card">
-<div class="zh-card-icon">🌿</div>
+<div class="zh-card-media"><img src="../assets/images/hydrogen-face-mask_3.webp" alt="遇水激活固态氢面膜与透皮护肤敷料" width="1280" height="720" loading="lazy" decoding="async" /></div>
 <h3>固态氢透皮敷料与眼贴</h3>
 <p>遇皮肤微汗与水汽即刻释放活性氢分子，深层抗氧消炎。支持面膜基质、眼贴微囊、医用创面敷料与女性微生态片剂 OEM 定制。</p>
 <a class="zh-card-link" href="/zh/blog/hydrogen-patch-opportunity.html">查看固态氢敷贴品类机遇 →</a>
 </div>
 <!-- Card 5: 氢农业与现代养殖 -->
 <div class="zh-card">
-<div class="zh-card-icon">🌾</div>
+<div class="zh-card-media"><img src="../assets/images/agriculture/hydrogen-agriculture-hero.webp" alt="氢农业灌溉与现代水产畜禽生态应用" width="2400" height="1597" loading="lazy" decoding="async" /></div>
 <h3>氢农业水产与畜禽生态</h3>
 <p>富氢水灌溉显著增强作物抗逆性（耐盐碱/干旱），优化反刍动物瘤胃微生态，改善水产养殖溶氧与抗病力，科研论文与实证支持。</p>
 <a class="zh-card-link" href="../solutions-hydrogen-agriculture.html">查看氢农业全链条研究 →</a>
 </div>
 <!-- Card 6: 全球案例与文献库 -->
 <div class="zh-card">
-<div class="zh-card-icon">🔬</div>
+<div class="zh-card-media contain"><img src="../assets/images/product-ceramic-ball.webp" alt="木齐功能矿物陶瓷滤料与全球产业案例中枢" width="1641" height="1185" loading="lazy" decoding="async" /></div>
 <h3>H2 Wellness Hub 产业中枢</h3>
 <p>汇集全球 22+ 氢健康代表企业档案、31+ 前沿临床科研文献与 18 个真实商业案例，为品牌选型与前沿研发提供客观决策底座。</p>
 <a class="zh-card-link" href="/h2-wellness-hub/zh/">进入氢健康产业观察中枢 →</a>
@@ -758,6 +859,58 @@
 </div>
 <div style="text-align:center;margin-top:40px">
 <a class="zh-btn-secondary" href="/zh/blog/" style="background:#0a1628;color:#fff;border:none">进入中文技术专栏目录（全 33 篇） →</a>
+</div>
+</section>
+<!-- 常见工程问答 FAQ (与 FAQPage JSON-LD 1:1 对应) -->
+<section class="zh-section" aria-label="常见问题解答">
+<div class="zh-section-header">
+<span class="zh-section-kicker">Technical FAQ</span>
+<h2 class="zh-section-title" style="max-width:960px;margin:0 auto 14px;text-wrap:balance">固态氢与功能陶瓷常见工程问答</h2>
+<p class="zh-section-desc">直击品牌方与研发工程师在选型、抑菌标准、耗材复购与打样周期中的核心关切。</p>
+</div>
+<div class="zh-grid-2">
+<details class="zh-faq-item" open>
+<summary>木齐科技第三代 ICR 智控释溶固态氢材料如何实现免插电产氢？</summary>
+<p>ICR（智控释溶）技术将微纳米活性镁矿物晶格烧结于微孔陶瓷基体中，遇水即可平稳释放 1,000–1,500 ppb 微纳米气泡溶解氢并呈现负电位（ORP），无需外接电源或电极模组，水体溶氢半衰期可达 18–24 小时。</p>
+</details>
+<details class="zh-faq-item" open>
+<summary>MACA-KDF 抗菌陶瓷球的抑菌率与权威检测标准是什么？</summary>
+<p>作为全国抗菌表面性能标准化技术委员会（SAC/TC621）委员单位，木齐 MACA-KDF 抗菌陶瓷球依据 QB/T 2591-2003 及国家标准，对大肠杆菌、金黄色葡萄球菌等常见致病菌抑菌率 ≥99%，并支持 SGS NSF/ANSI 42 涉水溶出安全检测。</p>
+</details>
+<details class="zh-faq-item">
+<summary>智能小家电与大健康品牌如何通过木齐材料实现“硬件×耗材”复购升级？</summary>
+<p>针对足浴桶、熏蒸仪、净水器与便携水杯等品类，采用固态氢压片、富氢滤芯或外置反应仓方案，无需改动原有高压电路与模具结构，即可将一次性硬件转化为高频复购耗材，降低单机 BOM 成本 35–50%。</p>
+</details>
+<details class="zh-faq-item">
+<summary>木齐科技支持哪些 OEM/ODM 定制规格与打样周期？</summary>
+<p>依托淄博源头烧结窑炉与 37 项专利体系，木齐支持 2–20mm 球径定制、产氢速率与 pH 曲线定制及私模耗材包装，常规评估样品打样周期为 5–22 天，并随批提供检测报告与技术支持。</p>
+</details>
+</div>
+</section>
+<!-- 相关解决方案与关键词索引 -->
+<section class="zh-related-section" aria-label="相关解决方案与技术阅读">
+<div class="zh-related-inner">
+<div class="zh-section-header" style="margin-bottom:32px">
+<span class="zh-section-kicker">Related Solutions &amp; Technical Reading</span>
+<h2 class="zh-section-title" style="max-width:960px;margin:0 auto;text-wrap:balance">三大解决方案支柱与延伸技术阅读</h2>
+</div>
+<div class="zh-grid-3">
+<a href="/zh/solutions-antimicrobial-functional-ceramics.html" class="zh-related-card"><span class="zh-related-tag">解决方案支柱 01</span><span class="zh-related-title">抗菌与氢矿复合功能陶瓷</span><span class="zh-related-desc">面向净水器与家电水路的无机长效抑菌（≥99%）及可控矿化释放陶瓷滤料方案。</span></a>
+<a href="/zh/solutions-medical-dental-food-waterline.html" class="zh-related-card"><span class="zh-related-tag">解决方案支柱 02</span><span class="zh-related-title">医疗口腔与食品水路抑菌</span><span class="zh-related-desc">针对口腔综合治疗台水路（DUWL）、医疗及商用餐饮水路的生物膜抑制与洁净水路方案。</span></a>
+<a href="/solutions-hydrogen-agriculture.html" class="zh-related-card"><span class="zh-related-tag">解决方案支柱 03</span><span class="zh-related-title">氢农业科研应用方案</span><span class="zh-related-desc">面向设施农业灌溉、水培种植与农产保鲜的固态氢水处理与产学研示范项目。</span></a>
+<a href="/zh/solid-state-hydrogen-vs-pem-electrolysis.html" class="zh-related-card"><span class="zh-related-tag">选型深度对比</span><span class="zh-related-title">固态氢 vs PEM 电解 9 维度白皮书</span><span class="zh-related-desc">从 BOM 成本、溶氢半衰期到零改电合规的系统化 B2B 选型指南。</span></a>
+<a href="/zh/dosage-calculator.html" class="zh-related-card"><span class="zh-related-tag">工程计算工具</span><span class="zh-related-title">功能陶瓷滤料投加量在线计算器</span><span class="zh-related-desc">按水体容积、流速与目标 ppb 快速测算滤料装填克重与寿命周期。</span></a>
+<a href="/h2report/?lang=zh" class="zh-related-card"><span class="zh-related-tag">行业权威研报</span><span class="zh-related-title">2026 中国氢健康产业发展研究报告</span><span class="zh-related-desc">全景拆解氢健康市场规模、单位经济模型与 PubMed 临床研究趋势。</span></a>
+</div>
+<div class="zh-kw-row" aria-label="关键词与应用索引">
+<span class="zh-kw-pill">ICR 智控释溶固态氢</span>
+<span class="zh-kw-pill">富氢陶瓷球 OEM</span>
+<span class="zh-kw-pill">MACA-KDF 抗菌陶瓷球</span>
+<span class="zh-kw-pill">MPH+ 冷凝水中和颗粒</span>
+<span class="zh-kw-pill">SAC/TC621 抗菌标委会</span>
+<span class="zh-kw-pill">SGS NSF/ANSI 42</span>
+<span class="zh-kw-pill">智能家电耗材复购方案</span>
+</div>
 </div>
 </section>
 <!-- CONTACT & RFQ SECTION -->
@@ -807,6 +960,8 @@
 <a href="/about-functional-ceramic-ball-water-media-manufacturer.html" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">关于木齐</a>
 <a href="/product-functional-ceramic-materials.html" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">产品中心</a>
 <a href="/hydrogen-health-application.html" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">应用方案</a>
+<a href="/zh/solutions-antimicrobial-functional-ceramics.html" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">抗菌功能陶瓷方案</a>
+<a href="/zh/solutions-medical-dental-food-waterline.html" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">医疗口腔与食品水路</a>
 <a href="/solutions-hydrogen-agriculture.html" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">氢农业方案</a>
 <a href="/zh/blog/" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">技术博客</a>
 <a href="/h2-wellness-hub/zh/" style="display:block;font-size:14px;color:#94a3b8;text-decoration:none;margin-bottom:10px">氢健康观察</a>
@@ -836,13 +991,10 @@
 <p style="font-size:13px;color:#94a3b8;line-height:1.6">全国抗菌表面性能标准化技术委员会<br/><strong style="color:#f47b20">(SAC/TC621)</strong><br/>委员单位</p>
 </div>
 </div>
-<div style="max-width:1200px;margin:0 auto;padding:24px 40px;border-top:1px solid rgba(255,255,255,0.06);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
-<p style="font-size:13px;color:#64748b;margin:0">© 2026 山东木齐健康科技有限公司. 保留所有权利. 专业功能矿物陶瓷材料与固态制氢方案商.</p>
+<div class="zh-footer-bottom-bar" style="max-width:1200px;margin:0 auto;padding:24px 160px 28px 40px;border-top:1px solid rgba(255,255,255,0.06);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+<p style="font-size:13px;color:#64748b;margin:0">© 2026 山东木齐健康科技有限公司 版权所有</p>
 <div style="display:flex;gap:20px;align-items:center;flex-wrap:wrap">
-<a href="/llms.txt" style="font-size:13px;color:#64748b;text-decoration:none">AI 规范 (llms.txt)</a>
-<a href="/llms-full.txt" style="font-size:13px;color:#64748b;text-decoration:none">全知底册 (llms-full.txt)</a>
-<a href="/privacy-policy.html" style="font-size:13px;color:#64748b;text-decoration:none">隐私政策</a>
-<a href="/sitemap.xml" style="font-size:13px;color:#64748b;text-decoration:none">网站地图</a>
+<a href="/privacy-policy.html" style="font-size:13px;color:#94a3b8;text-decoration:none">隐私政策</a>
 </div>
 </div>
 </footer>
