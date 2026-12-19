@@ -60,22 +60,49 @@
 .sol-img-card{background:#fff;border:1px solid #e2e8f0;border-radius:16px;overflow:hidden;box-shadow:0 10px 24px rgba(10,22,40,0.06)}
 .sol-img-card img{width:100%;height:auto;display:block}
 .sol-img-cap{padding:12px 16px;font-size:13px;color:#475569;background:#f8fafc;border-top:1px solid #e2e8f0}
-.sol-grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
-.sol-grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px}
-.sol-card{background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:24px;box-shadow:0 6px 18px rgba(10,22,40,0.04);display:flex;flex-direction:column;gap:10px}
+.sol-grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+@media(max-width:780px){.sol-grid-2{grid-template-columns:1fr}}
+.sol-grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+@media(max-width:960px){.sol-grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.sol-grid-3{grid-template-columns:1fr}}
+.sol-tier-header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:16px 20px;border-radius:14px;background:#f8fafc;border:1px solid #e2e8f0;margin:0 0 22px}
+.sol-tier-header.tier2{background:linear-gradient(135deg,#0a1628 0%,#13294b 100%);border-color:#1e3a5f;color:#f8fafc}
+.sol-tier-head-left{display:flex;align-items:center;gap:14px;min-width:0;flex:1}
+.sol-tier-num{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:12px;background:#1d4ed8;color:#fff;font-size:15px;font-weight:800;flex-shrink:0;box-shadow:0 4px 12px rgba(29,78,216,0.28)}
+.sol-tier-header.tier2 .sol-tier-num{background:#f47b20;box-shadow:0 4px 12px rgba(244,123,32,0.32)}
+.sol-tier-title{font-size:19px;font-weight:800;color:#0a1628;margin:0 0 3px;line-height:1.3}
+.sol-tier-header.tier2 .sol-tier-title{color:#fff}
+.sol-tier-sub{font-size:13.5px;color:#475569;margin:0;line-height:1.5}
+.sol-tier-header.tier2 .sol-tier-sub{color:#cbd5e1}
+.sol-tier-pill{display:inline-flex;align-items:center;padding:6px 14px;border-radius:999px;font-size:12.5px;font-weight:700;background:#dbeafe;color:#1e40af;white-space:nowrap}
+.sol-tier-header.tier2 .sol-tier-pill{background:rgba(244,123,32,0.18);color:#fdba74;border:1px solid rgba(244,123,32,0.45)}
+.sol-card{background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:0;overflow:hidden;box-shadow:0 6px 18px rgba(10,22,40,0.05);display:flex;flex-direction:column;transition:transform .18s ease,box-shadow .18s ease}
+.sol-card:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(10,22,40,0.10)}
 .sol-card.frontier{background:linear-gradient(180deg,#0a1628 0%,#10203a 100%);border-color:#1e3a5f;color:#e2e8f0}
 .sol-card.frontier h3{color:#fff}
 .sol-card.frontier p{color:#cbd5e1}
-.sol-badge{display:inline-block;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700;width:fit-content}
-.sol-badge.tier1{background:#dbeafe;color:#1e40af}
-.sol-badge.tier2{background:rgba(244,123,32,0.2);color:#fdba74;border:1px solid rgba(244,123,32,0.45)}
-.sol-card h3{font-size:19px;font-weight:700;color:#0a1628;margin:4px 0}
+.sol-card-media{position:relative;aspect-ratio:16/9;overflow:hidden;background:#0a1628}
+.sol-card-media img{width:100%;height:100%;object-fit:cover;display:block}
+.sol-card-body{padding:22px 24px 24px;display:flex;flex-direction:column;gap:12px;flex:1}
+.sol-badge{display:inline-block;padding:5px 12px;border-radius:999px;font-size:12px;font-weight:700;width:fit-content}
+.sol-card-media .sol-badge{position:absolute;left:14px;bottom:12px;z-index:2;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 4px 12px rgba(0,0,0,0.28)}
+.sol-badge.tier1{background:rgba(10,22,40,0.78);color:#fff;border:1px solid rgba(255,255,255,0.22)}
+.sol-badge.tier2{background:rgba(10,22,40,0.82);color:#fdba74;border:1px solid rgba(244,123,32,0.55)}
+.sol-card h3{font-size:19px;font-weight:700;color:#0a1628;margin:0;line-height:1.35}
 .sol-card p{font-size:14.8px;line-height:1.7;color:#334155;margin:0}
-.sol-card ul{margin:4px 0 0;padding-left:18px;font-size:14px;line-height:1.65;color:#334155}
+.sol-card ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:7px;font-size:14px;line-height:1.6;color:#334155}
+.sol-card ul li{position:relative;padding-left:20px}
+.sol-card ul li::before{content:"✓";position:absolute;left:0;top:0;color:#1d4ed8;font-weight:800}
 .sol-card.frontier ul{color:#cbd5e1}
-.sol-link{display:inline-flex;align-items:center;gap:6px;margin-top:auto;padding-top:10px;font-size:14px;font-weight:700;color:#1d4ed8;text-decoration:none}
-.sol-card.frontier .sol-link{color:#fdba74}
+.sol-card.frontier ul li::before{content:"◆";color:#f47b20;font-size:11px;top:2px}
+.sol-link{display:inline-flex;align-items:center;gap:6px;margin-top:auto;padding-top:12px;border-top:1px solid #eef2f7;font-size:14px;font-weight:700;color:#1d4ed8;text-decoration:none}
+.sol-card.frontier .sol-link{color:#fdba74;border-top-color:rgba(255,255,255,0.12)}
 .sol-link:hover{text-decoration:underline}
+.sol-kw-section{background:#f8fafc;border:1px solid #e2e8f0;border-radius:16px;padding:24px 26px;margin:28px 0}
+.sol-kw-section h2{font-size:18px;font-weight:800;color:#0a1628;margin:0 0 6px}
+.sol-kw-section p{font-size:13.5px;color:#475569;margin:0 0 14px;line-height:1.6}
+.sol-kw-list{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.sol-kw-pill{display:inline-flex;align-items:center;padding:6px 12px;border-radius:999px;background:#fff;border:1px solid #cbd5e1;color:#1e293b;font-size:12.5px;font-weight:600;line-height:1.3}
 .sol-table-wrap{overflow-x:auto;border:1px solid #cbd5e1;border-radius:14px;background:#fff;box-shadow:0 6px 16px rgba(10,22,40,0.04)}
 .sol-table{width:100%;border-collapse:collapse;font-size:14.2px;min-width:740px}
 .sol-table th{background:#0a1628;color:#fff;text-align:left;padding:13px 15px;font-weight:700;white-space:nowrap}
@@ -159,6 +186,15 @@
       "@id": "https://www.emuqi.com/solutions-antimicrobial-functional-ceramics.html#article",
       "headline": "Antimicrobial & Hydrogen-Mineral Ceramic Solutions | MUQI",
       "description": "Non-electric microporous antimicrobial & hydrogen-mineral functional ceramics (GB 21551 / ISO 22196, ≥99%). Proven appliance OEM & PSA H2 R&D by MUQI.",
+      "keywords": "Antimicrobial ceramic balls, solid-state hydrogen mineral filter, GB 21551, ISO 22196, MUQI Inside, PSA hydrogen purification ceramics, ALK PEM ceramic demister, AI data center liquid cooling CDU biofouling, semiconductor CMP ceramic ultrafiltration membrane, MPH+ condensate neutralizer",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "xpath": [
+          "/html/head/title",
+          "/html/body//h1",
+          "/html/body//*[@id='direct-answer']"
+        ]
+      },
       "author": {
         "@id": "https://www.emuqi.com/#author-martin"
       },
@@ -387,90 +423,143 @@
       <p class="sol-sec-lead">To keep procurement and R&amp;D boundaries transparent, MUQI clearly separates mature mass-production scenarios available for immediate 5–22 day sampling from 2027 frontier industrial co-development programs.</p>
     </div>
 
-    <h3 style="font-size:20px;color:#0a1628;margin:0 0 16px">Dimension 1 — Tier-1 Proven Commercial &amp; OEM Deployment (Mass-Production Ready)</h3>
-    <div class="sol-grid-2" style="margin-bottom:34px">
+    <div class="sol-tier-header">
+      <div class="sol-tier-head-left">
+        <span class="sol-tier-num">01</span>
+        <div>
+          <h3 class="sol-tier-title">Tier 1 · Proven Commercial OEM Deployment</h3>
+          <p class="sol-tier-sub">Mass-production ready ceramic media &amp; drop-in filter modules for immediate appliance and POU integration.</p>
+        </div>
+      </div>
+      <span class="sol-tier-pill">5–22 Day Sampling</span>
+    </div>
+    <div class="sol-grid-2" style="margin-bottom:38px">
       <article class="sol-card">
-        <span class="sol-badge tier1">Tier 1 · Mass Production</span>
-        <h3>Smart Home Appliance Full Water Loops</h3>
-        <p>Long-acting antimicrobial ceramic modules engineered for clean/dirty water tanks in wet-dry floor washers, robot vacuum base stations, washing machine inlets/drains, humidifiers, ice makers, coffee machines, smart toilets, and refrigerator deodorization zones.</p>
-        <ul>
-          <li>Patent ZL 2022 1 0958043.5 core-shell Ag + MACA-KDF</li>
-          <li>Targets GB 21551 &amp; ISO 22196 (≥99% conservative rate)</li>
-          <li>Zero chalking to protect precision micro-valves &amp; pumps</li>
-        </ul>
-        <a class="sol-link" href="/solutions-antimicrobial-functional-ceramics/smart-appliance-water-loop-antimicrobial.html">Read Appliance Water-Loop Deep Dive →</a>
+        <div class="sol-card-media">
+          <img src="/assets/images/solutions/sol_p2_appliances.webp" srcset="/assets/images/solutions/sol_p2_appliances-w480.webp 480w, /assets/images/solutions/sol_p2_appliances-w800.webp 800w, /assets/images/solutions/sol_p2_appliances.webp 1200w" sizes="(max-width: 780px) 100vw, 50vw" alt="Smart home appliance full water loop antimicrobial ceramic media integration" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="sol-badge tier1">Tier 1 · Mass Production</span>
+        </div>
+        <div class="sol-card-body">
+          <h3>Smart Home Appliance Full Water Loops</h3>
+          <p>Long-acting antimicrobial ceramic modules engineered for clean/dirty water tanks in wet-dry floor washers, robot vacuum base stations, washing machine inlets/drains, humidifiers, ice makers, coffee machines, smart toilets, and refrigerator deodorization zones.</p>
+          <ul>
+            <li>Patent ZL 2022 1 0958043.5 core-shell Ag + MACA-KDF</li>
+            <li>Targets GB 21551 &amp; ISO 22196 (≥99% conservative rate)</li>
+            <li>Zero chalking to protect precision micro-valves &amp; pumps</li>
+          </ul>
+          <a class="sol-link" href="/solutions-antimicrobial-functional-ceramics/smart-appliance-water-loop-antimicrobial.html">Read Appliance Water-Loop Deep Dive →</a>
+        </div>
       </article>
 
       <article class="sol-card">
-        <span class="sol-badge tier1">Tier 1 · Mass Production</span>
-        <h3>POU / RO Post-Filter Composite Media</h3>
-        <p>Three-in-one ceramic composite combining stagnant-water antibacterial defense, solid-state hydrogen generation, and metasilicate micro-mineralization (ZL 2015 1 0456288.8) inside standard inline T33, pitcher, or under-sink RO post-cartridges.</p>
-        <ul>
-          <li>Prevents overnight colony count spikes inside mineral housings</li>
-          <li>Zero electricity, zero electrolysis plate scaling, hot/cold tolerant</li>
-          <li>Custom grain sizing (2–8 mm) for OEM cartridge pressure-drop budgets</li>
-        </ul>
-        <a class="sol-link" href="/solutions-antimicrobial-functional-ceramics/composite-antibacterial-hydrogen-mineral-filtration.html">Read Composite Filtration Deep Dive →</a>
+        <div class="sol-card-media">
+          <img src="/assets/images/filter-cartridge-1.webp" alt="POU and RO post-filter three-in-one antibacterial hydrogen mineral composite cartridge" width="1093" height="979" loading="lazy" decoding="async">
+          <span class="sol-badge tier1">Tier 1 · Mass Production</span>
+        </div>
+        <div class="sol-card-body">
+          <h3>POU / RO Post-Filter Composite Media</h3>
+          <p>Three-in-one ceramic composite combining stagnant-water antibacterial defense, solid-state hydrogen generation, and metasilicate micro-mineralization (ZL 2015 1 0456288.8) inside standard inline T33, pitcher, or under-sink RO post-cartridges.</p>
+          <ul>
+            <li>Prevents overnight colony count spikes inside mineral housings</li>
+            <li>Zero electricity, zero electrolysis plate scaling, hot/cold tolerant</li>
+            <li>Custom grain sizing (2–8 mm) for OEM cartridge pressure-drop budgets</li>
+          </ul>
+          <a class="sol-link" href="/solutions-antimicrobial-functional-ceramics/composite-antibacterial-hydrogen-mineral-filtration.html">Read Composite Filtration Deep Dive →</a>
+        </div>
       </article>
 
       <article class="sol-card">
-        <span class="sol-badge tier1">Tier 1 · Mass Production</span>
-        <h3>HVAC &amp; Condensing Boiler MPH+ Neutralization</h3>
-        <p>MPH+ long-acting alkaline condensate neutralizer ceramic pellets (ZL 2023 1 1301654.3, SGS 19-item hygiene tested) continuously buffer corrosive pH 3.0–4.5 flue-gas condensate into safe municipal discharge ranges without sludging or clumping.</p>
-        <ul>
-          <li>Outperforms raw limestone chips that cake and channel</li>
-          <li>Zero power consumption inside compact inline neutralizer boxes</li>
-          <li>Ready for residential &amp; commercial condensing boiler OEMs</li>
-        </ul>
-        <a class="sol-link" href="/mph-condensate-neutralizer.html">View MPH+ Condensate Technical Spec →</a>
+        <div class="sol-card-media">
+          <img src="/assets/images/solutions/sol_p2_hvac.webp" srcset="/assets/images/solutions/sol_p2_hvac-w480.webp 480w, /assets/images/solutions/sol_p2_hvac-w800.webp 800w, /assets/images/solutions/sol_p2_hvac.webp 1200w" sizes="(max-width: 780px) 100vw, 50vw" alt="HVAC and condensing boiler MPH+ alkaline condensate neutralization ceramic pellets" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="sol-badge tier1">Tier 1 · Mass Production</span>
+        </div>
+        <div class="sol-card-body">
+          <h3>HVAC &amp; Condensing Boiler MPH+ Neutralization</h3>
+          <p>MPH+ long-acting alkaline condensate neutralizer ceramic pellets (ZL 2023 1 1301654.3, SGS 19-item hygiene tested) continuously buffer corrosive pH 3.0–4.5 flue-gas condensate into safe municipal discharge ranges without sludging or clumping.</p>
+          <ul>
+            <li>Outperforms raw limestone chips that cake and channel</li>
+            <li>Zero power consumption inside compact inline neutralizer boxes</li>
+            <li>Ready for residential &amp; commercial condensing boiler OEMs</li>
+          </ul>
+          <a class="sol-link" href="/mph-condensate-neutralizer.html">View MPH+ Condensate Technical Spec →</a>
+        </div>
       </article>
 
       <article class="sol-card">
-        <span class="sol-badge tier1">Tier 1 · Mass Production</span>
-        <h3>Pet Circulating Water Fountain Anti-Slime Modules</h3>
-        <p>Non-leaching microporous antimicrobial ceramic inserts designed for circulating pet water bowls and smart dispensers, curbing slippery bowl biofilm and odor between filter changes without harsh chemical biocides.</p>
-        <ul>
-          <li>Low ion migration suitable for continuous pet-water contact</li>
-          <li>Pairs cleanly with activated carbon &amp; ion-exchange resin layers</li>
-          <li>Fast 5–22 day drop-in cage or sachet prototyping</li>
-        </ul>
-        <a class="sol-link" href="/maca-kdf-antibacterial-ceramic-ball.html">Explore MACA-KDF Media Details →</a>
+        <div class="sol-card-media">
+          <img src="/assets/images/agriculture/category-companion.webp" alt="Pet circulating water fountain anti-slime antimicrobial ceramic media module" width="1920" height="1649" loading="lazy" decoding="async">
+          <span class="sol-badge tier1">Tier 1 · Mass Production</span>
+        </div>
+        <div class="sol-card-body">
+          <h3>Pet Circulating Water Fountain Anti-Slime Modules</h3>
+          <p>Non-leaching microporous antimicrobial ceramic inserts designed for circulating pet water bowls and smart dispensers, curbing slippery bowl biofilm and odor between filter changes without harsh chemical biocides.</p>
+          <ul>
+            <li>Low ion migration suitable for continuous pet-water contact</li>
+            <li>Pairs cleanly with activated carbon &amp; ion-exchange resin layers</li>
+            <li>Fast 5–22 day drop-in cage or sachet prototyping</li>
+          </ul>
+          <a class="sol-link" href="/maca-kdf-antibacterial-ceramic-ball.html">Explore MACA-KDF Media Details →</a>
+        </div>
       </article>
     </div>
 
-    <h3 style="font-size:20px;color:#0a1628;margin:0 0 16px">Dimension 2 — Tier-2 2027 Frontier Co-R&amp;D &amp; Cross-Industry Partnering</h3>
+    <div class="sol-tier-header tier2">
+      <div class="sol-tier-head-left">
+        <span class="sol-tier-num">02</span>
+        <div>
+          <h3 class="sol-tier-title">Tier 2 · 2027 Frontier Industrial Co-R&amp;D</h3>
+          <p class="sol-tier-sub">Open bench-scale &amp; pilot-skid co-development for hydrogen energy, AI liquid cooling &amp; semiconductor water streams.</p>
+        </div>
+      </div>
+      <span class="sol-tier-pill">Joint Validation</span>
+    </div>
     <div class="sol-grid-3">
       <article class="sol-card frontier">
-        <span class="sol-badge tier2">Tier 2 · 2027 Co-R&amp;D</span>
-        <h3>PSA Hydrogen Purification &amp; ALK/PEM Demister Ceramics</h3>
-        <p>Leveraging Zibo's advanced ceramic kiln capability to co-develop high-crush-strength PSA hydrogen purification bed support balls, deoxygenation/dehydration ceramic carriers, alkali-resistant ALK/PEM electrolyzer demister elements, and gradient porous palladium-membrane supports.</p>
-        <ul>
-          <li>Strictly separate from consumer hydrogen wellness materials</li>
-          <li>Open for joint bench-scale &amp; pilot-skid validation with H2 equipment OEMs</li>
-        </ul>
-        <a class="sol-link" href="/solutions-antimicrobial-functional-ceramics/psa-hydrogen-purification-industrial-ceramics.html">View PSA &amp; Electrolyzer Co-R&amp;D Brief →</a>
+        <div class="sol-card-media">
+          <img src="/assets/images/blog/zibo-hydrogen-chamber-2026/fig02_creator_dry_vacuum.webp" alt="Industrial PSA hydrogen purification and ALK PEM electrolyzer ceramic demister equipment" width="1600" height="1000" loading="lazy" decoding="async">
+          <span class="sol-badge tier2">Tier 2 · 2027 Co-R&amp;D</span>
+        </div>
+        <div class="sol-card-body">
+          <h3>PSA Hydrogen Purification &amp; ALK/PEM Demister Ceramics</h3>
+          <p>Leveraging Zibo's advanced ceramic kiln capability to co-develop high-crush-strength PSA hydrogen purification bed support balls, deoxygenation/dehydration ceramic carriers, alkali-resistant ALK/PEM electrolyzer demister elements, and gradient porous palladium-membrane supports.</p>
+          <ul>
+            <li>Strictly separate from consumer hydrogen wellness materials</li>
+            <li>Open for joint bench-scale &amp; pilot-skid validation with H2 equipment OEMs</li>
+          </ul>
+          <a class="sol-link" href="/solutions-antimicrobial-functional-ceramics/psa-hydrogen-purification-industrial-ceramics.html">View PSA &amp; Electrolyzer Co-R&amp;D Brief →</a>
+        </div>
       </article>
 
       <article class="sol-card frontier">
-        <span class="sol-badge tier2">Tier 2 · 2027 Co-R&amp;D</span>
-        <h3>AI Data Center Liquid Cooling (CDU) Anti-Biofouling</h3>
-        <p>Ultra-low-leaching, non-conductive-impact ceramic antimicrobial bypass modules engineered to suppress biological fouling and microbiologically influenced corrosion (MIC) inside high-heat-density secondary liquid-cooling loops without altering dielectric conductivity specs.</p>
-        <ul>
-          <li>Targets closed-loop CDU &amp; cold-plate micro-channel longevity</li>
-          <li>Joint ion-leaching &amp; conductivity stability test protocol available</li>
-        </ul>
-        <a class="sol-link" href="/solutions-antimicrobial-functional-ceramics/liquid-cooling-cmp-industrial-water-ceramics.html">View Liquid Cooling Co-R&amp;D Brief →</a>
+        <div class="sol-card-media">
+          <img src="/assets/images/maca-kdf-2.webp" alt="Ultra-low-leaching antimicrobial ceramic media for AI data center liquid cooling CDU loops" width="1720" height="844" loading="lazy" decoding="async">
+          <span class="sol-badge tier2">Tier 2 · 2027 Co-R&amp;D</span>
+        </div>
+        <div class="sol-card-body">
+          <h3>AI Data Center Liquid Cooling (CDU) Anti-Biofouling</h3>
+          <p>Ultra-low-leaching, non-conductive-impact ceramic antimicrobial bypass modules engineered to suppress biological fouling and microbiologically influenced corrosion (MIC) inside high-heat-density secondary liquid-cooling loops without altering dielectric conductivity specs.</p>
+          <ul>
+            <li>Targets closed-loop CDU &amp; cold-plate micro-channel longevity</li>
+            <li>Joint ion-leaching &amp; conductivity stability test protocol available</li>
+          </ul>
+          <a class="sol-link" href="/solutions-antimicrobial-functional-ceramics/liquid-cooling-cmp-industrial-water-ceramics.html">View Liquid Cooling Co-R&amp;D Brief →</a>
+        </div>
       </article>
 
       <article class="sol-card frontier">
-        <span class="sol-badge tier2">Tier 2 · 2027 Co-R&amp;D</span>
-        <h3>Semiconductor CMP Wastewater Ceramic UF &amp; Micro-Electrolysis</h3>
-        <p>Abrasion-resistant inorganic ceramic ultrafiltration membranes and micro-electrolysis catalytic fillers (ZL 2016 1 0473673.8) engineered for high-solids silica/alumina CMP polishing slurry wastewater and refractory industrial organic streams.</p>
-        <ul>
-          <li>High mechanical wear resistance against sub-micron abrasive slurries</li>
-          <li>Inviting fab water-reclaim integrators &amp; research institutes to pilot</li>
-        </ul>
-        <a class="sol-link" href="/solutions-antimicrobial-functional-ceramics/liquid-cooling-cmp-industrial-water-ceramics.html">View CMP Wastewater Co-R&amp;D Brief →</a>
+        <div class="sol-card-media">
+          <img src="/assets/images/blog/standards-ip-platform/fig04_lab_tour.webp" alt="MUQI ceramic R&D lab testing semiconductor CMP wastewater ceramic ultrafiltration membranes" width="1920" height="1280" loading="lazy" decoding="async">
+          <span class="sol-badge tier2">Tier 2 · 2027 Co-R&amp;D</span>
+        </div>
+        <div class="sol-card-body">
+          <h3>Semiconductor CMP Wastewater Ceramic UF &amp; Micro-Electrolysis</h3>
+          <p>Abrasion-resistant inorganic ceramic ultrafiltration membranes and micro-electrolysis catalytic fillers (ZL 2016 1 0473673.8) engineered for high-solids silica/alumina CMP polishing slurry wastewater and refractory industrial organic streams.</p>
+          <ul>
+            <li>High mechanical wear resistance against sub-micron abrasive slurries</li>
+            <li>Inviting fab water-reclaim integrators &amp; research institutes to pilot</li>
+          </ul>
+          <a class="sol-link" href="/solutions-antimicrobial-functional-ceramics/liquid-cooling-cmp-industrial-water-ceramics.html">View CMP Wastewater Co-R&amp;D Brief →</a>
+        </div>
       </article>
     </div>
   </section>
@@ -555,39 +644,51 @@
     </div>
     <div class="sol-grid-2">
       <article class="sol-card">
-        <div class="sol-img-card" style="margin-bottom:8px">
+        <div class="sol-card-media">
           <img src="/assets/images/maca-kdf-1.webp" alt="MACA-KDF microporous antibacterial ceramic balls macro view" width="2316" height="1180" loading="lazy" decoding="async">
+          <span class="sol-badge tier1">01 · Appliance OEM</span>
         </div>
-        <h3>01 · Smart Appliance Water-Loop Antimicrobial</h3>
-        <p>Core-shell silver ceramics (ZL 2022 1 0958043.5) vs. conventional chalking beads for wet-dry vacuums, robot docks, humidifiers, ice makers, and washers.</p>
-        <a class="sol-link" href="/solutions-antimicrobial-functional-ceramics/smart-appliance-water-loop-antimicrobial.html">Open Engineering Page →</a>
+        <div class="sol-card-body">
+          <h3>01 · Smart Appliance Water-Loop Antimicrobial</h3>
+          <p>Core-shell silver ceramics (ZL 2022 1 0958043.5) vs. conventional chalking beads for wet-dry vacuums, robot docks, humidifiers, ice makers, and washers.</p>
+          <a class="sol-link" href="/solutions-antimicrobial-functional-ceramics/smart-appliance-water-loop-antimicrobial.html">Open Engineering Page →</a>
+        </div>
       </article>
 
       <article class="sol-card">
-        <div class="sol-img-card" style="margin-bottom:8px">
+        <div class="sol-card-media">
           <img src="/assets/images/filter-cartridge-1.webp" alt="Composite antibacterial hydrogen and metasilicate mineral water filter cartridge" width="1093" height="979" loading="lazy" decoding="async">
+          <span class="sol-badge tier1">02 · POU / RO Filter</span>
         </div>
-        <h3>02 · Composite Antibacterial + Hydrogen + Mineral Filtration</h3>
-        <p>Solving stagnant-water colony spikes in POU and post-RO filter cartridges with zero-electricity three-in-one ceramic architecture.</p>
-        <a class="sol-link" href="/solutions-antimicrobial-functional-ceramics/composite-antibacterial-hydrogen-mineral-filtration.html">Open Engineering Page →</a>
+        <div class="sol-card-body">
+          <h3>02 · Composite Antibacterial + Hydrogen + Mineral Filtration</h3>
+          <p>Solving stagnant-water colony spikes in POU and post-RO filter cartridges with zero-electricity three-in-one ceramic architecture.</p>
+          <a class="sol-link" href="/solutions-antimicrobial-functional-ceramics/composite-antibacterial-hydrogen-mineral-filtration.html">Open Engineering Page →</a>
+        </div>
       </article>
 
       <article class="sol-card">
-        <div class="sol-img-card" style="margin-bottom:8px">
+        <div class="sol-card-media">
           <img src="/assets/images/blog/standards-ip-platform/fig04_lab_tour.webp" alt="MUQI ceramic R&D laboratory and material characterization facility in Zibo" width="1920" height="1280" loading="lazy" decoding="async">
+          <span class="sol-badge tier2">03 · 2027 Co-R&amp;D</span>
         </div>
-        <h3>03 · 2027 Co-R&amp;D: PSA H2 Purification &amp; Electrolyzer Ceramics</h3>
-        <p>High-strength PSA support balls, deoxygenation/dehydration carriers, ALK/PEM demisters, and palladium-membrane ceramic supports.</p>
-        <a class="sol-link" href="/solutions-antimicrobial-functional-ceramics/psa-hydrogen-purification-industrial-ceramics.html">Open Co-R&amp;D Page →</a>
+        <div class="sol-card-body">
+          <h3>03 · 2027 Co-R&amp;D: PSA H2 Purification &amp; Electrolyzer Ceramics</h3>
+          <p>High-strength PSA support balls, deoxygenation/dehydration carriers, ALK/PEM demisters, and palladium-membrane ceramic supports.</p>
+          <a class="sol-link" href="/solutions-antimicrobial-functional-ceramics/psa-hydrogen-purification-industrial-ceramics.html">Open Co-R&amp;D Page →</a>
+        </div>
       </article>
 
       <article class="sol-card">
-        <div class="sol-img-card" style="margin-bottom:8px">
+        <div class="sol-card-media">
           <img src="/assets/images/mph-condensate.webp" alt="Industrial functional ceramic pellets engineered for demanding water chemistry" width="400" height="480" loading="lazy" decoding="async">
+          <span class="sol-badge tier2">04 · 2027 Co-R&amp;D</span>
         </div>
-        <h3>04 · 2027 Co-R&amp;D: AI Liquid Cooling &amp; CMP Wastewater</h3>
-        <p>Ultra-low-leaching anti-biofouling/MIC ceramic modules for AI data center CDUs and wear-resistant ceramic UF membranes for semiconductor CMP slurry.</p>
-        <a class="sol-link" href="/solutions-antimicrobial-functional-ceramics/liquid-cooling-cmp-industrial-water-ceramics.html">Open Co-R&amp;D Page →</a>
+        <div class="sol-card-body">
+          <h3>04 · 2027 Co-R&amp;D: AI Liquid Cooling &amp; CMP Wastewater</h3>
+          <p>Ultra-low-leaching anti-biofouling/MIC ceramic modules for AI data center CDUs and wear-resistant ceramic UF membranes for semiconductor CMP slurry.</p>
+          <a class="sol-link" href="/solutions-antimicrobial-functional-ceramics/liquid-cooling-cmp-industrial-water-ceramics.html">Open Co-R&amp;D Page →</a>
+        </div>
       </article>
     </div>
   </section>
@@ -608,6 +709,27 @@
 <details><summary>What is the MUQI Inside OEM cooperation model and sampling lead time?</summary><p>MUQI operates strictly as an upstream non-electric inorganic functional ceramic material platform. We supply bulk ceramic media and drop-in filter modules without opening competing finished-appliance molds. Standard material matching and cartridge prototyping take 5–22 days depending on housing geometry, flow resistance, and target water-chemistry validation.</p></details>
 <details><summary>How do MUQI's 2027 PSA hydrogen purification ceramics differ from consumer hydrogen health media?</summary><p>They belong to strictly separate industrial and consumer engineering systems. Consumer solid-state hydrogen ceramics generate dissolved molecular hydrogen in water for drinking or household applications, whereas 2027 frontier industrial ceramics—such as PSA hydrogen purification support balls, deoxygenation/dehydration carriers, and alkali-resistant ALK/PEM ceramic demister elements—are structural gas-purification and thermal-chemical separation materials built for hydrogen energy equipment OEMs.</p></details>
 <details><summary>Can MUQI co-develop ultra-low-leaching ceramics for AI data center liquid cooling or CMP wastewater?</summary><p>Yes. Under our 2027 Tier-2 frontier co-R&D program, MUQI invites cooling distribution unit (CDU) manufacturers, semiconductor wafer fabs, and water-engineering integrators to co-test ultra-low-leaching anti-biofouling and anti-MIC ceramic modules for secondary-loop liquid cooling, as well as inorganic ceramic ultrafiltration membranes and micro-electrolysis fillers (ZL 2016 1 0473673.8) for abrasive CMP slurry wastewater.</p></details>
+  </section>
+
+  <section class="sol-kw-section" aria-label="Keywords and Application Index">
+    <h2>Keywords &amp; Application Index</h2>
+    <p>Core engineering standards, patented media systems, and industrial co-R&amp;D index terms covered on this platform:</p>
+    <ul class="sol-kw-list">
+      <li class="sol-kw-pill">GB 21551 Antimicrobial</li>
+      <li class="sol-kw-pill">ISO 22196 (≥99%)</li>
+      <li class="sol-kw-pill">MUQI Inside OEM</li>
+      <li class="sol-kw-pill">Core-Shell Silver Ceramic (ZL 2022 1 0958043.5)</li>
+      <li class="sol-kw-pill">Solid-State Hydrogen Micro-Mineralization (ZL 2015 1 0456288.8)</li>
+      <li class="sol-kw-pill">MACA-KDF Antibacterial Balls</li>
+      <li class="sol-kw-pill">MPH+ Condensate Neutralizer (ZL 2023 1 1301654.3)</li>
+      <li class="sol-kw-pill">Smart Appliance Stagnant Water Biofilm</li>
+      <li class="sol-kw-pill">POU / RO Post-Filter Composite Media</li>
+      <li class="sol-kw-pill">PSA Hydrogen Purification Support Balls</li>
+      <li class="sol-kw-pill">ALK / PEM Ceramic Demister</li>
+      <li class="sol-kw-pill">AI Data Center Liquid Cooling CDU Anti-Biofouling</li>
+      <li class="sol-kw-pill">Semiconductor CMP Ceramic Ultrafiltration Membrane</li>
+      <li class="sol-kw-pill">Micro-Electrolysis Filler (ZL 2016 1 0473673.8)</li>
+    </ul>
   </section>
 
   <section class="sol-cta">

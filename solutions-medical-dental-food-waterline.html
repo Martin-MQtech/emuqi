@@ -82,6 +82,15 @@
       "@id": "https://www.emuqi.com/solutions-medical-dental-food-waterline.html#article",
       "headline": "Medical, Dental & Food Waterline Biofilm Control & Hydrogen-Antimicrobial Ceramic Solutions",
       "description": "Non-electric antimicrobial & solid-state H2 ceramic solutions for DUWL waterlines (≤100 CFU/mL target), clinical pre-rinse, and food process water.",
+      "keywords": "DUWL dental unit waterline biofilm control, <=100 CFU/mL DUWL cartridge, GB 21551, ISO 22196, ISO 16954, core-shell silver antimicrobial ceramic, solid-state hydrogen micro-mineralization, food processing clean waterlines, oral irrigator anti-mold ceramic, MUQI Inside",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "xpath": [
+          "/html/head/title",
+          "/html/body//h1",
+          "/html/body//*[@id='direct-answer']"
+        ]
+      },
       "author": {
         "@id": "https://www.emuqi.com/#author-martin"
       },
@@ -189,8 +198,50 @@
   .sol-kpi-val { font-size: 24px; font-weight: 800; color: #0a1628; margin-bottom: 6px; }
   .sol-kpi-lbl { font-size: 13px; color: #475569; line-height: 1.5; }
   .sol-direct-box { background: #eff6ff; border-left: 5px solid #1d4ed8; border-radius: 8px; padding: 20px 24px; margin-bottom: 24px; }
-  .sol-two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 20px; }
-  .sol-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 24px; box-shadow: 0 2px 10px rgba(15,23,42,0.04); }
+  .sol-two-col { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 20px; }
+  .sol-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+  .sol-grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+  .sol-mech-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 24px; box-shadow: 0 2px 10px rgba(15,23,42,0.04); }
+  .sol-tier-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; padding: 16px 20px; border-radius: 14px; background: #f8fafc; border: 1px solid #e2e8f0; margin: 26px 0 20px; }
+  .sol-tier-header.tier2 { background: linear-gradient(135deg, #0a1628 0%, #13294b 100%); border-color: #1e3a5f; color: #f8fafc; }
+  .sol-tier-head-left { display: flex; align-items: center; gap: 14px; min-width: 0; flex: 1; }
+  .sol-tier-num { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 12px; background: #1d4ed8; color: #fff; font-size: 15px; font-weight: 800; flex-shrink: 0; box-shadow: 0 4px 12px rgba(29,78,216,0.28); }
+  .sol-tier-header.tier2 .sol-tier-num { background: #f47b20; box-shadow: 0 4px 12px rgba(244,123,32,0.32); }
+  .sol-tier-title { font-size: 19px; font-weight: 800; color: #0a1628; margin: 0 0 3px; line-height: 1.3; }
+  .sol-tier-header.tier2 .sol-tier-title { color: #fff; }
+  .sol-tier-sub { font-size: 13.5px; color: #475569; margin: 0; line-height: 1.5; }
+  .sol-tier-header.tier2 .sol-tier-sub { color: #cbd5e1; }
+  .sol-tier-pill { display: inline-flex; align-items: center; padding: 6px 14px; border-radius: 999px; font-size: 12.5px; font-weight: 700; background: #dbeafe; color: #1e40af; white-space: nowrap; }
+  .sol-tier-header.tier2 .sol-tier-pill { background: rgba(244,123,32,0.18); color: #fdba74; border: 1px solid rgba(244,123,32,0.45); }
+  .sol-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 0; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 6px 18px rgba(15,23,42,0.05); transition: transform 0.18s ease, box-shadow 0.18s ease; }
+  .sol-card:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(15,23,42,0.10); }
+  .sol-card.frontier { background: linear-gradient(180deg, #0a1628 0%, #10203a 100%); border-color: #1e3a5f; color: #e2e8f0; }
+  .sol-card.frontier h3 { color: #ffffff; }
+  .sol-card.frontier p { color: #cbd5e1; }
+  .sol-card-media { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #0a1628; }
+  .sol-card-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .sol-card-media .sol-badge { position: absolute; left: 14px; bottom: 12px; z-index: 2; padding: 5px 12px; border-radius: 999px; font-size: 12px; font-weight: 700; backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); box-shadow: 0 4px 12px rgba(0,0,0,0.28); }
+  .sol-badge.tier1 { background: rgba(10,22,40,0.78); color: #fff; border: 1px solid rgba(255,255,255,0.22); }
+  .sol-badge.tier2 { background: rgba(10,22,40,0.82); color: #fdba74; border: 1px solid rgba(244,123,32,0.55); }
+  .sol-card-body { padding: 22px 24px 24px; display: flex; flex-direction: column; gap: 12px; flex: 1; }
+  .sol-card-body h3 { margin: 0; font-size: 19px; line-height: 1.35; }
+  .sol-card-body p { margin: 0; font-size: 14.8px; line-height: 1.7; }
+  .sol-card ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 7px; font-size: 14px; line-height: 1.6; color: #334155; }
+  .sol-card ul li { position: relative; padding-left: 20px; }
+  .sol-card ul li::before { content: "✓"; position: absolute; left: 0; top: 0; color: #1d4ed8; font-weight: 800; }
+  .sol-card.frontier ul { color: #cbd5e1; }
+  .sol-card.frontier ul li::before { content: "◆"; color: #f47b20; font-size: 11px; top: 2px; }
+  .sol-link { display: inline-flex; align-items: center; gap: 6px; margin-top: auto; padding-top: 12px; border-top: 1px solid #eef2f7; font-size: 14px; font-weight: 700; color: #1d4ed8; text-decoration: none; }
+  .sol-card.frontier .sol-link { color: #fdba74; border-top-color: rgba(255,255,255,0.12); }
+  .sol-link:hover { text-decoration: underline; }
+  .sol-kw-section { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 24px 26px; margin: 28px 0 0; }
+  .sol-kw-section h2 { font-size: 18px; font-weight: 800; color: #0a1628; margin: 0 0 6px; }
+  .sol-kw-section p { font-size: 13.5px; color: #475569; margin: 0 0 14px; line-height: 1.6; }
+  .sol-kw-list { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 0; }
+  .sol-kw-pill { display: inline-flex; align-items: center; padding: 6px 12px; border-radius: 999px; background: #f8fafc; border: 1px solid #cbd5e1; color: #1e293b; font-size: 12.5px; font-weight: 600; line-height: 1.3; }
+  .sol-cta { background: linear-gradient(135deg, #0a1628 0%, #1d4ed8 100%); color: #fff; border-radius: 18px; padding: 34px 30px; margin: 28px 0 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; }
+  .sol-cta h2 { color: #fff; margin: 0 0 8px; font-size: 23px; }
+  .sol-cta p { color: #dbeafe; margin: 0; max-width: 660px; font-size: 15px; line-height: 1.65; }
   .sol-tier-badge { display: inline-block; font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; padding: 4px 10px; border-radius: 6px; margin-bottom: 10px; }
   .sol-tier-1 { background: #dcfce7; color: #166534; }
   .sol-tier-2 { background: #e0f2fe; color: #075985; }
@@ -218,9 +269,18 @@
   .sol-list li { margin-bottom: 8px; line-height: 1.65; font-size: 15px; }
   .sol-breadcrumb { font-size: 13px; color: #94a3b8; margin-bottom: 14px; }
   .sol-breadcrumb a { color: #93c5fd; text-decoration: none; }
+  @media (max-width: 960px) {
+    .sol-grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
   @media (max-width: 900px) {
     .sol-hero-grid, .sol-kpi-grid, .sol-two-col, .sol-sub-grid { grid-template-columns: 1fr; }
     .sol-hero h1 { font-size: 28px; }
+  }
+  @media (max-width: 780px) {
+    .sol-grid-2 { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 680px) {
+    .sol-grid-3 { grid-template-columns: 1fr; }
   }
 </style>
 </head>
@@ -368,11 +428,11 @@
       <p>Across dental clinics, hospital utility rooms, and food-beverage plants, the most difficult microbial failures rarely occur inside wide municipal supply mains. Instead, they happen inside the final 1–4 mm polyurethane, silicone, or braided micro-bore tubes feeding handpieces, wash nozzles, ice makers, and water-flosser reservoirs. Because the surface-area-to-volume ratio in a 2 mm tube is over twenty times higher than in a standard household pipe, flow velocity drops nearly to zero along the inner wall. During overnight, weekend, or holiday stagnation, surviving planktonic bacteria anchor to the polymer surface, secrete protective EPS polysaccharides, and mature into multi-layered biofilm communities that periodically slough off in high-CFU bursts.</p>
       <p>Conventional mitigation relies on periodic chemical shock—chlorine dioxide tablets, diluted sodium hypochlorite, peracetic acid, or high-concentration hydrogen peroxide. While aggressive oxidizers knock back free-floating microbes temporarily, repeated dosing introduces four operational headaches for OEMs and facility managers: (1) oxidative corrosion of brass manifolds, solenoid valves, and high-speed dental turbine bearings; (2) unpleasant chemical odor or taste in oral and food-contact applications; (3) operator compliance drift when staff forget weekly shock protocols; and (4) high recurring consumable cost, with legacy European and North American dental waterline cartridges routinely costing $160–$280 per chair per year.</p>
       <div class="sol-two-col">
-        <div class="sol-card">
+        <div class="sol-mech-card">
           <h3>Phase 1: Core-Shell Sustained-Release Antimicrobial Barrier</h3>
           <p>Built on MUQI's patented core-shell silver-ion ceramic architecture (<code>ZL 2022 1 0958043.5</code>) and high-porosity sintered inorganic skeletons, Phase 1 anchors antimicrobial active sites inside a thermally bonded ceramic matrix rather than loose surface coatings. As water passes through or rests against the cartridge bed, controlled ultra-trace ionic equilibrium inhibits bacterial respiration and disrupts EPS matrix anchoring without releasing free chlorine, organic biocides, or carbon fines. Sintered bead strength prevents powder migration into delicate spray nozzles and micro-valves.</p>
         </div>
-        <div class="sol-card">
+        <div class="sol-mech-card">
           <h3>Phase 2: Solid-State Molecular Hydrogen Reductive Synergy</h3>
           <p>When paired with MUQI's non-electric solid-state hydrogen ceramic media (<code>ZL 2015 1 0456288.8</code>), spontaneous water hydrolysis introduces dissolved molecular hydrogen (H2) and shifts oxidation-reduction potential (ORP) into a reductive negative regime—requiring zero electrolysis membranes, zero PCB power boards, and zero platinum coatings. In waterline engineering, this reductive aqueous microenvironment helps destabilize strictly aerobic biofilm niches while opening joint R&amp;D pathways for oral mucosal irrigation, hydrotherapy wellness care, and fresh-cut food oxidation control grounded in published academic literature on molecular hydrogen and oxidative-stress pathways.</p>
         </div>
@@ -388,21 +448,97 @@
     <div class="sol-wrap">
       <h2>Two-Tier Application Architecture: Clear Separation of Commercial Readiness &amp; Frontier Co-R&amp;D</h2>
       <p>Responsible B2B material engineering requires transparent boundaries between validated industrial deployment and exploratory clinical or biological co-research. MUQI structures its medical, dental, and food waterline portfolio into two explicit maturity tiers so OEM engineering teams and institutional researchers can scope testing protocols realistically.</p>
-      <div class="sol-two-col">
-        <div class="sol-card">
-          <span class="sol-tier-badge sol-tier-1">Tier 1 · High-Readiness OEM &amp; 30–90 Day Joint Validation</span>
-          <h3>1. Dental Unit Waterlines (DUWL) &amp; Dental Compressor Tanks</h3>
-          <p>Continuous inline antimicrobial ceramic cartridges sized for dental chair supply bottles, municipal feed manifolds, and oil-free dental compressor auxiliary water loops. Engineered to benchmark against $160–$280/year Western dental waterline consumables, helping chair OEMs and aftermarket cartridge brands stay far below the CDC/ADA &le;500 CFU/mL threshold and pursue a &le;100 CFU/mL co-testing target across 30–90 day continuous CFU audits.</p>
-          <h3>2. Food &amp; Beverage Clean Process Water, Ice-Slurry &amp; Post-Harvest Wash</h3>
-          <p>Halogen-free, low-migration inorganic ceramic filter beds for commercial ice machines, beverage dispensers, cold-chain ice-slurry loops, and fresh-cut produce or seafood wash lines. Combines continuous biofilm suppression inside chilled plumbing with optional solid-state dissolved H2 stages for partner-led pilot evaluations on slowing enzymatic browning and surface lipid oxidation.</p>
+
+      <div class="sol-tier-header">
+        <div class="sol-tier-head-left">
+          <span class="sol-tier-num">01</span>
+          <div>
+            <h3 class="sol-tier-title">Tier 1 · High-Readiness OEM Deployment</h3>
+            <p class="sol-tier-sub">Bulk ceramic media &amp; inline cartridge prototypes ready for 30–90 day continuous CFU &amp; food-line validation.</p>
+          </div>
         </div>
-        <div class="sol-card">
-          <span class="sol-tier-badge sol-tier-2">Tier 2 · Frontier Clinical &amp; Mucosal Water Co-R&amp;D</span>
-          <h3>3. Clinical Pre-Treatment, Washer-Disinfector Supply &amp; Hydrotherapy</h3>
-          <p>Upstream non-electric ceramic pre-conditioning installed ahead of hospital pure-water polishing or terminal sterilizing membranes (such as washer-disinfector feed lines), reducing incoming bioburden and extending downstream membrane life. Also open to hospital and university rehabilitation departments exploring non-electric solid-state dissolved H2 water loops for hydrotherapy and gentle mucosal/skin-rinse research protocols.</p>
-          <h3>4. Smart Oral Irrigators &amp; Chairside H2-Antimicrobial Rinse Hardware</h3>
-          <p>Compact 'MUQI Inside' replaceable ceramic micro-capsules engineered for countertop and cordless water flossers. Prevents stagnant reservoir slime and mold odor between uses while delivering instant non-electric dissolved H2 and gentle mineralization—connecting consumer oral-care hardware innovation with published academic studies on molecular hydrogen and oral oxidative-stress modulation.</p>
+        <span class="sol-tier-pill">30–90 Day Joint Validation</span>
+      </div>
+      <div class="sol-grid-2">
+        <article class="sol-card">
+          <div class="sol-card-media">
+            <img src="/assets/images/filter-cartridge-2.webp" alt="Dental unit waterline DUWL inline antimicrobial ceramic filter cartridge" width="2122" height="1560" loading="lazy" decoding="async">
+            <span class="sol-badge tier1">Tier 1 · Dental OEM</span>
+          </div>
+          <div class="sol-card-body">
+            <h3>Dental Unit Waterlines (DUWL) &amp; Dental Compressor Tanks</h3>
+            <p>Continuous inline antimicrobial ceramic cartridges sized for dental chair supply bottles, municipal feed manifolds, and oil-free dental compressor auxiliary water loops—engineered to benchmark against $160–$280/year Western dental waterline consumables.</p>
+            <ul>
+              <li>Targets &le;100 CFU/mL co-testing threshold (vs &le;500 CFU/mL CDC/ADA)</li>
+              <li>Zero halogen corrosion &amp; zero black-powder shedding for turbine bearings</li>
+              <li>30–90 day continuous heterotrophic plate count (CFU) OEM co-testing</li>
+            </ul>
+            <a class="sol-link" href="/solutions-medical-dental-food-waterline/dental-unit-waterline-duwl-biofilm-control.html">Read DUWL Engineering Brief →</a>
+          </div>
+        </article>
+
+        <article class="sol-card">
+          <div class="sol-card-media">
+            <img src="/assets/images/solutions/sol_p3_food.webp" srcset="/assets/images/solutions/sol_p3_food-w480.webp 480w, /assets/images/solutions/sol_p3_food-w800.webp 800w, /assets/images/solutions/sol_p3_food.webp 1200w" sizes="(max-width: 780px) 100vw, 50vw" alt="Food and beverage clean process waterlines, cold-chain ice-slurry and fresh-cut wash ceramic media" width="1200" height="675" loading="lazy" decoding="async">
+            <span class="sol-badge tier1">Tier 1 · Food &amp; Beverage</span>
+          </div>
+          <div class="sol-card-body">
+            <h3>Food &amp; Beverage Clean Process Water, Ice-Slurry &amp; Post-Harvest Wash</h3>
+            <p>Halogen-free, low-migration inorganic ceramic filter beds for commercial ice machines, beverage dispensers, cold-chain ice-slurry loops, and fresh-cut produce or seafood wash lines.</p>
+            <ul>
+              <li>Suppresses chilled-plumbing biofilm without chlorine off-flavor</li>
+              <li>Optional solid-state H2 stage (0.8–1.4 ppm) for enzymatic browning trials</li>
+              <li>Aligned with GB 4806 / NSF food-contact engineering workflows</li>
+            </ul>
+            <a class="sol-link" href="/solutions-medical-dental-food-waterline/food-processing-clean-water-antimicrobial-oxidation.html">Read Food Waterline Brief →</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="sol-tier-header tier2">
+        <div class="sol-tier-head-left">
+          <span class="sol-tier-num">02</span>
+          <div>
+            <h3 class="sol-tier-title">Tier 2 · Frontier Clinical &amp; Mucosal Water Co-R&amp;D</h3>
+            <p class="sol-tier-sub">Upstream material pre-conditioning &amp; non-electric solid-state H2 hardware co-development with OEMs and research teams.</p>
+          </div>
         </div>
+        <span class="sol-tier-pill">Joint Validation</span>
+      </div>
+      <div class="sol-grid-2">
+        <article class="sol-card frontier">
+          <div class="sol-card-media">
+            <img src="/assets/images/lab-showcase-en.webp" alt="Clinical pure-water pre-treatment and rehabilitation hydrotherapy solid-state hydrogen ceramic laboratory" width="1970" height="1016" loading="lazy" decoding="async">
+            <span class="sol-badge tier2">Tier 2 · Clinical Co-R&amp;D</span>
+          </div>
+          <div class="sol-card-body">
+            <h3>Clinical Pre-Treatment, Washer-Disinfector Supply &amp; Hydrotherapy</h3>
+            <p>Upstream non-electric ceramic pre-conditioning installed ahead of hospital pure-water polishing or terminal sterilizing membranes (such as washer-disinfector feed lines), alongside passive solid-state H2 loops for rehabilitation hydrotherapy research.</p>
+            <ul>
+              <li>Reduces incoming bioburden &amp; extends terminal sterile membrane life</li>
+              <li>Zero electrical hazard for wet-room hydrotherapy pilot installations</li>
+              <li>Strictly upstream material platform; downstream NMPA / MDR by partner</li>
+            </ul>
+            <a class="sol-link" href="/solutions-medical-dental-food-waterline/clinical-hospital-water-pre-treatment-hydrotherapy.html">Read Clinical Pre-Treatment Brief →</a>
+          </div>
+        </article>
+
+        <article class="sol-card frontier">
+          <div class="sol-card-media">
+            <img src="/assets/images/solid-hydrogen-dressings_3.webp" alt="Smart oral irrigator and chairside dissolved hydrogen antimicrobial ceramic rinse module" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="sol-badge tier2">Tier 2 · Oral Care OEM</span>
+          </div>
+          <div class="sol-card-body">
+            <h3>Smart Oral Irrigators &amp; Chairside H2-Antimicrobial Rinse Hardware</h3>
+            <p>Compact 'MUQI Inside' replaceable ceramic micro-capsules engineered for countertop and cordless water flossers—eliminating stagnant tank mold while delivering instant non-electric dissolved H2 and gentle micro-mineralization.</p>
+            <ul>
+              <li>Zero electrolysis plate scaling in hard-water household regions</li>
+              <li>Drop-in reservoir micro-capsule design without PCBA redesign</li>
+              <li>Grounded in published academic H2 oxidative-stress literature only</li>
+            </ul>
+            <a class="sol-link" href="/solutions-medical-dental-food-waterline/oral-irrigators-chairside-hydrogen-rinse-systems.html">Read Oral Irrigator Brief →</a>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -552,6 +688,33 @@
         <summary>Can the same dual-phase ceramic platform be adapted for food-processing clean waterlines and smart oral irrigators?</summary>
         <p>Yes, through formulation ratio tuning. For food-processing wash loops, ice-slurry systems, and beverage pre-rinse lines, low-migration antimicrobial ceramics suppress tubing biofilm while optional solid-state H2 stages support pilot trials evaluating enzymatic browning delay on fresh-cut produce and seafood. For consumer oral irrigators, compact 'MUQI Inside' reservoir micro-cartridges combine anti-mold water-tank hygiene with instant non-electric dissolved H2.</p>
       </details>
+
+      <section class="sol-kw-section" aria-label="Keywords and Application Index">
+        <h2>Keywords &amp; Application Index</h2>
+        <p>Core engineering standards, waterline microbiology targets, and OEM co-R&amp;D index terms:</p>
+        <ul class="sol-kw-list">
+          <li class="sol-kw-pill">DUWL ≤100 CFU/mL Target</li>
+          <li class="sol-kw-pill">GB 21551 Antimicrobial</li>
+          <li class="sol-kw-pill">ISO 22196 (≥99%)</li>
+          <li class="sol-kw-pill">ISO 16954 Dental Waterline</li>
+          <li class="sol-kw-pill">MUQI Inside OEM Platform</li>
+          <li class="sol-kw-pill">Core-Shell Silver Ceramic (ZL 2022 1 0958043.5)</li>
+          <li class="sol-kw-pill">Solid-State Hydrogen Micro-Mineralization (ZL 2015 1 0456288.8)</li>
+          <li class="sol-kw-pill">Halogen-Free Zero-Powder DUWL Cartridge</li>
+          <li class="sol-kw-pill">Food &amp; Beverage Clean Process Waterline</li>
+          <li class="sol-kw-pill">Cold-Chain Ice-Slurry Biofilm Control</li>
+          <li class="sol-kw-pill">Clinical Pure-Water Pre-Treatment</li>
+          <li class="sol-kw-pill">Smart Oral Irrigator Anti-Mold Ceramic Capsule</li>
+        </ul>
+      </section>
+
+      <section class="sol-cta">
+        <div>
+          <h2>Start a 30–90 Day Waterline Joint Validation with MUQI</h2>
+          <p>Share your tubing geometry, feed-water quality, flow rate, or OEM cartridge dimensions. Our Zibo ceramic engineering team provides upstream media samples and full microbiological documentation.</p>
+        </div>
+        <a href="/contact-mqtech-hydrogen-health.html" class="sol-btn-primary">Request Joint Validation →</a>
+      </section>
     </div>
   </section>
 </main>

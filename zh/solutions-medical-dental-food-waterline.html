@@ -82,6 +82,15 @@
       "@id": "https://www.emuqi.com/zh/solutions-medical-dental-food-waterline.html#article",
       "headline": "医疗、口腔与食品水路防生物膜及氢-抗菌协同陶瓷方案",
       "description": "木齐科技面向牙科综合治疗台水路（DUWL ≤100 CFU/mL 共测目标）、临床纯水前处理、冲牙器及食品加工水路，提供核壳银离子防生物膜与固态氢还原微环境协同陶瓷方案。",
+      "keywords": "牙科综合治疗台水路防生物膜, DUWL <=100 CFU/mL, GB 21551, ISO 22196, ISO 16954, 核壳银离子抗菌陶瓷, 固态氢微矿化, 食品加工洁净水路, 智能冲牙器防霉抗菌陶瓷, MUQI Inside",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "xpath": [
+          "/html/head/title",
+          "/html/body//h1",
+          "/html/body//*[@id='direct-answer']"
+        ]
+      },
       "author": {
         "@id": "https://www.emuqi.com/#author-martin"
       },
@@ -189,8 +198,50 @@
   .sol-kpi-val { font-size: 24px; font-weight: 800; color: #0a1628; margin-bottom: 6px; }
   .sol-kpi-lbl { font-size: 13px; color: #475569; line-height: 1.5; }
   .sol-direct-box { background: #eff6ff; border-left: 5px solid #1d4ed8; border-radius: 8px; padding: 20px 24px; margin-bottom: 24px; }
-  .sol-two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 20px; }
-  .sol-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 24px; box-shadow: 0 2px 10px rgba(15,23,42,0.04); }
+  .sol-two-col { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 20px; }
+  .sol-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+  .sol-grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+  .sol-mech-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 24px; box-shadow: 0 2px 10px rgba(15,23,42,0.04); }
+  .sol-tier-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; padding: 16px 20px; border-radius: 14px; background: #f8fafc; border: 1px solid #e2e8f0; margin: 26px 0 20px; }
+  .sol-tier-header.tier2 { background: linear-gradient(135deg, #0a1628 0%, #13294b 100%); border-color: #1e3a5f; color: #f8fafc; }
+  .sol-tier-head-left { display: flex; align-items: center; gap: 14px; min-width: 0; flex: 1; }
+  .sol-tier-num { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 12px; background: #1d4ed8; color: #fff; font-size: 15px; font-weight: 800; flex-shrink: 0; box-shadow: 0 4px 12px rgba(29,78,216,0.28); }
+  .sol-tier-header.tier2 .sol-tier-num { background: #f47b20; box-shadow: 0 4px 12px rgba(244,123,32,0.32); }
+  .sol-tier-title { font-size: 19px; font-weight: 800; color: #0a1628; margin: 0 0 3px; line-height: 1.3; }
+  .sol-tier-header.tier2 .sol-tier-title { color: #fff; }
+  .sol-tier-sub { font-size: 13.5px; color: #475569; margin: 0; line-height: 1.5; }
+  .sol-tier-header.tier2 .sol-tier-sub { color: #cbd5e1; }
+  .sol-tier-pill { display: inline-flex; align-items: center; padding: 6px 14px; border-radius: 999px; font-size: 12.5px; font-weight: 700; background: #dbeafe; color: #1e40af; white-space: nowrap; }
+  .sol-tier-header.tier2 .sol-tier-pill { background: rgba(244,123,32,0.18); color: #fdba74; border: 1px solid rgba(244,123,32,0.45); }
+  .sol-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 0; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 6px 18px rgba(15,23,42,0.05); transition: transform 0.18s ease, box-shadow 0.18s ease; }
+  .sol-card:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(15,23,42,0.10); }
+  .sol-card.frontier { background: linear-gradient(180deg, #0a1628 0%, #10203a 100%); border-color: #1e3a5f; color: #e2e8f0; }
+  .sol-card.frontier h3 { color: #ffffff; }
+  .sol-card.frontier p { color: #cbd5e1; }
+  .sol-card-media { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #0a1628; }
+  .sol-card-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .sol-card-media .sol-badge { position: absolute; left: 14px; bottom: 12px; z-index: 2; padding: 5px 12px; border-radius: 999px; font-size: 12px; font-weight: 700; backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); box-shadow: 0 4px 12px rgba(0,0,0,0.28); }
+  .sol-badge.tier1 { background: rgba(10,22,40,0.78); color: #fff; border: 1px solid rgba(255,255,255,0.22); }
+  .sol-badge.tier2 { background: rgba(10,22,40,0.82); color: #fdba74; border: 1px solid rgba(244,123,32,0.55); }
+  .sol-card-body { padding: 22px 24px 24px; display: flex; flex-direction: column; gap: 12px; flex: 1; }
+  .sol-card-body h3 { margin: 0; font-size: 19px; line-height: 1.35; }
+  .sol-card-body p { margin: 0; font-size: 14.8px; line-height: 1.7; }
+  .sol-card ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 7px; font-size: 14px; line-height: 1.6; color: #334155; }
+  .sol-card ul li { position: relative; padding-left: 20px; }
+  .sol-card ul li::before { content: "✓"; position: absolute; left: 0; top: 0; color: #1d4ed8; font-weight: 800; }
+  .sol-card.frontier ul { color: #cbd5e1; }
+  .sol-card.frontier ul li::before { content: "◆"; color: #f47b20; font-size: 11px; top: 2px; }
+  .sol-link { display: inline-flex; align-items: center; gap: 6px; margin-top: auto; padding-top: 12px; border-top: 1px solid #eef2f7; font-size: 14px; font-weight: 700; color: #1d4ed8; text-decoration: none; }
+  .sol-card.frontier .sol-link { color: #fdba74; border-top-color: rgba(255,255,255,0.12); }
+  .sol-link:hover { text-decoration: underline; }
+  .sol-kw-section { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 24px 26px; margin: 28px 0 0; }
+  .sol-kw-section h2 { font-size: 18px; font-weight: 800; color: #0a1628; margin: 0 0 6px; }
+  .sol-kw-section p { font-size: 13.5px; color: #475569; margin: 0 0 14px; line-height: 1.6; }
+  .sol-kw-list { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 0; }
+  .sol-kw-pill { display: inline-flex; align-items: center; padding: 6px 12px; border-radius: 999px; background: #f8fafc; border: 1px solid #cbd5e1; color: #1e293b; font-size: 12.5px; font-weight: 600; line-height: 1.3; }
+  .sol-cta { background: linear-gradient(135deg, #0a1628 0%, #1d4ed8 100%); color: #fff; border-radius: 18px; padding: 34px 30px; margin: 28px 0 0; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px; }
+  .sol-cta h2 { color: #fff; margin: 0 0 8px; font-size: 23px; }
+  .sol-cta p { color: #dbeafe; margin: 0; max-width: 660px; font-size: 15px; line-height: 1.65; }
   .sol-tier-badge { display: inline-block; font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; padding: 4px 10px; border-radius: 6px; margin-bottom: 10px; }
   .sol-tier-1 { background: #dcfce7; color: #166534; }
   .sol-tier-2 { background: #e0f2fe; color: #075985; }
@@ -218,9 +269,18 @@
   .sol-list li { margin-bottom: 8px; line-height: 1.65; font-size: 15px; }
   .sol-breadcrumb { font-size: 13px; color: #94a3b8; margin-bottom: 14px; }
   .sol-breadcrumb a { color: #93c5fd; text-decoration: none; }
+  @media (max-width: 960px) {
+    .sol-grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
   @media (max-width: 900px) {
     .sol-hero-grid, .sol-kpi-grid, .sol-two-col, .sol-sub-grid { grid-template-columns: 1fr; }
     .sol-hero h1 { font-size: 28px; }
+  }
+  @media (max-width: 780px) {
+    .sol-grid-2 { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 680px) {
+    .sol-grid-3 { grid-template-columns: 1fr; }
   }
 </style>
 </head>
@@ -368,11 +428,11 @@
       <p>无论是口腔诊所的综合治疗台、医院供应室的辅助供水支路，还是食品工厂的制冰机与冷链冲洗管路，真正的微生物失控风险几乎都不发生在主干管网，而是集中在终端最后几米的 1–4 mm 细径聚氨酯或硅胶管路中。由于细径管道内壁比表面积是常规市政水管的二十倍以上，管壁边界层水流速度趋近于零；每逢夜间停机、周末休诊或产线换班静置，残留浮游菌会迅速吸附在高分子内壁并分泌胞外多糖（EPS）形成致密生物膜。一旦次日开机恢复水压，成熟生物膜片段脱落，就会瞬间导致出水菌落总数飙升至数千甚至数万 CFU/mL。</p>
       <p>长期以来，行业普遍依赖定期投加二氧化氯泡腾片、次氯酸钠、过氧乙酸或高浓度过氧化氢进行化学冲击消毒。这类强氧化路线虽然能短暂杀灭游离菌，但在真实工程运行中存在四大结构性痛点：第一，强氧化剂与卤素离子持续侵蚀铜质分流阀、精密电磁阀及高价值的牙科高速涡轮手机轴承，大幅推高设备售后维修率；第二，口腔冲洗与食品加工环节对氯味和化学残留高度敏感；第三，人工每周冲击消毒高度依赖操作员自律，极易因漏加药剂导致水质反弹；第四，进口长效牙椅抑菌滤芯单台年耗材成本普遍高达 $160–$280，严重压缩整机厂与渠道商的长期利润空间。</p>
       <div class="sol-two-col">
-        <div class="sol-card">
+        <div class="sol-mech-card">
           <h3>相一：核壳缓释银离子长效抑菌防生物膜相</h3>
           <p>基于木齐发明专利 <code>ZL 2022 1 0958043.5</code> 开发的核壳结构抗菌陶瓷与高比表面积微孔无机陶瓷过滤介质，将活性抑菌位点通过高温烧结牢牢锚定在无机陶瓷晶格内部，而非易脱落的表面涂覆。水流经滤床或夜间静置浸泡时，介质维持极其温和且长效的微区离子抑菌平衡，持续阻断浮游菌细胞膜呼吸链与早期生物膜粘附定植，契合 <code>GB 21551</code> 与 <code>ISO 22196</code> 抗菌考核维度（保守抗菌率 &ge;99%），且无卤素、无色无味、零黑粉脱落。</p>
         </div>
-        <div class="sol-card">
+        <div class="sol-mech-card">
           <h3>相二：非电固态分子氢与负电位还原微环境协同相</h3>
           <p>耦合木齐非电固态产氢陶瓷介质（<code>ZL 2015 1 0456288.8</code>）后，水路无需接电、无需质子交换膜、无需贵金属电极即可在流经陶瓷滤芯时自发水解产生溶解分子氢，并将水体氧化还原电位（ORP）调节至温和还原态。在工程层面，该还原态微环境一方面辅助破坏需氧型生物膜的氧化生态位；另一方面，为口腔黏膜冲洗硬件、康复水疗护理及生鲜食品清洗保鲜中关于<strong>分子氢调控氧化应激与炎症相关通路</strong>的公开学术研究与产品创新探索，提供零电路隐患、可模块化的底层材料载体。</p>
         </div>
@@ -388,21 +448,97 @@
     <div class="sol-wrap">
       <h2>两维应用场景矩阵：明确区分高成熟度联合实测与前沿院企共研</h2>
       <p>严谨的 B2B 新材料工程化落地，必须清晰界定成熟商业化场景与前沿科研共研场景的边界。木齐科技将医疗、口腔与食品水路方案划分为两大成熟度层级，帮助不同行业的整机厂、滤芯商与科研机构精准匹配合作路径。</p>
-      <div class="sol-two-col">
-        <div class="sol-card">
-          <span class="sol-tier-badge sol-tier-1">维度一 · 高成熟度重点落地与 30–90 天联合实测</span>
-          <h3>1. 牙科综合治疗台水路（DUWL）与牙科气源储水环路</h3>
-          <p>面向牙椅整机厂、牙椅耗材品牌商及无油牙科空压机配套集成商，提供内置式或在线快插式长效抑菌陶瓷滤芯模块。直接对标欧美 $160–$280 年耗材路线，兼顾无卤不伤手机轴承与长期压降稳定，支持开放 30–90 天连续出水 CFU 联合实测，助力成品远低于 CDC/ADA &le;500 CFU/mL 基准、冲击 &le;100 CFU/mL 严苛红线。</p>
-          <h3>2. 食品饮料洁净水路、冷链冰浆与采后清洗保鲜环路</h3>
-          <p>面向商用制冰机、饮品现调设备、中央厨房清洗线及生鲜冷链冰浆系统，以低迁移无机抗菌陶瓷持续抑制低温管路滑腻生物膜，规避余氯残留对风味与品质的影响；同时可选配固态产氢陶瓷段，支持食品装备商开展鲜切果蔬、水产品清洗减缓酶促褐变与氧化变色的中试验证。</p>
+
+      <div class="sol-tier-header">
+        <div class="sol-tier-head-left">
+          <span class="sol-tier-num">01</span>
+          <div>
+            <h3 class="sol-tier-title">维度一 · 高成熟度重点落地场景（Tier 1）</h3>
+            <p class="sol-tier-sub">散装陶瓷内料与在线滤芯打样就绪，支持牙科 DUWL 与食品产线 30–90 天连续联合实测。</p>
+          </div>
         </div>
-        <div class="sol-card">
-          <span class="sol-tier-badge sol-tier-2">维度二 · 前沿临床水路与黏膜护理硬件联合共研</span>
-          <h3>3. 医院纯水末端前处理、清洗消毒机进水与康复水疗试点</h3>
-          <p>严格定位于终端除菌滤膜或灭菌工艺之前的上游材料预处理段，降低进入医院纯水末端、清洗消毒设备（如 Washer-Disinfector）前的生物负荷并延长昂贵滤膜寿命；同时面向高校及医院康复科团队，开放无电源安全隐患的非电固态富氢水疗与温和冲洗科研试点合作。</p>
-          <h3>4. 智能冲牙器水箱防霉抑菌与椅旁氢-抗菌冲洗硬件共研</h3>
-          <p>针对家用及便携式智能冲牙器水箱长期潮湿发霉、产生异味以及传统电解模块易结垢失效的行业难题，提供即插即用的「MUQI Inside」微型陶瓷胶囊与微滤芯模块，同步实现水箱抑菌防滑腻与即时非电溶氢微矿化，助力口腔护理家电品牌建立差异化技术壁垒。</p>
+        <span class="sol-tier-pill">30–90 天联合实测</span>
+      </div>
+      <div class="sol-grid-2">
+        <article class="sol-card">
+          <div class="sol-card-media">
+            <img src="/assets/images/filter-cartridge-2.webp" alt="DUWL 牙科综合治疗台水路长效防生物膜陶瓷滤芯模块" width="2122" height="1560" loading="lazy" decoding="async">
+            <span class="sol-badge tier1">Tier 1 · 口腔设备 OEM</span>
+          </div>
+          <div class="sol-card-body">
+            <h3>DUWL 牙科综合治疗台水路防生物膜与牙科气源储水环路</h3>
+            <p>面向牙椅整机厂、牙椅耗材品牌商及无油牙科空压机配套集成商，提供内置式或在线快插式长效抑菌陶瓷滤芯模块，直接对标欧美单台年均 $160–$280 高端牙椅耗材路线。</p>
+            <ul>
+              <li>30–90 天连续 CFU 联合实测，冲击 &le;100 CFU/mL 严苛目标</li>
+              <li>无卤素异味、零黑粉脱落，保护高速涡轮手机精密轴承与阀体</li>
+              <li>低阻烧结粒径级配，适配储水瓶吸管滤芯与市政快插歧管</li>
+            </ul>
+            <a class="sol-link" href="/solutions-medical-dental-food-waterline/dental-unit-waterline-duwl-biofilm-control.html">查看 DUWL 英文深度工程页 →</a>
+          </div>
+        </article>
+
+        <article class="sol-card">
+          <div class="sol-card-media">
+            <img src="/assets/images/solutions/sol_p3_food.webp" srcset="/assets/images/solutions/sol_p3_food-w480.webp 480w, /assets/images/solutions/sol_p3_food-w800.webp 800w, /assets/images/solutions/sol_p3_food.webp 1200w" sizes="(max-width: 780px) 100vw, 50vw" alt="食品饮料洁净水路与冷链冰浆鲜切保鲜抗菌陶瓷应用图" width="1200" height="675" loading="lazy" decoding="async">
+            <span class="sol-badge tier1">Tier 1 · 食品与冷链</span>
+          </div>
+          <div class="sol-card-body">
+            <h3>食品饮料洁净水路与冷链冰浆/鲜切保鲜</h3>
+            <p>面向商用制冰机、饮品现调设备、中央厨房清洗线及生鲜冷链冰浆系统，以低迁移无机抗菌陶瓷持续抑制低温管路滑腻生物膜，规避余氯残留对风味与品质的影响。</p>
+            <ul>
+              <li>低温水路长效抑菌（&ge;99% 保守基准），无氯味及化学残留</li>
+              <li>可选配固态产氢陶瓷段（0.8–1.4 ppm），支持鲜切褐变中试验证</li>
+              <li>契合 GB 4806 / NSF 食品接触级下游合规打样流程</li>
+            </ul>
+            <a class="sol-link" href="/solutions-medical-dental-food-waterline/food-processing-clean-water-antimicrobial-oxidation.html">查看食品洁净水路深度页 →</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="sol-tier-header tier2">
+        <div class="sol-tier-head-left">
+          <span class="sol-tier-num">02</span>
+          <div>
+            <h3 class="sol-tier-title">维度二 · 前沿临床水路与黏膜护理共研（Tier 2）</h3>
+            <p class="sol-tier-sub">上游材料前置抑菌与非电固态氢科研/硬件共研，严格恪守 MUQI Inside 非医疗宣称边界。</p>
+          </div>
         </div>
+        <span class="sol-tier-pill">院企联合共研</span>
+      </div>
+      <div class="sol-grid-2">
+        <article class="sol-card frontier">
+          <div class="sol-card-media">
+            <img src="/assets/images/lab-showcase-en.webp" alt="临床纯水前处理与康复水疗固态氢试点陶瓷研发实验室" width="1970" height="1016" loading="lazy" decoding="async">
+            <span class="sol-badge tier2">Tier 2 · 院企共研</span>
+          </div>
+          <div class="sol-card-body">
+            <h3>临床纯水前处理与康复水疗固态氢试点</h3>
+            <p>严格定位于终端除菌滤膜或清洗消毒机（Washer-Disinfector）进水前的上游材料预处理段，降低前端生物负荷并延长终端膜寿命；同时开放无电源隐患的康复水疗固态氢科研试点。</p>
+            <ul>
+              <li>前置压低进水菌落负荷，减轻终端除菌膜污堵压力</li>
+              <li>免电无漏电隐患，适配医院与高校康复水疗科研课题</li>
+              <li>仅供应上游陶瓷内料与测试模块，终端注册由合作方独立完成</li>
+            </ul>
+            <a class="sol-link" href="/solutions-medical-dental-food-waterline/clinical-hospital-water-pre-treatment-hydrotherapy.html">查看临床前处理共研页 →</a>
+          </div>
+        </article>
+
+        <article class="sol-card frontier">
+          <div class="sol-card-media">
+            <img src="/assets/images/solid-hydrogen-dressings_3.webp" alt="智能冲牙器与椅旁溶氢冲洗抗菌陶瓷微胶囊模块" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="sol-badge tier2">Tier 2 · 口腔护理硬件</span>
+          </div>
+          <div class="sol-card-body">
+            <h3>智能冲牙器与椅旁溶氢冲洗模块</h3>
+            <p>面向家用及便携式智能冲牙器与椅旁冲洗硬件，提供即插即用的「MUQI Inside」微型抗菌防霉与固态氢复合陶瓷胶囊，根除水箱静置发霉异味与微型电解结垢衰减难题。</p>
+            <ul>
+              <li>水箱长效防霉抑菌 + 即时非电溶氢微矿化双效合一</li>
+              <li>零电极结垢、无需改电路板，快速嵌入现有水箱结构</li>
+              <li>严守消费电器合规红线，仅引用公开分子氢学术文献背景</li>
+            </ul>
+            <a class="sol-link" href="/solutions-medical-dental-food-waterline/oral-irrigators-chairside-hydrogen-rinse-systems.html">查看智能冲牙器共研页 →</a>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -552,6 +688,33 @@
         <summary>智能冲牙器、食品洁净水路与医院康复水疗场景是否使用同一款配方？</summary>
         <p>并非一刀切，而是基于木齐陶瓷平台进行配比与粒径定制。牙椅 DUWL 与食品水路侧重高机械强度、低迁移核壳抑菌防生物膜与长期低水阻；鲜切果蔬/水产清洗试点与智能冲牙器、康复水疗科研方向则按需耦合固态产氢陶瓷层，在控制管路与水箱微生物定植的同时，提供稳定的非电溶解氢与还原态微环境。</p>
       </details>
+
+      <section class="sol-kw-section" aria-label="核心检索关键词与场景索引">
+        <h2>核心检索关键词与场景索引（Keywords &amp; Application Index）</h2>
+        <p>本方案页覆盖的核心水质目标、标准体系与 OEM 联合共研检索词：</p>
+        <ul class="sol-kw-list">
+          <li class="sol-kw-pill">DUWL ≤100 CFU/mL 共测目标</li>
+          <li class="sol-kw-pill">GB 21551 抗菌标准</li>
+          <li class="sol-kw-pill">ISO 22196（保守抗菌率≥99%）</li>
+          <li class="sol-kw-pill">ISO 16954 牙科水路</li>
+          <li class="sol-kw-pill">MUQI Inside 上游材料平台</li>
+          <li class="sol-kw-pill">核壳银离子抗菌陶瓷（ZL 2022 1 0958043.5）</li>
+          <li class="sol-kw-pill">固态氢微矿化（ZL 2015 1 0456288.8）</li>
+          <li class="sol-kw-pill">无卤零黑粉牙椅抑菌滤芯</li>
+          <li class="sol-kw-pill">食品饮料洁净水路防生物膜</li>
+          <li class="sol-kw-pill">冷链冰浆与鲜切保鲜</li>
+          <li class="sol-kw-pill">临床纯水前处理与康复水疗</li>
+          <li class="sol-kw-pill">智能冲牙器防霉溶氢微胶囊</li>
+        </ul>
+      </section>
+
+      <section class="sol-cta">
+        <div>
+          <h2>预约 30–90 天水路联合实测与「MUQI Inside」打样</h2>
+          <p>提交您的管路尺寸、原水水质、流量压损或 OEM 滤芯结构要求，木齐淄博研发团队提供上游功能陶瓷内料样品与第三方微生物检测支持。</p>
+        </div>
+        <a href="/contact-mqtech-hydrogen-health.html" class="sol-btn-primary">联系工程团队对接实测 →</a>
+      </section>
     </div>
   </section>
 </main>

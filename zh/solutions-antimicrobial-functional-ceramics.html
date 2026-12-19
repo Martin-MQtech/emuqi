@@ -60,22 +60,49 @@
 .sol-img-card{background:#fff;border:1px solid #e2e8f0;border-radius:16px;overflow:hidden;box-shadow:0 10px 24px rgba(10,22,40,0.06)}
 .sol-img-card img{width:100%;height:auto;display:block}
 .sol-img-cap{padding:12px 16px;font-size:13px;color:#475569;background:#f8fafc;border-top:1px solid #e2e8f0}
-.sol-grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
-.sol-grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px}
-.sol-card{background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:24px;box-shadow:0 6px 18px rgba(10,22,40,0.04);display:flex;flex-direction:column;gap:10px}
+.sol-grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+@media(max-width:780px){.sol-grid-2{grid-template-columns:1fr}}
+.sol-grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+@media(max-width:960px){.sol-grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.sol-grid-3{grid-template-columns:1fr}}
+.sol-tier-header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:16px 20px;border-radius:14px;background:#f8fafc;border:1px solid #e2e8f0;margin:0 0 22px}
+.sol-tier-header.tier2{background:linear-gradient(135deg,#0a1628 0%,#13294b 100%);border-color:#1e3a5f;color:#f8fafc}
+.sol-tier-head-left{display:flex;align-items:center;gap:14px;min-width:0;flex:1}
+.sol-tier-num{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:12px;background:#1d4ed8;color:#fff;font-size:15px;font-weight:800;flex-shrink:0;box-shadow:0 4px 12px rgba(29,78,216,0.28)}
+.sol-tier-header.tier2 .sol-tier-num{background:#f47b20;box-shadow:0 4px 12px rgba(244,123,32,0.32)}
+.sol-tier-title{font-size:19px;font-weight:800;color:#0a1628;margin:0 0 3px;line-height:1.3}
+.sol-tier-header.tier2 .sol-tier-title{color:#fff}
+.sol-tier-sub{font-size:13.5px;color:#475569;margin:0;line-height:1.5}
+.sol-tier-header.tier2 .sol-tier-sub{color:#cbd5e1}
+.sol-tier-pill{display:inline-flex;align-items:center;padding:6px 14px;border-radius:999px;font-size:12.5px;font-weight:700;background:#dbeafe;color:#1e40af;white-space:nowrap}
+.sol-tier-header.tier2 .sol-tier-pill{background:rgba(244,123,32,0.18);color:#fdba74;border:1px solid rgba(244,123,32,0.45)}
+.sol-card{background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:0;overflow:hidden;box-shadow:0 6px 18px rgba(10,22,40,0.05);display:flex;flex-direction:column;transition:transform .18s ease,box-shadow .18s ease}
+.sol-card:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(10,22,40,0.10)}
 .sol-card.frontier{background:linear-gradient(180deg,#0a1628 0%,#10203a 100%);border-color:#1e3a5f;color:#e2e8f0}
 .sol-card.frontier h3{color:#fff}
 .sol-card.frontier p{color:#cbd5e1}
-.sol-badge{display:inline-block;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:700;width:fit-content}
-.sol-badge.tier1{background:#dbeafe;color:#1e40af}
-.sol-badge.tier2{background:rgba(244,123,32,0.2);color:#fdba74;border:1px solid rgba(244,123,32,0.45)}
-.sol-card h3{font-size:19px;font-weight:700;color:#0a1628;margin:4px 0}
+.sol-card-media{position:relative;aspect-ratio:16/9;overflow:hidden;background:#0a1628}
+.sol-card-media img{width:100%;height:100%;object-fit:cover;display:block}
+.sol-card-body{padding:22px 24px 24px;display:flex;flex-direction:column;gap:12px;flex:1}
+.sol-badge{display:inline-block;padding:5px 12px;border-radius:999px;font-size:12px;font-weight:700;width:fit-content}
+.sol-card-media .sol-badge{position:absolute;left:14px;bottom:12px;z-index:2;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 4px 12px rgba(0,0,0,0.28)}
+.sol-badge.tier1{background:rgba(10,22,40,0.78);color:#fff;border:1px solid rgba(255,255,255,0.22)}
+.sol-badge.tier2{background:rgba(10,22,40,0.82);color:#fdba74;border:1px solid rgba(244,123,32,0.55)}
+.sol-card h3{font-size:19px;font-weight:700;color:#0a1628;margin:0;line-height:1.35}
 .sol-card p{font-size:14.8px;line-height:1.7;color:#334155;margin:0}
-.sol-card ul{margin:4px 0 0;padding-left:18px;font-size:14px;line-height:1.65;color:#334155}
+.sol-card ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:7px;font-size:14px;line-height:1.6;color:#334155}
+.sol-card ul li{position:relative;padding-left:20px}
+.sol-card ul li::before{content:"✓";position:absolute;left:0;top:0;color:#1d4ed8;font-weight:800}
 .sol-card.frontier ul{color:#cbd5e1}
-.sol-link{display:inline-flex;align-items:center;gap:6px;margin-top:auto;padding-top:10px;font-size:14px;font-weight:700;color:#1d4ed8;text-decoration:none}
-.sol-card.frontier .sol-link{color:#fdba74}
+.sol-card.frontier ul li::before{content:"◆";color:#f47b20;font-size:11px;top:2px}
+.sol-link{display:inline-flex;align-items:center;gap:6px;margin-top:auto;padding-top:12px;border-top:1px solid #eef2f7;font-size:14px;font-weight:700;color:#1d4ed8;text-decoration:none}
+.sol-card.frontier .sol-link{color:#fdba74;border-top-color:rgba(255,255,255,0.12)}
 .sol-link:hover{text-decoration:underline}
+.sol-kw-section{background:#f8fafc;border:1px solid #e2e8f0;border-radius:16px;padding:24px 26px;margin:28px 0}
+.sol-kw-section h2{font-size:18px;font-weight:800;color:#0a1628;margin:0 0 6px}
+.sol-kw-section p{font-size:13.5px;color:#475569;margin:0 0 14px;line-height:1.6}
+.sol-kw-list{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.sol-kw-pill{display:inline-flex;align-items:center;padding:6px 12px;border-radius:999px;background:#fff;border:1px solid #cbd5e1;color:#1e293b;font-size:12.5px;font-weight:600;line-height:1.3}
 .sol-table-wrap{overflow-x:auto;border:1px solid #cbd5e1;border-radius:14px;background:#fff;box-shadow:0 6px 16px rgba(10,22,40,0.04)}
 .sol-table{width:100%;border-collapse:collapse;font-size:14.2px;min-width:740px}
 .sol-table th{background:#0a1628;color:#fff;text-align:left;padding:13px 15px;font-weight:700;white-space:nowrap}
@@ -159,6 +186,15 @@
       "@id": "https://www.emuqi.com/zh/solutions-antimicrobial-functional-ceramics.html#article",
       "headline": "长效抗菌与氢矿复合功能陶瓷解决方案 | 木齐科技",
       "description": "山东木齐健康科技非电微孔抗菌与固态氢矿复合功能陶瓷方案（GB 21551 / ISO 22196 保守抗菌率≥99%），覆盖智能家电涉水抑菌、复合滤芯量产及 2027 PSA 氢气提纯前沿共研。",
+      "keywords": "长效抗菌陶瓷球, 固态氢微矿化复合滤芯, GB 21551, ISO 22196, MUQI Inside, PSA氢气提纯保护瓷球, ALK/PEM电解槽耐碱除雾陶瓷, AI数据中心液冷CDU防生物污堵, 半导体CMP陶瓷超滤膜, MPH+冷凝水中和颗粒",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "xpath": [
+          "/html/head/title",
+          "/html/body//h1",
+          "/html/body//*[@id='direct-answer']"
+        ]
+      },
       "author": {
         "@id": "https://www.emuqi.com/#author-martin"
       },
@@ -387,90 +423,143 @@
       <p class="sol-sec-lead">为便于整机研发负责人与采购工程师精准立项，我们将产品线明确划分为「可 5–22 天直接打样量产的成熟商用场景」与「开放联合验证的 2027 前沿工业共研方向」。</p>
     </div>
 
-    <h3 style="font-size:20px;color:#0a1628;margin:0 0 16px">维度一：已确定成熟量产商用场景（Tier 1 · 批量供货与 OEM 即装即用）</h3>
-    <div class="sol-grid-2" style="margin-bottom:34px">
+    <div class="sol-tier-header">
+      <div class="sol-tier-head-left">
+        <span class="sol-tier-num">01</span>
+        <div>
+          <h3 class="sol-tier-title">维度一 · 成熟量产商用场景（Tier 1）</h3>
+          <p class="sol-tier-sub">批量供货与 OEM 即装即用功能陶瓷内料与滤芯模块，适配智能家电与直饮净水体系。</p>
+        </div>
+      </div>
+      <span class="sol-tier-pill">5–22 天快速打样</span>
+    </div>
+    <div class="sol-grid-2" style="margin-bottom:38px">
       <article class="sol-card">
-        <span class="sol-badge tier1">Tier 1 · 成熟量产</span>
-        <h3>智能家电涉水全回路抑菌防臭</h3>
-        <p>全面适配洗地机与扫地机器人基站清/污水箱、洗衣机进排水路、无雾/超声波加湿器、制冰机储水盒、商用咖啡机、智能马桶水箱及冰箱净味除菌模块，从源头阻断发滑、发臭与菌斑滋生。</p>
-        <ul>
-          <li>核壳银离子（ZL 2022 1 0958043.5）+ MACA-KDF 协同</li>
-          <li>契合 GB 21551 与 ISO 22196 标准考核，保守抗菌率 ≥99%</li>
-          <li>零掉粉抗冲刷，不堵塞精密微泵与雾化片</li>
-        </ul>
-        <a class="sol-link" href="/solutions-antimicrobial-functional-ceramics/smart-appliance-water-loop-antimicrobial.html">查看英文深度技术页（智能家电水路）→</a>
+        <div class="sol-card-media">
+          <img src="/assets/images/solutions/sol_p2_appliances.webp" srcset="/assets/images/solutions/sol_p2_appliances-w480.webp 480w, /assets/images/solutions/sol_p2_appliances-w800.webp 800w, /assets/images/solutions/sol_p2_appliances.webp 1200w" sizes="(max-width: 780px) 100vw, 50vw" alt="智能家电涉水全回路抑菌防臭陶瓷模块应用场景图" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="sol-badge tier1">Tier 1 · 成熟量产</span>
+        </div>
+        <div class="sol-card-body">
+          <h3>智能家电涉水全回路抑菌防臭</h3>
+          <p>全面适配洗地机与扫地机器人基站清/污水箱、洗衣机进排水路、无雾/超声波加湿器、制冰机储水盒、商用咖啡机、智能马桶水箱及冰箱净味除菌模块，从源头阻断发滑、发臭与菌斑滋生。</p>
+          <ul>
+            <li>核壳银离子（ZL 2022 1 0958043.5）+ MACA-KDF 协同</li>
+            <li>契合 GB 21551 与 ISO 22196 标准考核，保守抗菌率 ≥99%</li>
+            <li>零掉粉抗冲刷，不堵塞精密微泵与雾化片</li>
+          </ul>
+          <a class="sol-link" href="/solutions-antimicrobial-functional-ceramics/smart-appliance-water-loop-antimicrobial.html">查看英文深度技术页（智能家电水路）→</a>
+        </div>
       </article>
 
       <article class="sol-card">
-        <span class="sol-badge tier1">Tier 1 · 成熟量产</span>
-        <h3>POU / RO 后置「抑菌 + 富氢 + 矿化」复合滤芯</h3>
-        <p>将长效抑菌与固态富氢、偏硅酸微矿化（ZL 2015 1 0456288.8）集成于单支后置滤芯或复合滤料层中，彻底解决传统 RO 后置矿化滤芯在夜间停机后首杯水菌落反弹的行业难题。</p>
-        <ul>
-          <li>免通电、零电极结垢、不增加整机电源与 PCBA 成本</li>
-          <li>可根据目标压损与出水流量定制 2–8 mm 级配粒径</li>
-          <li>支持散装滤料供货或标准 T33 / 定制卡接式滤芯交付</li>
-        </ul>
-        <a class="sol-link" href="/solutions-antimicrobial-functional-ceramics/composite-antibacterial-hydrogen-mineral-filtration.html">查看英文深度技术页（三合一复合滤芯）→</a>
+        <div class="sol-card-media">
+          <img src="/assets/images/filter-cartridge-1.webp" alt="POU RO 后置抑菌富氢偏硅酸三合一复合滤芯产品实拍" width="1093" height="979" loading="lazy" decoding="async">
+          <span class="sol-badge tier1">Tier 1 · 成熟量产</span>
+        </div>
+        <div class="sol-card-body">
+          <h3>POU / RO 后置「抑菌 + 富氢 + 矿化」复合滤芯</h3>
+          <p>将长效抑菌与固态富氢、偏硅酸微矿化（ZL 2015 1 0456288.8）集成于单支后置滤芯或复合滤料层中，彻底解决传统 RO 后置矿化滤芯在夜间停机后首杯水菌落反弹的行业难题。</p>
+          <ul>
+            <li>免通电、零电极结垢、不增加整机电源与 PCBA 成本</li>
+            <li>可根据目标压损与出水流量定制 2–8 mm 级配粒径</li>
+            <li>支持散装滤料供货或标准 T33 / 定制卡接式滤芯交付</li>
+          </ul>
+          <a class="sol-link" href="/solutions-antimicrobial-functional-ceramics/composite-antibacterial-hydrogen-mineral-filtration.html">查看英文深度技术页（三合一复合滤芯）→</a>
+        </div>
       </article>
 
       <article class="sol-card">
-        <span class="sol-badge tier1">Tier 1 · 成熟量产</span>
-        <h3>暖通与冷凝锅炉 MPH+ 酸性冷凝水中和</h3>
-        <p>MPH+ 长效碱性冷凝水中和陶瓷颗粒（ZL 2023 1 1301654.3）通过 SGS 19 项饮水卫生测试，免通电将燃气冷凝锅炉与暖通设备产生的 pH 3.0–4.5 强酸性冷凝水持续缓冲至安全排放区间。</p>
-        <ul>
-          <li>彻底告别传统天然石灰石遇酸板结、沟流与产泥堵塞</li>
-          <li>多孔缓释结构显著延长单次换料周期，降低售后维保频次</li>
-          <li>成熟配套国内外商用/家用冷凝壁挂炉与暖通厂商</li>
-        </ul>
-        <a class="sol-link" href="/mph-condensate-neutralizer.html">查看 MPH+ 冷凝水中和专项参数 →</a>
+        <div class="sol-card-media">
+          <img src="/assets/images/solutions/sol_p2_hvac.webp" srcset="/assets/images/solutions/sol_p2_hvac-w480.webp 480w, /assets/images/solutions/sol_p2_hvac-w800.webp 800w, /assets/images/solutions/sol_p2_hvac.webp 1200w" sizes="(max-width: 780px) 100vw, 50vw" alt="暖通与冷凝锅炉 MPH+ 长效碱性冷凝水中和陶瓷颗粒应用图" width="1200" height="675" loading="lazy" decoding="async">
+          <span class="sol-badge tier1">Tier 1 · 成熟量产</span>
+        </div>
+        <div class="sol-card-body">
+          <h3>暖通与冷凝锅炉 MPH+ 酸性冷凝水中和</h3>
+          <p>MPH+ 长效碱性冷凝水中和陶瓷颗粒（ZL 2023 1 1301654.3）通过 SGS 19 项饮水卫生测试，免通电将燃气冷凝锅炉与暖通设备产生的 pH 3.0–4.5 强酸性冷凝水持续缓冲至安全排放区间。</p>
+          <ul>
+            <li>彻底告别传统天然石灰石遇酸板结、沟流与产泥堵塞</li>
+            <li>多孔缓释结构显著延长单次换料周期，降低售后维保频次</li>
+            <li>成熟配套国内外商用/家用冷凝壁挂炉与暖通厂商</li>
+          </ul>
+          <a class="sol-link" href="/mph-condensate-neutralizer.html">查看 MPH+ 冷凝水中和专项参数 →</a>
+        </div>
       </article>
 
       <article class="sol-card">
-        <span class="sol-badge tier1">Tier 1 · 成熟量产</span>
-        <h3>宠物循环饮水机抑菌防滑腻模块</h3>
-        <p>面向智能宠物循环饮水机与储水碗，采用低离子迁移微孔抗菌陶瓷模块，在滤芯更换周期内持续抑制水泵腔体与饮水盘内壁产生滑腻生物膜与异味，保障宠物饮水卫生。</p>
-        <ul>
-          <li>无机高温烧结无有机抗菌剂析出，安全温和</li>
-          <li>可与椰壳活性炭、软化树脂无缝复合装填</li>
-          <li>支持 5–22 天按整机水盒结构快速开模打样测试</li>
-        </ul>
-        <a class="sol-link" href="/maca-kdf-antibacterial-ceramic-ball.html">查看 MACA-KDF 抗菌陶瓷球详情 →</a>
+        <div class="sol-card-media">
+          <img src="/assets/images/agriculture/category-companion.webp" alt="宠物循环饮水机微孔抑菌防滑腻陶瓷模块场景图" width="1920" height="1649" loading="lazy" decoding="async">
+          <span class="sol-badge tier1">Tier 1 · 成熟量产</span>
+        </div>
+        <div class="sol-card-body">
+          <h3>宠物循环饮水机抑菌防滑腻模块</h3>
+          <p>面向智能宠物循环饮水机与储水碗，采用低离子迁移微孔抗菌陶瓷模块，在滤芯更换周期内持续抑制水泵腔体与饮水盘内壁产生滑腻生物膜与异味，保障宠物饮水卫生。</p>
+          <ul>
+            <li>无机高温烧结无有机抗菌剂析出，安全温和</li>
+            <li>可与椰壳活性炭、软化树脂无缝复合装填</li>
+            <li>支持 5–22 天按整机水盒结构快速开模打样测试</li>
+          </ul>
+          <a class="sol-link" href="/maca-kdf-antibacterial-ceramic-ball.html">查看 MACA-KDF 抗菌陶瓷球详情 →</a>
+        </div>
       </article>
     </div>
 
-    <h3 style="font-size:20px;color:#0a1628;margin:0 0 16px">维度二：2027 前沿联合研发与跨产业链接（Tier 2 · 诚邀整机厂与科研院所共研）</h3>
+    <div class="sol-tier-header tier2">
+      <div class="sol-tier-head-left">
+        <span class="sol-tier-num">02</span>
+        <div>
+          <h3 class="sol-tier-title">维度二 · 2027 工业前沿联合共研（Tier 2）</h3>
+          <p class="sol-tier-sub">诚邀制氢装备商、AI 液冷集成商、半导体环保工程商及科研院所联合打样验证。</p>
+        </div>
+      </div>
+      <span class="sol-tier-pill">联合验证立项</span>
+    </div>
     <div class="sol-grid-3">
       <article class="sol-card frontier">
-        <span class="sol-badge tier2">Tier 2 · 2027 前沿共研</span>
-        <h3>PSA 氢气提纯保护瓷球与 ALK/PEM 除雾陶瓷</h3>
-        <p>依托淄博先进陶瓷高温窑炉与孔道梯度成型能力，面向工业副产氢 PSA 变压吸附提纯装置、脱氧脱水催化载体、ALK/PEM 电解水制氢耐碱陶瓷除雾滤芯（Demister）及超纯氢钯膜梯度多孔支撑体开展联合打样。</p>
-        <ul>
-          <li>严格声明：工业能源氢纯化陶瓷与消费级固态氢健康材料分属不同归口体系</li>
-          <li>欢迎制氢装备商、PSA 撬块厂及氢能研究院对接孔径与耐压指标</li>
-        </ul>
-        <a class="sol-link" href="/solutions-antimicrobial-functional-ceramics/psa-hydrogen-purification-industrial-ceramics.html">查看 PSA 氢气提纯前沿共研页 →</a>
+        <div class="sol-card-media">
+          <img src="/assets/images/blog/zibo-hydrogen-chamber-2026/fig02_creator_dry_vacuum.webp" alt="PSA 氢气提纯与 ALK PEM 电解槽耐碱除雾陶瓷工业装备场景" width="1600" height="1000" loading="lazy" decoding="async">
+          <span class="sol-badge tier2">Tier 2 · 2027 前沿共研</span>
+        </div>
+        <div class="sol-card-body">
+          <h3>PSA 氢气提纯保护瓷球与 ALK/PEM 除雾陶瓷</h3>
+          <p>依托淄博先进陶瓷高温窑炉与孔道梯度成型能力，面向工业副产氢 PSA 变压吸附提纯装置、脱氧脱水催化载体、ALK/PEM 电解水制氢耐碱陶瓷除雾滤芯（Demister）及超纯氢钯膜梯度多孔支撑体开展联合打样。</p>
+          <ul>
+            <li>严格声明：工业能源氢纯化陶瓷与消费级固态氢健康材料分属不同归口体系</li>
+            <li>欢迎制氢装备商、PSA 撬块厂及氢能研究院对接孔径与耐压指标</li>
+          </ul>
+          <a class="sol-link" href="/solutions-antimicrobial-functional-ceramics/psa-hydrogen-purification-industrial-ceramics.html">查看 PSA 氢气提纯前沿共研页 →</a>
+        </div>
       </article>
 
       <article class="sol-card frontier">
-        <span class="sol-badge tier2">Tier 2 · 2027 前沿共研</span>
-        <h3>AI 算力中心液冷（CDU）防生物污堵模块</h3>
-        <p>针对高热密度 AI 数据中心二次侧液冷（CDU）微通道冷板易受生物污堵（Biofouling）与微生物腐蚀（MIC）威胁的痛点，共研超低溶出、几乎不扰动冷却液电导率的旁路无机抑菌陶瓷模块。</p>
-        <ul>
-          <li>非化学投药路线，避免有机杀菌剂老化变质或腐蚀密封件</li>
-          <li>开放电导率漂移与长周期抑菌联测打样合作</li>
-        </ul>
-        <a class="sol-link" href="/solutions-antimicrobial-functional-ceramics/liquid-cooling-cmp-industrial-water-ceramics.html">查看液冷与工业水前沿共研页 →</a>
+        <div class="sol-card-media">
+          <img src="/assets/images/maca-kdf-2.webp" alt="AI 算力中心液冷 CDU 防生物污堵超低溶出抑菌陶瓷介质" width="1720" height="844" loading="lazy" decoding="async">
+          <span class="sol-badge tier2">Tier 2 · 2027 前沿共研</span>
+        </div>
+        <div class="sol-card-body">
+          <h3>AI 算力中心液冷（CDU）防生物污堵模块</h3>
+          <p>针对高热密度 AI 数据中心二次侧液冷（CDU）微通道冷板易受生物污堵（Biofouling）与微生物腐蚀（MIC）威胁的痛点，共研超低溶出、几乎不扰动冷却液电导率的旁路无机抑菌陶瓷模块。</p>
+          <ul>
+            <li>非化学投药路线，避免有机杀菌剂老化变质或腐蚀密封件</li>
+            <li>开放电导率漂移与长周期抑菌联测打样合作</li>
+          </ul>
+          <a class="sol-link" href="/solutions-antimicrobial-functional-ceramics/liquid-cooling-cmp-industrial-water-ceramics.html">查看液冷与工业水前沿共研页 →</a>
+        </div>
       </article>
 
       <article class="sol-card frontier">
-        <span class="sol-badge tier2">Tier 2 · 2027 前沿共研</span>
-        <h3>半导体 CMP 研磨废水陶瓷超滤膜与微电解填料</h3>
-        <p>面向晶圆制造 CMP 化学机械平坦化研磨废水高固含、强磨蚀及难降解有机添加剂工况，推进高耐磨无机陶瓷超滤膜与微电解环保填料（ZL 2016 1 0473673.8）协同中试，提升回用率并降低膜更换频率。</p>
-        <ul>
-          <li>耐受亚微米级二氧化硅/氧化铝磨粒高速冲刷</li>
-          <li>诚邀半导体环保工程商与水回用集成商联合中试</li>
-        </ul>
-        <a class="sol-link" href="/solutions-antimicrobial-functional-ceramics/liquid-cooling-cmp-industrial-water-ceramics.html">查看 CMP 废水陶瓷膜共研页 →</a>
+        <div class="sol-card-media">
+          <img src="/assets/images/blog/standards-ip-platform/fig04_lab_tour.webp" alt="木齐研发实验室检测半导体 CMP 研磨废水无机陶瓷超滤膜" width="1920" height="1280" loading="lazy" decoding="async">
+          <span class="sol-badge tier2">Tier 2 · 2027 前沿共研</span>
+        </div>
+        <div class="sol-card-body">
+          <h3>半导体 CMP 研磨废水陶瓷超滤膜与微电解填料</h3>
+          <p>面向晶圆制造 CMP 化学机械平坦化研磨废水高固含、强磨蚀及难降解有机添加剂工况，推进高耐磨无机陶瓷超滤膜与微电解环保填料（ZL 2016 1 0473673.8）协同中试，提升回用率并降低膜更换频率。</p>
+          <ul>
+            <li>耐受亚微米级二氧化硅/氧化铝磨粒高速冲刷</li>
+            <li>诚邀半导体环保工程商与水回用集成商联合中试</li>
+          </ul>
+          <a class="sol-link" href="/solutions-antimicrobial-functional-ceramics/liquid-cooling-cmp-industrial-water-ceramics.html">查看 CMP 废水陶瓷膜共研页 →</a>
+        </div>
       </article>
     </div>
   </section>
@@ -555,39 +644,51 @@
     </div>
     <div class="sol-grid-2">
       <article class="sol-card">
-        <div class="sol-img-card" style="margin-bottom:8px">
+        <div class="sol-card-media">
           <img src="/assets/images/maca-kdf-1.webp" alt="MACA-KDF 微孔复合抗菌陶瓷球实拍微距图" width="2316" height="1180" loading="lazy" decoding="async">
+          <span class="sol-badge tier1">01 · 智能家电水路</span>
         </div>
-        <h3>01 · 智能家电全水路与污水箱长效抗菌</h3>
-        <p>深度对比核壳载银陶瓷（ZL 2022 1 0958043.5）与普通易掉粉银颗粒在洗地机、扫地机基站、加湿器与制冰机中的耐久差异。</p>
-        <a class="sol-link" href="/solutions-antimicrobial-functional-ceramics/smart-appliance-water-loop-antimicrobial.html">进入深度技术页 →</a>
+        <div class="sol-card-body">
+          <h3>01 · 智能家电全水路与污水箱长效抗菌</h3>
+          <p>深度对比核壳载银陶瓷（ZL 2022 1 0958043.5）与普通易掉粉银颗粒在洗地机、扫地机基站、加湿器与制冰机中的耐久差异。</p>
+          <a class="sol-link" href="/solutions-antimicrobial-functional-ceramics/smart-appliance-water-loop-antimicrobial.html">进入深度技术页 →</a>
+        </div>
       </article>
 
       <article class="sol-card">
-        <div class="sol-img-card" style="margin-bottom:8px">
+        <div class="sol-card-media">
           <img src="/assets/images/filter-cartridge-1.webp" alt="抑菌富氢偏硅酸矿化三合一复合滤芯产品图" width="1093" height="979" loading="lazy" decoding="async">
+          <span class="sol-badge tier1">02 · 三合一复合滤芯</span>
         </div>
-        <h3>02 · 抑菌 + 固态富氢 + 偏硅酸三合一复合滤芯</h3>
-        <p>拆解免电零功耗复合滤料如何破解 RO 后置矿化滤芯静置期菌落超标痛点，提供耐温与衰减对比表。</p>
-        <a class="sol-link" href="/solutions-antimicrobial-functional-ceramics/composite-antibacterial-hydrogen-mineral-filtration.html">进入深度技术页 →</a>
+        <div class="sol-card-body">
+          <h3>02 · 抑菌 + 固态富氢 + 偏硅酸三合一复合滤芯</h3>
+          <p>拆解免电零功耗复合滤料如何破解 RO 后置矿化滤芯静置期菌落超标痛点，提供耐温与衰减对比表。</p>
+          <a class="sol-link" href="/solutions-antimicrobial-functional-ceramics/composite-antibacterial-hydrogen-mineral-filtration.html">进入深度技术页 →</a>
+        </div>
       </article>
 
       <article class="sol-card">
-        <div class="sol-img-card" style="margin-bottom:8px">
+        <div class="sol-card-media">
           <img src="/assets/images/blog/standards-ip-platform/fig04_lab_tour.webp" alt="木齐科技淄博先进功能陶瓷研发检测实验室实拍" width="1920" height="1280" loading="lazy" decoding="async">
+          <span class="sol-badge tier2">03 · 2027 前沿共研</span>
         </div>
-        <h3>03 · 2027 前沿共研：PSA 氢气提纯与电解槽陶瓷</h3>
-        <p>呼应氢能产业装备国产化需求，详解保护瓷球、脱氧脱水载体与 ALK/PEM 耐碱除雾陶瓷的共研孔径与耐压指标。</p>
-        <a class="sol-link" href="/solutions-antimicrobial-functional-ceramics/psa-hydrogen-purification-industrial-ceramics.html">进入前沿共研页 →</a>
+        <div class="sol-card-body">
+          <h3>03 · 2027 前沿共研：PSA 氢气提纯与电解槽陶瓷</h3>
+          <p>呼应氢能产业装备国产化需求，详解保护瓷球、脱氧脱水载体与 ALK/PEM 耐碱除雾陶瓷的共研孔径与耐压指标。</p>
+          <a class="sol-link" href="/solutions-antimicrobial-functional-ceramics/psa-hydrogen-purification-industrial-ceramics.html">进入前沿共研页 →</a>
+        </div>
       </article>
 
       <article class="sol-card">
-        <div class="sol-img-card" style="margin-bottom:8px">
+        <div class="sol-card-media">
           <img src="/assets/images/maca-antibacterial.webp" alt="木齐核壳微孔长效抗菌陶瓷球产品展示图" width="400" height="479" loading="lazy" decoding="async">
+          <span class="sol-badge tier2">04 · 2027 前沿共研</span>
         </div>
-        <h3>04 · 2027 前沿共研：AI 液冷 CDU 与半导体 CMP 废水</h3>
-        <p>详解二次侧液冷防生物污堵/抗微生物腐蚀超低溶出陶瓷模块，以及 CMP 研磨废水无机陶瓷超滤膜联合验证方案。</p>
-        <a class="sol-link" href="/solutions-antimicrobial-functional-ceramics/liquid-cooling-cmp-industrial-water-ceramics.html">进入前沿共研页 →</a>
+        <div class="sol-card-body">
+          <h3>04 · 2027 前沿共研：AI 液冷 CDU 与半导体 CMP 废水</h3>
+          <p>详解二次侧液冷防生物污堵/抗微生物腐蚀超低溶出陶瓷模块，以及 CMP 研磨废水无机陶瓷超滤膜联合验证方案。</p>
+          <a class="sol-link" href="/solutions-antimicrobial-functional-ceramics/liquid-cooling-cmp-industrial-water-ceramics.html">进入前沿共研页 →</a>
+        </div>
       </article>
     </div>
   </section>
@@ -608,6 +709,27 @@
 <details><summary>“MUQI Inside”上游赋能模式如何与整机厂合作？打样周期多久？</summary><p>山东木齐健康科技严格定位于“非电微孔无机功能陶瓷材料平台”，只为合作伙伴提供高稳定性核心功能陶瓷内料与即装即用滤芯/抑菌模块，坚持不开整机模具、不与下游品牌客户争利。常规家电水箱抑菌模块与净水复合滤芯支持 5–22 天快速配方匹配与打样交付，并配套 SGS 与微生物第三方检测资料。</p></details>
 <details><summary>2027 前沿共研的 PSA 氢气提纯陶瓷与消费级固态氢健康材料有什么边界区别？</summary><p>二者分属完全独立的工业能源与消费健康两套归口体系。消费级固态氢水瓷面向饮用水与家庭场景，通过水接触缓释溶解氢与微矿物质；而工业副产氢 PSA 变压吸附保护瓷球、脱氧脱水陶瓷载体、ALK/PEM 电解槽耐碱陶瓷除雾滤芯及超纯氢钯膜梯度多孔支撑体，属于严苛工况下的工业气体纯化与耐蚀结构陶瓷，不涉及任何消费健康或医疗宣称。</p></details>
 <details><summary>AI 算力中心液冷（CDU）防生物污堵与半导体 CMP 废水陶瓷膜如何对接联合打样？</summary><p>针对高热密度 AI 数据中心二次侧液冷回路的生物污堵与微生物腐蚀（MIC）难题，木齐开放超低溶出、低电导率扰动抑菌陶瓷旁路模块联合测试；针对半导体 CMP 研磨高固含废水，提供耐磨无机陶瓷超滤膜与微电解环保填料（ZL 2016 1 0473673.8）中试对接。欢迎整机厂、液冷集成商、环保工程商与科研院所提交水质与工况参数共同立项。</p></details>
+  </section>
+
+  <section class="sol-kw-section" aria-label="核心检索关键词与场景索引">
+    <h2>核心检索关键词与场景索引（Keywords &amp; Application Index）</h2>
+    <p>本方案页覆盖的核心国家/国际标准、发明专利介质与跨产业应用检索词：</p>
+    <ul class="sol-kw-list">
+      <li class="sol-kw-pill">GB 21551 抗菌标准</li>
+      <li class="sol-kw-pill">ISO 22196（保守抗菌率≥99%）</li>
+      <li class="sol-kw-pill">MUQI Inside 上游赋能</li>
+      <li class="sol-kw-pill">核壳缓释银离子陶瓷（ZL 2022 1 0958043.5）</li>
+      <li class="sol-kw-pill">固态氢微矿化（ZL 2015 1 0456288.8）</li>
+      <li class="sol-kw-pill">MACA-KDF 微孔抗菌合金球</li>
+      <li class="sol-kw-pill">MPH+ 冷凝水中和颗粒（ZL 2023 1 1301654.3）</li>
+      <li class="sol-kw-pill">智能家电涉水静置防生物膜</li>
+      <li class="sol-kw-pill">POU / RO 三合一复合滤芯</li>
+      <li class="sol-kw-pill">PSA 氢气提纯保护瓷球</li>
+      <li class="sol-kw-pill">ALK / PEM 电解槽耐碱除雾陶瓷</li>
+      <li class="sol-kw-pill">AI 数据中心液冷 CDU 防生物污堵</li>
+      <li class="sol-kw-pill">半导体 CMP 陶瓷超滤膜</li>
+      <li class="sol-kw-pill">微电解环保填料（ZL 2016 1 0473673.8）</li>
+    </ul>
   </section>
 
   <section class="sol-cta">
