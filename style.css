@@ -2457,6 +2457,7 @@ a.category-banner p { margin: 0 0 18px; color: #d2d9e4 !important; font-size: 15
 
   header > div {
     max-width: 100% !important;
+    height: auto !important;
     padding: 0 16px !important;
     flex-wrap: wrap !important;
     gap: 8px !important;

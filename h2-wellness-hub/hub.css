@@ -74,6 +74,19 @@ textarea:focus-visible,
   gap: 20px;
 }
 
+@media (max-width: 992px) {
+  .hub-header {
+    height: auto !important;
+    min-height: 72px;
+  }
+  .hub-header .hub-wrap {
+    height: auto !important;
+    min-height: 72px;
+    flex-wrap: wrap;
+    padding: 10px 0;
+  }
+}
+
 .hub-brand {
   display: flex;
   align-items: center;
