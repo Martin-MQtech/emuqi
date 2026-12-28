@@ -257,7 +257,7 @@
 
     var title = (document.title || 'MUQI Tech').replace(/\s+/g, ' ').trim();
     if (title.length > 90) title = title.slice(0, 87) + '...';
-    var url = window.location.origin + window.location.pathname;
+    var url = 'https://www.emuqi.com' + (window.location.pathname || '/');
     return {
       category: isZh ? catZh : catEn,
       title: title,
@@ -269,8 +269,8 @@
   function initLeadAttributionLinks() {
     var ctx = getLeadContext();
     var waMsg = isZh
-      ? '您好木齐科技，我来自【MUQI|' + ctx.category + '】\n页面：' + ctx.title + '\n链接：' + ctx.url + (ctx.ref ? '\n来源：' + ctx.ref : '') + '\n我想咨询：'
-      : 'Hi MUQI Tech, reaching out from [MUQI | ' + ctx.category + ']\nPage: ' + ctx.title + '\nURL: ' + ctx.url + (ctx.ref ? '\nRef: ' + ctx.ref : '') + '\nI would like to inquire about: ';
+      ? '您好木齐科技，我来自【emuqi.com｜' + ctx.category + '】\n页面：' + ctx.title + '\n链接：' + ctx.url + (ctx.ref ? '\n来源：' + ctx.ref : '') + '\n我想咨询：'
+      : 'Hi MUQI Tech, reaching out from [emuqi.com | ' + ctx.category + ']\nPage: ' + ctx.title + '\nURL: ' + ctx.url + (ctx.ref ? '\nRef: ' + ctx.ref : '') + '\nI would like to inquire about: ';
 
     var waHref = 'https://wa.me/8613964416725?text=' + encodeURIComponent(waMsg);
     document.querySelectorAll('a[href*="wa.me/8613964416725"]').forEach(function (a) {
@@ -278,8 +278,8 @@
     });
 
     var mailSubject = isZh
-      ? '【木齐咨询|' + ctx.category + '】' + ctx.title
-      : '[MUQI Inquiry | ' + ctx.category + '] ' + ctx.title;
+      ? '【emuqi.com｜' + ctx.category + '】' + ctx.title
+      : '[emuqi.com | ' + ctx.category + '] ' + ctx.title;
     var mailBody = isZh
       ? '您好木齐科技团队，\n\n【项目】木齐科技 (emuqi.com)\n【栏目】' + ctx.category + '\n【页面】' + ctx.title + '\n【链接】' + ctx.url + (ctx.ref ? '\n【来源】' + ctx.ref : '') + '\n\n我想咨询的具体需求：\n'
       : 'Hi MUQI Tech Team,\n\n[Project] MUQI Tech (emuqi.com)\n[Category] ' + ctx.category + '\n[Page] ' + ctx.title + '\n[URL] ' + ctx.url + (ctx.ref ? '\n[Ref] ' + ctx.ref : '') + '\n\nMy inquiry:\n';
