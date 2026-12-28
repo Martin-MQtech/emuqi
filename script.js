@@ -199,7 +199,7 @@
     var hover = "this.style.transform='translateY(-2px)';this.style.boxShadow='0 12px 28px rgba(37,211,102,0.55)'";
     var out = "this.style.transform='translateY(0)';this.style.boxShadow='0 8px 24px rgba(37,211,102,0.45)'";
     aside.innerHTML =
-      '<a href="https://wa.me/8613964416725?text=Hello%20MUQI%20Tech%2C%20I%20would%20like%20to%20inquire%20about%20your%20solid-state%20hydrogen%20ceramics%20and%20sample%20testing." target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:10px;background:#25D366;color:#ffffff;padding:11px 18px;border-radius:9999px;text-decoration:none;font-size:13.5px;font-weight:700;box-shadow:0 8px 24px rgba(37,211,102,0.45);transition:all 0.2s" onmouseover="' + hover + '" onmouseout="' + out + '">' +
+      '<a href="https://wa.me/8613964416725" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;gap:10px;background:#25D366;color:#ffffff;padding:11px 18px;border-radius:9999px;text-decoration:none;font-size:13.5px;font-weight:700;box-shadow:0 8px 24px rgba(37,211,102,0.45);transition:all 0.2s" onmouseover="' + hover + '" onmouseout="' + out + '">' +
       '<span style="display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.699c.97.529 1.771.815 2.796.815 3.182 0 5.768-2.586 5.769-5.766.001-3.181-2.584-5.768-5.769-5.768zm7.55 5.767c-.002 4.161-3.387 7.545-7.55 7.545-1.314 0-2.573-.342-3.676-.991l-4.081 1.07 1.09-3.98c-.719-1.144-1.1-2.474-1.1-3.844.002-4.161 3.387-7.546 7.55-7.546 4.162 0 7.549 3.385 7.55 7.546z"/></svg></span>' +
       '<span>' + (isZh ? 'WhatsApp 咨询' : 'WhatsApp Us') + '</span>' +
       '<span style="width:8px;height:8px;border-radius:50%;background:#ffffff;display:inline-block;animation:pulseWa 2s infinite"></span>' +
@@ -211,6 +211,86 @@
       st.textContent = '@keyframes pulseWa { 0% { opacity: 1; transform: scale(1); } 50% { opacity: 0.35; transform: scale(0.8); } 100% { opacity: 1; transform: scale(1); } }';
       document.head.appendChild(st);
     }
+  }
+
+  /* ---------------- Site-wide WhatsApp & Email Lead Attribution ----------------
+     Automatically pre-fills Project, Category, Page Title, URL, and external
+     Referrer into all WhatsApp and mailto:muqizb@gmail.com links so Martin
+     immediately knows which site, product, and page every inquiry came from. */
+  function getLeadContext() {
+    var path = (window.location.pathname || '/').toLowerCase();
+    var catEn = 'MUQI Official Website';
+    var catZh = '木齐科技官网';
+    if (path.indexOf('h2-wellness-hub') !== -1) {
+      catEn = 'H2 Wellness Hub'; catZh = '氢健康观察站';
+    } else if (path.indexOf('h2report') !== -1) {
+      catEn = '2026 Hydrogen Industry Report'; catZh = '2026 氢健康产业报告';
+    } else if (path.indexOf('buyer-benchmark') !== -1) {
+      catEn = 'Solid-State vs PEM Buyer Benchmark'; catZh = '固态氢采购基准';
+    } else if (path.indexOf('agriculture') !== -1) {
+      catEn = 'Hydrogen Agriculture Solutions'; catZh = '氢农业方案';
+    } else if (path.indexOf('antimicrobial') !== -1) {
+      catEn = 'Antimicrobial & Functional Ceramics'; catZh = '抗菌与功能陶瓷';
+    } else if (path.indexOf('medical') !== -1 || path.indexOf('dental') !== -1 || path.indexOf('waterline') !== -1) {
+      catEn = 'Medical / Dental / Food Waterline Media'; catZh = '医疗口腔与食品水路材料';
+    } else if (path.indexOf('certificates') !== -1) {
+      catEn = 'Compliance & Lab Test Reports'; catZh = '认证与第三方检测报告';
+    } else if (path.indexOf('facts') !== -1) {
+      catEn = 'Audited Fact Sheet & Q&A'; catZh = '核验事实与问答';
+    } else if (path.indexOf('/blog/') !== -1) {
+      catEn = 'Technical Article / Case Study'; catZh = '技术文章与案例';
+    } else if (path.indexOf('hydrogen') !== -1 || path.indexOf('ceramic') !== -1 || path.indexOf('product') !== -1 || path.indexOf('icr') !== -1 || path.indexOf('maca') !== -1) {
+      catEn = 'Solid-State Hydrogen & Ceramic Media'; catZh = '固态产氢与功能陶瓷产品';
+    }
+
+    var refHost = '';
+    try {
+      if (document.referrer) {
+        var rHost = new URL(document.referrer).hostname.replace(/^www\./, '');
+        if (rHost && rHost.indexOf('emuqi.com') === -1) {
+          refHost = rHost;
+          sessionStorage.setItem('mq_first_ref', rHost);
+        }
+      }
+      if (!refHost) refHost = sessionStorage.getItem('mq_first_ref') || '';
+    } catch (e) {}
+
+    var title = (document.title || 'MUQI Tech').replace(/\s+/g, ' ').trim();
+    if (title.length > 90) title = title.slice(0, 87) + '...';
+    var url = window.location.origin + window.location.pathname;
+    return {
+      category: isZh ? catZh : catEn,
+      title: title,
+      url: url,
+      ref: refHost
+    };
+  }
+
+  function initLeadAttributionLinks() {
+    var ctx = getLeadContext();
+    var waMsg = isZh
+      ? '您好木齐科技，我来自【MUQI|' + ctx.category + '】\n页面：' + ctx.title + '\n链接：' + ctx.url + (ctx.ref ? '\n来源：' + ctx.ref : '') + '\n我想咨询：'
+      : 'Hi MUQI Tech, reaching out from [MUQI | ' + ctx.category + ']\nPage: ' + ctx.title + '\nURL: ' + ctx.url + (ctx.ref ? '\nRef: ' + ctx.ref : '') + '\nI would like to inquire about: ';
+
+    var waHref = 'https://wa.me/8613964416725?text=' + encodeURIComponent(waMsg);
+    document.querySelectorAll('a[href*="wa.me/8613964416725"]').forEach(function (a) {
+      a.setAttribute('href', waHref);
+    });
+
+    var mailSubject = isZh
+      ? '【木齐咨询|' + ctx.category + '】' + ctx.title
+      : '[MUQI Inquiry | ' + ctx.category + '] ' + ctx.title;
+    var mailBody = isZh
+      ? '您好木齐科技团队，\n\n【项目】木齐科技 (emuqi.com)\n【栏目】' + ctx.category + '\n【页面】' + ctx.title + '\n【链接】' + ctx.url + (ctx.ref ? '\n【来源】' + ctx.ref : '') + '\n\n我想咨询的具体需求：\n'
+      : 'Hi MUQI Tech Team,\n\n[Project] MUQI Tech (emuqi.com)\n[Category] ' + ctx.category + '\n[Page] ' + ctx.title + '\n[URL] ' + ctx.url + (ctx.ref ? '\n[Ref] ' + ctx.ref : '') + '\n\nMy inquiry:\n';
+    var mailHref = 'mailto:muqizb@gmail.com?subject=' + encodeURIComponent(mailSubject) + '&body=' + encodeURIComponent(mailBody);
+
+    document.querySelectorAll('a[href^="mailto:muqizb@gmail.com"]').forEach(function (a) {
+      var cur = a.getAttribute('href') || '';
+      if (cur.indexOf('subject=') === -1) {
+        a.setAttribute('href', mailHref);
+      }
+    });
   }
 
   /* ---------------- W-08: B2B decision-relief facts strip ----------------
@@ -265,8 +345,11 @@
         var message = value(isHome ? 'rfqMessage' : 'inquiryMessage');
         var lines = ['Name: ' + name, 'Email: ' + email, 'Company: ' + company];
         if (phone) lines.push('WhatsApp/Phone: ' + phone);
-        lines.push('Interest: ' + interest, '', 'Requirements:', message);
-        var subject = 'B2B Inquiry: ' + (company || name || 'MUQI Ceramics');
+        var ctx = getLeadContext();
+        lines.push('Interest: ' + interest, 'Source Category: ' + ctx.category, 'Source Page: ' + ctx.title, 'Source URL: ' + ctx.url);
+        if (ctx.ref) lines.push('Referrer: ' + ctx.ref);
+        lines.push('', 'Requirements:', message);
+        var subject = '[MUQI | ' + ctx.category + '] B2B Inquiry: ' + (company || name || 'MUQI Ceramics');
         var mailto = 'mailto:muqizb@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\n'));
 
         if (getConsent() === 'accepted') {
@@ -286,6 +369,7 @@
     initCookieBanner();
     initRfqForms();
     initWhatsAppWidget();
+    initLeadAttributionLinks();
     initDecisionFacts();
 
     // Unified dropdown support for canonical .dd menus and legacy .dropdown-menu menus.
