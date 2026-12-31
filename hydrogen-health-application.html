@@ -299,23 +299,32 @@
 .application-product {
   scroll-margin-top: 90px;
 }
+.application-product-bg {
+  background: #0a1628;
+}
 .application-product-bg > img {
+  position: absolute;
+  inset: 0;
   width: 100%;
-  aspect-ratio: 4 / 3;
-  object-fit: contain;
-  background: #f8fafc;
-  padding: 16px;
-  border-radius: 10px;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  padding: 0;
+  background: #0a1628;
+  border-radius: 0;
   box-sizing: border-box;
   display: block;
 }
 .application-thumbs .gallery-thumb img {
   width: 100%;
-  aspect-ratio: 1 / 1;
-  object-fit: contain;
-  background: #f8fafc;
-  padding: 4px;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  background: #0a1628;
+  padding: 0;
+  border-radius: 6px;
   box-sizing: border-box;
+  display: block;
 }
 .b2-grid-2 {
   display: grid;
