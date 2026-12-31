@@ -297,95 +297,101 @@
   background: #07111f;
   min-height: 360px;
 }
-.ed-hero-pouch-inset {
+.ed-hero-fiber-lens {
   position: absolute;
-  left: clamp(16px, 2.2vw, 30px);
-  bottom: clamp(18px, 2.6vw, 32px);
-  width: clamp(150px, 20vw, 232px);
-  border-radius: 14px;
-  overflow: hidden;
-  background: rgba(10, 22, 40, 0.90);
-  border: 1px solid rgba(255, 255, 255, 0.28);
-  box-shadow: 0 22px 54px rgba(0, 0, 0, 0.56);
-  transform: rotate(-2.5deg);
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  left: clamp(22px, 3vw, 46px);
+  top: 50%;
+  transform: translateY(-50%);
+  width: clamp(168px, 21vw, 256px);
   z-index: 3;
   text-decoration: none;
-  display: block;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  animation: fiberLensFloat 6s ease-in-out infinite;
 }
-.ed-hero-pouch-inset:hover {
-  transform: rotate(0deg) translateY(-4px) scale(1.03);
-  box-shadow: 0 28px 64px rgba(0, 0, 0, 0.65);
+@keyframes fiberLensFloat {
+  0%, 100% { transform: translateY(-50%) translateX(0); }
+  50% { transform: translateY(calc(-50% - 10px)) translateX(2px); }
 }
-.ed-hero-pouch-inset img {
+.ed-hero-fiber-orb {
+  position: relative;
   width: 100%;
-  aspect-ratio: 16/10;
-  object-fit: cover;
-  object-position: center 45%;
-  display: block;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 1.5px solid rgba(224, 242, 254, 0.58);
+  box-shadow:
+    0 24px 60px rgba(0, 0, 0, 0.58),
+    0 0 0 8px rgba(186, 230, 253, 0.08),
+    0 0 38px rgba(56, 189, 248, 0.28),
+    inset 0 0 22px rgba(255, 255, 255, 0.22);
+  background: #0a1628;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
 }
-.ed-hero-pouch-cap {
-  padding: 7px 11px;
+.ed-hero-fiber-lens:hover .ed-hero-fiber-orb {
+  transform: scale(1.04);
+  box-shadow:
+    0 30px 72px rgba(0, 0, 0, 0.68),
+    0 0 0 10px rgba(186, 230, 253, 0.14),
+    0 0 52px rgba(56, 189, 248, 0.42),
+    inset 0 0 26px rgba(255, 255, 255, 0.3);
+}
+.ed-hero-fiber-orb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 54%;
+  display: block;
+  transform: scale(1.12);
+}
+.ed-hero-fiber-tag {
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(7, 17, 31, 0.78);
+  border: 1px solid rgba(186, 230, 253, 0.36);
+  backdrop-filter: blur(10px);
+  color: #e0f2fe;
   font-family: 'DM Sans', sans-serif;
   font-size: 11px;
   font-weight: 700;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: #f8fafc;
-  background: linear-gradient(90deg, rgba(10, 22, 40, 0.94), rgba(15, 23, 42, 0.88));
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 6px;
+  white-space: nowrap;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.38);
 }
-.ed-hero-pouch-cap span:last-child { color: #fdba74; }
-.ed-hero-float-stage {
-  position: absolute;
-  left: clamp(24px, 3vw, 48px);
-  top: clamp(28px, 6vh, 66px);
-  width: clamp(148px, 19vw, 224px);
-  z-index: 2;
-  pointer-events: none;
-}
-.ed-hero-float-mask {
-  width: 100%;
-  height: auto;
-  display: block;
-  opacity: 0.90;
-  filter: drop-shadow(0 18px 34px rgba(56, 189, 248, 0.24)) drop-shadow(0 0 18px rgba(255, 255, 255, 0.16));
-  animation: maskFloatBreath 5.6s ease-in-out infinite;
-}
-@keyframes maskFloatBreath {
-  0%, 100% { transform: translateY(0) scale(1); filter: drop-shadow(0 18px 34px rgba(56, 189, 248, 0.22)) drop-shadow(0 0 14px rgba(255, 255, 255, 0.14)); }
-  50% { transform: translateY(-9px) scale(1.03); filter: drop-shadow(0 24px 40px rgba(56, 189, 248, 0.34)) drop-shadow(0 0 24px rgba(224, 242, 254, 0.26)); }
+.ed-hero-fiber-tag em {
+  color: #fdba74;
+  font-style: normal;
 }
 .h2-bubble {
   position: absolute;
   border-radius: 50%;
   border: 1px solid rgba(224, 242, 254, 0.72);
-  background: radial-gradient(circle at 32% 30%, rgba(255, 255, 255, 0.85), rgba(186, 230, 253, 0.20));
-  box-shadow: 0 0 8px rgba(125, 211, 252, 0.40);
+  background: radial-gradient(circle at 32% 30%, rgba(255, 255, 255, 0.88), rgba(186, 230, 253, 0.22));
+  box-shadow: 0 0 9px rgba(125, 211, 252, 0.46);
   animation: h2Rise 4.2s ease-in infinite;
   opacity: 0;
+  pointer-events: none;
 }
-.h2-bubble.b1 { width: 9px; height: 9px; left: 22%; bottom: 30%; animation-delay: 0s; animation-duration: 3.8s; }
-.h2-bubble.b2 { width: 6px; height: 6px; left: 48%; bottom: 24%; animation-delay: 0.9s; animation-duration: 4.5s; }
-.h2-bubble.b3 { width: 11px; height: 11px; left: 72%; bottom: 34%; animation-delay: 1.6s; animation-duration: 4.1s; }
-.h2-bubble.b4 { width: 5px; height: 5px; left: 36%; bottom: 48%; animation-delay: 2.2s; animation-duration: 3.4s; }
-.h2-bubble.b5 { width: 8px; height: 8px; left: 60%; bottom: 52%; animation-delay: 2.9s; animation-duration: 4.7s; }
-.h2-bubble.b6 { width: 6px; height: 6px; left: 82%; bottom: 20%; animation-delay: 0.5s; animation-duration: 3.9s; }
+.h2-bubble.b1 { width: 10px; height: 10px; left: 14%; top: 22%; animation-delay: 0s; animation-duration: 3.9s; }
+.h2-bubble.b2 { width: 7px; height: 7px; left: 78%; top: 18%; animation-delay: 1.1s; animation-duration: 4.4s; }
+.h2-bubble.b3 { width: 12px; height: 12px; left: 84%; top: 62%; animation-delay: 1.8s; animation-duration: 4.2s; }
+.h2-bubble.b4 { width: 6px; height: 6px; left: 8%; top: 64%; animation-delay: 2.4s; animation-duration: 3.6s; }
+.h2-bubble.b5 { width: 8px; height: 8px; left: 46%; top: 6%; animation-delay: 0.6s; animation-duration: 4.6s; }
 @keyframes h2Rise {
-  0% { transform: translateY(0) scale(0.7); opacity: 0; }
-  18% { opacity: 0.85; }
-  85% { opacity: 0.65; }
-  100% { transform: translateY(-68px) translateX(6px) scale(1.1); opacity: 0; }
+  0% { transform: translateY(0) scale(0.65); opacity: 0; }
+  20% { opacity: 0.88; }
+  85% { opacity: 0.6; }
+  100% { transform: translateY(-48px) translateX(5px) scale(1.1); opacity: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .ed-hero-float-mask, .h2-bubble { animation: none; opacity: 0.7; }
+  .ed-hero-fiber-lens, .h2-bubble { animation: none; opacity: 0.78; }
 }
-@media (max-width: 600px) {
-  .ed-hero-pouch-inset { width: 142px; left: 12px; bottom: 12px; }
-  .ed-hero-float-stage { width: 118px; left: 18px; top: 18px; }
+@media (max-width: 640px) {
+  .ed-hero-fiber-lens { width: 132px; left: 12px; top: auto; bottom: 16px; transform: none; animation: none; }
+  .ed-hero-fiber-tag { font-size: 11px; padding: 4px 10px; }
 }
 .ed-hero-media {
   position: absolute;
@@ -964,18 +970,16 @@
   </div>
   <div class="ed-hero-visual">
     <img class="ed-hero-media" src="assets/images/mask-v2/mask-hero-drenched-skin.webp" srcset="assets/images/mask-v2/mask-hero-drenched-skin-w800.webp 800w, assets/images/mask-v2/mask-hero-drenched-skin.webp 1344w" sizes="(max-width: 980px) 100vw, 56vw" alt="Serum-drenched translucent solid-state hydrogen sheet mask glistening with dewy microbubbles on luminous skin" width="1344" height="756" style="object-position: 66% 24%;" decoding="async" fetchpriority="high">
-    <div class="ed-hero-float-stage" aria-hidden="true">
-      <img class="ed-hero-float-mask" src="assets/images/mask-v2/mask-sheet-floating-cutout.webp" alt="" width="520" height="459" loading="eager" decoding="async">
-      <span class="h2-bubble b1"></span>
-      <span class="h2-bubble b2"></span>
-      <span class="h2-bubble b3"></span>
-      <span class="h2-bubble b4"></span>
-      <span class="h2-bubble b5"></span>
-      <span class="h2-bubble b6"></span>
-    </div>
-    <a href="#visual-gallery" class="ed-hero-pouch-inset" aria-label="Inspect MUQI Dual-Chamber Fresh-Activated Hydrogen Mask Pouch">
-      <img src="assets/images/mask-v2/mask-dual-chamber-en-w800.webp" alt="MUQI +H2 dual-chamber fresh-activated hydrogen sheet mask pouch" width="800" height="450" loading="eager" decoding="async">
-      <div class="ed-hero-pouch-cap"><span>Dual-Chamber A&rarr;B</span><span>Fresh H&#8322; &rarr;</span></div>
+    <a href="#visual-gallery" class="ed-hero-fiber-lens" aria-label="Inspect active solid-state hydrogen Tencel fiber micro-bubble activation">
+      <div class="ed-hero-fiber-orb">
+        <img src="assets/media/h2-membrane-2026/B01_tencel_droplet_h2.jpg" alt="Macro view of clear serum droplet activating hydrogen microbubbles across Tencel nonwoven fibers" width="1344" height="756" loading="eager" decoding="async">
+      </div>
+      <span class="ed-hero-fiber-tag">Active H&#8322; Fiber · <em>Micro-Bubble Release</em></span>
+      <span class="h2-bubble b1" aria-hidden="true"></span>
+      <span class="h2-bubble b2" aria-hidden="true"></span>
+      <span class="h2-bubble b3" aria-hidden="true"></span>
+      <span class="h2-bubble b4" aria-hidden="true"></span>
+      <span class="h2-bubble b5" aria-hidden="true"></span>
     </a>
   </div>
 </section>
