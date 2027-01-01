@@ -22,11 +22,14 @@
   Access-Control-Allow-Origin: *
   Cache-Control: public, max-age=86400, stale-while-revalidate=3600
   Link: <https://www.emuqi.com/h2report/>; rel="canonical"
+  X-Robots-Tag: noindex, nofollow
 
 /Solid-State-vs-PEM-9-Dimension-Brand-Guide.pdf
   Content-Type: application/pdf
   Access-Control-Allow-Origin: *
   Cache-Control: public, max-age=86400, stale-while-revalidate=3600
+  Link: <https://www.emuqi.com/solid-state-hydrogen-vs-pem-electrolysis.html>; rel="canonical"
+  X-Robots-Tag: noindex, nofollow
 
 /sitemap.xml
   Cache-Control: public, max-age=300, must-revalidate

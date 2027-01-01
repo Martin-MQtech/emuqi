@@ -22,6 +22,8 @@ tar --exclude='.git' \
     --exclude='README.md' \
     --exclude='LICENSE' \
     --exclude='.gitignore' \
+    --exclude='.gemini-task' \
+    --exclude='CONTRIBUTING.md' \
     --exclude='.DS_Store' \
     --exclude='.htaccess' \
     --exclude='wrangler.jsonc' \
@@ -35,6 +37,7 @@ STUBS=(
   "_site/hub.html"
   "_site/h2-wellness-hub/resources.html"
   "_site/h2-wellness-hub/zh/resources.html"
+  "_site/zh/h2-wellness-hub/index.html"
   "_site/blog/hydrogen-ten-questions-video-series.html"
   "_site/blog/solid-state-hydrogen-foot-spa-consumables.html"
   "_site/blog/solid-state-hydrogen-facial-steamer-upgrade.html"
@@ -60,6 +63,8 @@ test ! -d _site/research
 test ! -d _site/scripts
 test ! -d _site/templates
 test ! -d _site/scratch
+test ! -d _site/.gemini-task
+test ! -f _site/CONTRIBUTING.md
 
 # Enforce Cloudflare Pages 25 MiB (26,214,400 byte) per-file limit
 OVERSIZE="$(find _site -type f -size +26214400c)"

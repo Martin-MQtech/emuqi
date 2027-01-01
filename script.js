@@ -293,25 +293,115 @@
     });
   }
 
+  var RFQ_FORM_SELECTOR = '#homeRfqForm, #b2bInquiryForm, #ceramicBallRfqForm, #macaRfqForm, #mphRfqForm, #bathRfqForm, #maskRfqForm, #cartridgeRfqForm, #appRfqForm, #patchRfqForm, #soapRfqForm, .mq-rfq-form';
+
   /* ---------------- W-08: B2B decision-relief facts strip ----------------
-     Injected above the RFQ forms. Facts only — all four lines already exist
-     on emuqi.com or in llms-full.txt (no invented MOQ/warranty numbers). */
+     Injected above all RFQ forms across home, contact, and product pages.
+     Facts only — all six lines already exist on emuqi.com or in llms-full.txt. */
   function initDecisionFacts() {
-    var anchor = document.getElementById('b2bInquiryForm') || document.getElementById('homeRfqForm');
-    if (!anchor || document.getElementById('mqDecisionFacts')) return;
+    var forms = document.querySelectorAll(RFQ_FORM_SELECTOR);
+    if (!forms.length) return;
     var facts = isZh
       ? ['⚡ 12 个工作小时内响应', '🧪 样品窗口 5–22 天', '🏭 OEM 批量 20–25 个工作日发货', '🧾 SGS 等第三方检测报告可提供', '💰 最小起订金额 10,000 美元', '📅 产品有效期 12–60 个月（因产品而异）']
       : ['⚡ Response within 12 business hours', '🧪 Sample window 5–22 days', '🏭 OEM batches dispatched in 20–25 business days', '🧾 SGS third-party test reports available', '💰 Minimum order value USD 10,000', '📅 Product validity 12–60 months (varies by product)'];
-    var strip = document.createElement('div');
-    strip.id = 'mqDecisionFacts';
-    strip.setAttribute('role', 'list');
-    strip.setAttribute('aria-label', isZh ? '服务与交付事实' : 'Service and delivery facts');
-    strip.style.cssText = 'display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:10px;padding:12px 16px;font-size:13px;color:#334155;margin:0 0 18px';
-    strip.innerHTML = facts.map(function (f) { return '<span role="listitem">' + f + '</span>'; }).join('');
-    anchor.parentNode.insertBefore(strip, anchor);
+    forms.forEach(function (anchor, idx) {
+      if (!anchor || !anchor.parentNode) return;
+      if (anchor.dataset.mqDecisionFactsAdded) return;
+      if (anchor.previousElementSibling && (anchor.previousElementSibling.id === 'mqDecisionFacts' || anchor.previousElementSibling.classList.contains('mq-decision-facts'))) {
+        anchor.dataset.mqDecisionFactsAdded = '1';
+        return;
+      }
+      anchor.dataset.mqDecisionFactsAdded = '1';
+      var strip = document.createElement('div');
+      if (idx === 0 && !document.getElementById('mqDecisionFacts')) {
+        strip.id = 'mqDecisionFacts';
+      }
+      strip.className = 'mq-decision-facts';
+      strip.setAttribute('role', 'list');
+      strip.setAttribute('aria-label', isZh ? '服务与交付事实' : 'Service and delivery facts');
+      strip.style.cssText = 'display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;background:#f1f5f9;border:1px solid #e2e8f0;border-radius:10px;padding:12px 16px;font-size:13px;color:#334155;margin:0 0 18px';
+      strip.innerHTML = facts.map(function (f) { return '<span role="listitem">' + f + '</span>'; }).join('');
+      anchor.parentNode.insertBefore(strip, anchor);
+    });
   }
 
-  /* ---------------- RFQ privacy-safe email intent ---------------- */
+  /* ---------------- RFQ privacy-safe email intent & copy fallback ---------------- */
+  function copyTextToClipboard(text, callback) {
+    if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+      navigator.clipboard.writeText(text).then(function () {
+        callback(true);
+      }, function () {
+        fallbackCopy(text, callback);
+      });
+    } else {
+      fallbackCopy(text, callback);
+    }
+  }
+
+  function fallbackCopy(text, callback) {
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.cssText = 'position:fixed;left:-9999px;top:-9999px;opacity:0';
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      callback(!!ok);
+    } catch (e) {
+      callback(false);
+    }
+  }
+
+  function renderRfqFallbackBox(form, fullText, waUrl) {
+    var boxId = 'mqRfqFeedback_' + (form.id || 'form');
+    var box = document.getElementById(boxId);
+    if (!box) {
+      box = document.createElement('div');
+      box.id = boxId;
+      box.className = 'mq-rfq-feedback';
+      box.setAttribute('role', 'status');
+      box.setAttribute('aria-live', 'polite');
+      box.style.cssText = 'margin-top:16px;padding:16px 18px;border-radius:10px;background:#ecfdf5;border:1.5px solid #10b981;color:#065f46;font-size:13.5px;line-height:1.6';
+      if (form.parentNode) {
+        form.parentNode.insertBefore(box, form.nextSibling);
+      } else {
+        form.appendChild(box);
+      }
+    }
+
+    var titleText = isZh
+      ? '✓ 询盘内容已生成（已为您保留表单内容，未清空）'
+      : '✓ Inquiry Ready (Your form entries have been preserved)';
+    var hintHtml = isZh
+      ? '若您的设备未自动打开邮件客户端，请点击下方一键复制询盘内容发送至 <strong>muqizb@gmail.com</strong>，或直接通过 WhatsApp 发送：'
+      : 'If your device did not automatically open an email client, click below to copy your inquiry details and send them to <strong>muqizb@gmail.com</strong>, or send directly via WhatsApp:';
+    var copyLabel = isZh ? '一键复制询盘内容' : 'Copy Inquiry Details';
+    var copiedLabel = isZh ? '已复制 ✓' : 'Copied! ✓';
+    var waLabel = isZh ? '通过 WhatsApp 发送' : 'Send via WhatsApp';
+
+    box.innerHTML =
+      '<div style="font-weight:700;margin-bottom:6px;font-size:14.5px">' + titleText + '</div>' +
+      '<div style="margin-bottom:12px">' + hintHtml + '</div>' +
+      '<div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">' +
+        '<button type="button" class="mq-copy-rfq-btn" style="cursor:pointer;padding:9px 16px;border-radius:8px;border:none;background:#059669;color:#ffffff;font-weight:700;font-size:13px">' + copyLabel + '</button>' +
+        '<a href="' + waUrl + '" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;padding:9px 16px;border-radius:8px;background:#25D366;color:#ffffff;text-decoration:none;font-weight:700;font-size:13px">' + waLabel + '</a>' +
+      '</div>';
+
+    var copyBtn = box.querySelector('.mq-copy-rfq-btn');
+    if (copyBtn) {
+      copyBtn.addEventListener('click', function () {
+        copyTextToClipboard(fullText, function (ok) {
+          if (ok) {
+            copyBtn.textContent = copiedLabel;
+            setTimeout(function () { copyBtn.textContent = copyLabel; }, 2600);
+          }
+        });
+      });
+    }
+  }
+
   function initRfqForms() {
     var contactForm = document.getElementById('b2bInquiryForm');
     if (contactForm) {
@@ -324,7 +414,7 @@
       } catch (e) {}
     }
 
-    document.querySelectorAll('#homeRfqForm, #b2bInquiryForm').forEach(function (form) {
+    document.querySelectorAll(RFQ_FORM_SELECTOR).forEach(function (form) {
       if (!form || form.dataset.mqRfqBound) return;
       form.dataset.mqRfqBound = '1';
       form.addEventListener('submit', function (event) {
@@ -336,30 +426,61 @@
           var field = document.getElementById(id);
           return field ? field.value.trim() : '';
         };
-        var isHome = form.id === 'homeRfqForm';
-        var name = isHome ? value('rfqName') : (value('firstName') + ' ' + value('lastName')).trim();
-        var email = value(isHome ? 'rfqEmail' : 'workEmail');
-        var company = value(isHome ? 'rfqCompany' : 'companyName');
-        var phone = isHome ? '' : value('phoneWhatsApp');
-        var interest = value(isHome ? 'rfqMaterial' : 'interestCategory');
-        var message = value(isHome ? 'rfqMessage' : 'inquiryMessage');
-        var lines = ['Name: ' + name, 'Email: ' + email, 'Company: ' + company];
-        if (phone) lines.push('WhatsApp/Phone: ' + phone);
         var ctx = getLeadContext();
-        lines.push('Interest: ' + interest, 'Source Category: ' + ctx.category, 'Source Page: ' + ctx.title, 'Source URL: ' + ctx.url);
-        if (ctx.ref) lines.push('Referrer: ' + ctx.ref);
-        lines.push('', 'Requirements:', message);
-        var subject = '[MUQI | ' + ctx.category + '] B2B Inquiry: ' + (company || name || 'MUQI Ceramics');
-        var mailto = 'mailto:muqizb@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\n'));
+        var lines = [];
+        var company = '';
+        var name = '';
+        var interest = '';
+
+        if (form.id === 'homeRfqForm' || form.id === 'b2bInquiryForm') {
+          var isHome = form.id === 'homeRfqForm';
+          name = isHome ? value('rfqName') : (value('firstName') + ' ' + value('lastName')).trim();
+          var email = value(isHome ? 'rfqEmail' : 'workEmail');
+          company = value(isHome ? 'rfqCompany' : 'companyName');
+          var phone = isHome ? '' : value('phoneWhatsApp');
+          interest = value(isHome ? 'rfqMaterial' : 'interestCategory');
+          var message = value(isHome ? 'rfqMessage' : 'inquiryMessage');
+          lines.push('Name: ' + name, 'Email: ' + email, 'Company: ' + company);
+          if (phone) lines.push('WhatsApp/Phone: ' + phone);
+          lines.push('Interest: ' + interest, 'Source Category: ' + ctx.category, 'Source Page: ' + ctx.title, 'Source URL: ' + ctx.url);
+          if (ctx.ref) lines.push('Referrer: ' + ctx.ref);
+          lines.push('', 'Requirements:', message);
+        } else {
+          form.querySelectorAll('input, select, textarea').forEach(function (el) {
+            if (!el || el.classList.contains('mq-hp-field')) return;
+            var t = (el.type || '').toLowerCase();
+            if (t === 'submit' || t === 'button' || t === 'reset' || t === 'checkbox' || t === 'radio') return;
+            var val = (el.value || '').trim();
+            if (!val) return;
+            var rawKey = (el.name || el.id || 'Field').replace(/_/g, ' ');
+            var label = rawKey.charAt(0).toUpperCase() + rawKey.slice(1);
+            lines.push(label + ': ' + val);
+            var low = rawKey.toLowerCase();
+            if (!name && low.indexOf('name') !== -1 && low.indexOf('company') === -1) name = val;
+            if (!company && low.indexOf('company') !== -1) company = val;
+            if (!interest && (low.indexOf('category') !== -1 || low.indexOf('application') !== -1 || low.indexOf('branch') !== -1 || low.indexOf('format') !== -1 || low.indexOf('variant') !== -1 || low.indexOf('size') !== -1)) {
+              interest = val;
+            }
+          });
+          lines.push('Source Category: ' + ctx.category, 'Source Page: ' + ctx.title, 'Source URL: ' + ctx.url);
+          if (ctx.ref) lines.push('Referrer: ' + ctx.ref);
+        }
+
+        var subject = '[MUQI | ' + ctx.category + '] B2B Inquiry: ' + (company || name || ctx.title || 'MUQI Ceramics');
+        var bodyText = lines.join('\n');
+        var fullCopyText = 'To: muqizb@gmail.com\nSubject: ' + subject + '\n\n' + bodyText;
+        var mailto = 'mailto:muqizb@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(bodyText);
+        var waUrl = 'https://wa.me/8613964416725?text=' + encodeURIComponent(subject + '\n\n' + bodyText);
 
         if (getConsent() === 'accepted') {
           window.dataLayer = window.dataLayer || [];
-          window.dataLayer.push({ event: 'rfq_email_intent', form: form.id, interest: interest });
+          window.dataLayer.push({ event: 'rfq_email_intent', form: form.id || 'mq-rfq-form', interest: interest || ctx.category });
         }
-        var success = document.getElementById(isHome ? 'homeRfqSuccess' : 'formSuccessMsg');
+
+        var success = document.getElementById(form.id === 'homeRfqForm' ? 'homeRfqSuccess' : (form.id === 'b2bInquiryForm' ? 'formSuccessMsg' : ''));
         if (success) success.style.display = 'block';
+        renderRfqFallbackBox(form, fullCopyText, waUrl);
         window.location.href = mailto;
-        form.reset();
       });
     });
   }

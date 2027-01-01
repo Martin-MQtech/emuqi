@@ -51,3 +51,4 @@ __pycache__/
 distribution_packages/
 PROJECT_EXECUTION_MANUAL.md
 scratch/
+.gemini-task/

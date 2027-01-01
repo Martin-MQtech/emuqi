@@ -1,4 +1,5 @@
 import re, os
+import urllib.parse
 with open('/Users/martin/Documents/2026 BUSINESS MTRIX /20260721 MUQI 网站建设/emuqi/sitemap.xml') as f:
     sitemap_text = f.read()
 
@@ -19,6 +20,7 @@ print(f"Total Sitemap URLs: {len(sitemap_urls)}")
 sitemap_rel = set()
 for u in sitemap_urls:
     path = u.replace('https://www.emuqi.com/', '').replace('https://emuqi.com/', '')
+    path = urllib.parse.unquote(path)
     if not path or path == '':
         sitemap_rel.add('index.html')
     elif path.endswith('/'):

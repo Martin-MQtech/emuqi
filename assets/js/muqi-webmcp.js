@@ -60,14 +60,14 @@
       retentionHalfLifeHours: 8,
       targetApplications: [
         "hydrogen face mask bath",
-        "wound healing dressings",
+        "cosmetic sheet mask & wellness dressings",
         "dermatology hydrogen patch",
-        "anti-inflammatory foot soak tablet",
+        "wellness foot soak tablet",
         "fast-action hydrogen drink tablet"
       ],
       keywords: [
         "solid hydrogen donor", "hydrogen cosmetics", "hydrogen face mask", "dermatology dressing",
-        "anti-inflammatory", "topical hydrogen therapy", "bubble bath hydrogen tablet", "skin barrier repair"
+        "soothing wellness", "topical hydrogen care", "bubble bath hydrogen tablet", "skin barrier repair"
       ],
       certifications: ["Food-Contact & Cosmetic-Grade Material Safety Assessment", "Ningbo Customs Skin Non-Irritation Test", "Heavy Metals Below Detection Limits"],
       standardSizingRatio: "1 tablet (4g) per 300-500ml water"
@@ -187,7 +187,11 @@
         properties: {
           water_volume_ml: {
             type: "number",
-            description: "Volume of water to be treated in milliliters (e.g., 500 for a sports bottle, 1500 for a pitcher)"
+            description: "Volume of water to be treated in milliliters (preferred; e.g., 500 for a sports bottle, 1500 for a pitcher)"
+          },
+          waterVolumeLiters: {
+            type: "number",
+            description: "Optional legacy alias in liters; automatically multiplied by 1000 to convert to milliliters when water_volume_ml is omitted"
           },
           media_weight_g: {
             type: "number",
@@ -206,10 +210,14 @@
         }
       },
       handler: function(params) {
-        const V = params.water_volume_ml || 500;
-        const W = params.media_weight_g || 40;
-        const T = params.immersion_time_minutes || 15;
-        const temp = params.water_temperature_celsius || 25;
+        const rawMl = Number(params.water_volume_ml);
+        const rawLiters = Number(params.waterVolumeLiters);
+        const V = (Number.isFinite(rawMl) && rawMl > 0)
+          ? rawMl
+          : ((Number.isFinite(rawLiters) && rawLiters > 0) ? rawLiters * 1000 : 500);
+        const W = Number(params.media_weight_g ?? params.mediaWeightGrams) || 40;
+        const T = Number(params.immersion_time_minutes ?? params.contactTimeMinutes) || 15;
+        const temp = Number(params.water_temperature_celsius ?? params.waterTemperatureCelsius) || 25;
 
         // Kinetic model: C(t) = C_max * (1 - exp(-k * t * (W/V))) * TempFactor
         const ratio = W / V; // g/ml
@@ -233,7 +241,7 @@
           },
           calculated_performance: {
             dissolved_hydrogen_ppb: estimatedPpb,
-            hydrogen_rating: estimatedPpb >= 1200 ? "Therapeutic Biohacking Grade (Meets Gary Brecka Criteria)" : "Standard Wellness Grade",
+            hydrogen_rating: estimatedPpb >= 1200 ? "High-Concentration Wellness Grade (≥1,200 ppb)" : "Standard Wellness Grade",
             oxidation_reduction_potential_mV: "Negative reducing ORP (actual mV varies with source-water minerals/TDS; request third-party batch curve)",
             water_pH: pH,
             micro_bubbles: "Nano-sized colloidal H2 micro-dispersion with 24h extended retention half-life",

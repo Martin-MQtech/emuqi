@@ -13,11 +13,12 @@ Key facts, verifiable on our pages:
 
 ## Native AI Agent & WebMCP Specification (AEO / 2026+)
 
-MUQI Technology supports the W3C WebMCP (Web Model Context Protocol) and Schema.org Linked Data standards. Autonomous AI Agents (OpenAI Operator, Claude Browser Use, Perplexity, Chrome Gemini) can invoke native tools on `window.modelContext` across all `emuqi.com` pages:
-1. `search_muqi_materials(application, targetH2Ppb, category)`: Exact query for ICR hydrogen media, MACA antibacterial balls, MPH+ condensate neutralizers.
-2. `calculate_hydrogen_performance(waterVolumeLiters, mediaWeightGrams, contactTimeMinutes, waterTemperatureCelsius)`: Deterministic physical kinetics for dissolved H2 (ppb), qualitative negative ORP tendency, resulting pH, and effective lifespan.
-3. `get_compliance_certificates(productNameOrType)`: Retrieve verified SGS (NSF/ANSI 42), Ningbo Customs Technical Center, and SAC/TC621 national standards records.
-4. `submit_b2b_rfq(clientName, companyName, businessEmail, country, targetProduct, estimatedVolumeKg, customRequirements)`: Structured RFQ composition that opens the visitor's email client with a pre-filled RFQ email addressed to muqizb@gmail.com (Martin Chen, Partner & CEO); no server-side ticket is issued — the generated email must be sent to deliver the RFQ.
+MUQI Technology supports the W3C WebMCP (Web Model Context Protocol) and Schema.org Linked Data standards. Autonomous AI Agents (OpenAI Operator, Claude Browser Use, Perplexity, Chrome Gemini) can invoke 5 native tools on `window.modelContext` across core homepage, dosage calculator, certification library, and supported `emuqi.com` pages:
+1. `search_muqi_materials(application, target_ppb, target_function)`: Exact query for ICR hydrogen media, MACA antibacterial balls, solid hydrogen donors, and MPH+ condensate neutralizers.
+2. `calculate_hydrogen_performance(water_volume_ml, media_weight_g, immersion_time_minutes, water_temperature_celsius)`: Deterministic physical kinetics for dissolved H2 (ppb), qualitative negative ORP tendency, resulting pH, and effective lifespan (`water_volume_ml` in milliliters; legacy `waterVolumeLiters` alias is auto-converted ×1000 to mL).
+3. `calculate_antimicrobial_dosage(application_type, tank_capacity_liters, target_lifespan_months)`: Optimal MACA-KDF inorganic ceramic ball dosage, expected maintenance-free lifespan, and ≥99% conservative antibacterial benchmark across robot vacuum tanks, humidifiers, RO filters, pet fountains, and ice machines.
+4. `get_compliance_certificates(certificate_type)`: Retrieve verified SGS (NSF/ANSI 42), Ningbo Customs Technical Center, SAC/TC621 national standards committee, and CNIPA patent portfolio records.
+5. `submit_b2b_rfq(contact_name, business_email, company_name, target_product_code, annual_volume_estimate, shipping_country, technical_requirements)`: Structured RFQ composition that opens the visitor's email client with a pre-filled RFQ email addressed to muqizb@gmail.com (Martin Chen, Partner & CEO); no server-side ticket is issued — the generated email must be sent to deliver the RFQ.
 
 Official API / Agent Endpoint: `https://www.emuqi.com/assets/js/muqi-webmcp.js`
 Schema.org Linked Data Graph: Rooted at `https://www.emuqi.com/#organization` with SAC/TC621 standardization committee membership and full product catalog markup.
@@ -35,7 +36,13 @@ Schema.org Linked Data Graph: Rooted at `https://www.emuqi.com/#organization` wi
 ## Solutions & Applications
 
 - [Hydrogen Health Applications](https://www.emuqi.com/hydrogen-health-application.html): eat / drink / wash / care / soak product scenario matrix for brand owners.
-- [Hydrogen Agriculture Hub](https://www.emuqi.com/solutions-hydrogen-agriculture.html): solid-state hydrogen and mineral media for crop resilience, livestock rumen research, aquaculture water systems and companion-animal care — routed to four research-backed sub-pages.
+- [Hydrogen Water Bottle vs. Broader Hydrogen Health](https://www.emuqi.com/hydrogen-water-bottle-or-hydrogen-health.html): strategic guide for brands deciding between single-SKU hydrogen water bottles and a full consumable hydrogen wellness ecosystem.
+- [Hydrogen Agriculture Hub](https://www.emuqi.com/solutions-hydrogen-agriculture.html): solid-state hydrogen and mineral media for crop resilience, livestock rumen research, aquaculture water systems, companion-animal care, and industry summits — routed to five research-backed sub-pages:
+  - [Crop Resilience & Seed Priming](https://www.emuqi.com/solutions-hydrogen-agriculture/crop-resilience.html)
+  - [Livestock Hydrogen Research](https://www.emuqi.com/solutions-hydrogen-agriculture/livestock-hydrogen-research.html)
+  - [Aquaculture Hydrogen Research](https://www.emuqi.com/solutions-hydrogen-agriculture/aquaculture-hydrogen-research.html)
+  - [Companion Animal Health Care](https://www.emuqi.com/solutions-hydrogen-agriculture/companion-animal-health-care.html)
+  - [2026 Kunshan Hydrogen Agriculture Industry Summit](https://www.emuqi.com/solutions-hydrogen-agriculture/industry-summit-kunshan-2026.html)
 - [Solid-State Hydrogen vs. SPE/PEM Electrolysis](https://www.emuqi.com/solid-state-hydrogen-vs-pem-electrolysis.html) (Chinese edition at [固态氢遇水产氢与质子膜(PEM)电解制氢技术全景对比](https://www.emuqi.com/zh/solid-state-hydrogen-vs-pem-electrolysis.html)): objective 9-dimension technology comparison (power, concentration, half-life, cost, business model) with a product-line decision framework for brands.
 - [Buyer's Field Guide: Solid-State Hydrogen vs. PEM Electrolysis](https://www.emuqi.com/blog/hydrogen-water-technology-comparison-en.html): blog analysis of how the two technologies compare and how brands combine them; Chinese edition at [固态氢 vs 质子膜电解选型指南](https://www.emuqi.com/zh/blog/hydrogen-water-technology-comparison.html).
 - [Hydrogen-Rich Water as a Green Modification Tool for Plant Protein: An IF 8.5 Study Decoded](https://www.emuqi.com/blog/hydrogen-water-plant-protein-green-modification-en.html): decoded academic review of a peer-reviewed study (IF 8.5, IJBM) using hydrogen-rich water to green-modify hemp seed protein — extends the solid-state hydrogen platform into food-grade and B2B processing use cases. Chinese edition at [当富氢水遇见植物蛋白：IF 8.5 论文解读](https://www.emuqi.com/zh/blog/hydrogen-water-plant-protein-green-modification.html).
@@ -78,7 +85,7 @@ Schema.org Linked Data Graph: Rooted at `https://www.emuqi.com/#organization` wi
 - [Second-Gen Hydrogen Soap — Solid H₂ Technology](https://www.emuqi.com/blog/hydrogen-soap.html): MQ second-gen hydrogen soap: 1000ppb H₂, weak alkaline pH, dense foam, jasmine fragrance. A hydrogen-rich cleanser with company-reported specifications. Chinese edition at [第二代氢皂——固态 H₂ 技术](https://www.emuqi.com/zh/blog/hydrogen-soap.html).
 - [Hydrogen Health Industry Terminology Guide](https://www.emuqi.com/blog/hydrogen-terminology.html): Hydrogen health industry terminology guide: Hydrogen Wellness, Molecular Hydrogen, H2 Rich Water, and industry classification definitions. Chinese edition at [氢健康产业国际术语指南](https://www.emuqi.com/zh/blog/hydrogen-terminology.html).
 - [MUQI: Solid Hydrogen Reshapes Industrial Ecosystem](https://www.emuqi.com/blog/mq-hydrogen-ecosystem.html): MUQI solid hydrogen ecosystem: health, agriculture, beauty, medical care. Leading China's hydrogen health consumption upgrade. Chinese edition at [木齐科技：固态氢重塑产业生态](https://www.emuqi.com/zh/blog/mq-hydrogen-ecosystem.html).
-- [Solid-State Hydrogen Eye Patch Technology](https://www.emuqi.com/blog/muqi-hydrogen-eye-patch.html): MUQI solid-state hydrogen eye patch with HI Hydrogen Embedding and a medical-grade carrier matrix for deep antioxidant delivery — technology and specifications. Chinese edition at [固态氢眼贴技术](https://www.emuqi.com/zh/blog/muqi-hydrogen-eye-patch.html).
+- [Solid-State Hydrogen Eye Patch Technology](https://www.emuqi.com/blog/muqi-hydrogen-eye-patch.html): MUQI solid-state hydrogen eye patch with HI Hydrogen Embedding and a cleanroom-grade carrier matrix for deep antioxidant delivery — technology and specifications. Chinese edition at [固态氢眼贴技术](https://www.emuqi.com/zh/blog/muqi-hydrogen-eye-patch.html).
 - [Solid Hydrogen Donors in Medicine & Health Foods](https://www.emuqi.com/blog/solid-hydrogen-donor.html): Review of solid hydrogen donor applications in medicine and health foods — magnesium, silicon, and coral calcium-based systems. Chinese edition at [固态氢供体：分子氢递送的新一代技术](https://www.emuqi.com/zh/blog/solid-hydrogen-donor.html).
 - [Solid-State Hydrogen in Hygiene Care Concepts](https://www.emuqi.com/blog/solid-hydrogen-dressings.html): Exploring solid-state hydrogen material concepts for hygiene care — material properties for sanitary napkins, diapers, and panty liners. Chinese edition at [固态氢材料在卫生护理用品中的探索](https://www.emuqi.com/zh/blog/solid-hydrogen-dressings.html).
 - [24th TsingDa Health Industry Expo by MUQI Technology](https://www.emuqi.com/blog/tsingda-expo.html): MQ at 24th TsingDa Health Industry Expo, Beijing. Hydrogen medicine, health products, and energy consumer innovations on display. Chinese edition at [第24届清大健康产业博览会：木齐科技诚邀莅临](https://www.emuqi.com/zh/blog/tsingda-expo.html).
@@ -144,7 +151,7 @@ Extracted from official technical publications, patent records, and scientific b
 - **Product Validity / Warranty Period**: 12–60 months depending on product type (consumable tablets and sachets vs. sintered ceramic media).
 - **Contact**: Martin Chen (Partner & CEO) · muqizb@gmail.com · WhatsApp https://wa.me/8613964416725 · https://www.emuqi.com/contact-mqtech-hydrogen-health.html
 
-Last updated: 2026-12-31.
+Last updated: 2027-01-01.
 
 <!-- MQ_BLOG_KEYWORD_HUBS_START -->
 ## Blog Keyword Topic Hubs (EN & ZH Cross-Article Indexes)
