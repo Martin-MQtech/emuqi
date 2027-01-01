@@ -354,7 +354,7 @@
     }
   }
 
-  function renderRfqFallbackBox(form, fullText, waUrl) {
+  function getOrCreateRfqFeedbackBox(form) {
     var boxId = 'mqRfqFeedback_' + (form.id || 'form');
     var box = document.getElementById(boxId);
     if (!box) {
@@ -370,13 +370,40 @@
         form.appendChild(box);
       }
     }
+    return box;
+  }
 
+  function escapeHtmlText(str) {
+    return String(str || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function bindCopyButton(box, fullText, copyLabel, copiedLabel) {
+    var copyBtn = box.querySelector('.mq-copy-rfq-btn');
+    if (copyBtn) {
+      copyBtn.addEventListener('click', function () {
+        copyTextToClipboard(fullText, function (ok) {
+          if (ok) {
+            copyBtn.textContent = copiedLabel;
+            setTimeout(function () { copyBtn.textContent = copyLabel; }, 2600);
+          }
+        });
+      });
+    }
+  }
+
+  function renderRfqSuccessBox(form, ticketId, fullText, waUrl) {
+    var box = getOrCreateRfqFeedbackBox(form);
+    var safeTicket = escapeHtmlText(ticketId || 'RFQ-RECEIVED');
     var titleText = isZh
-      ? '✓ 询盘内容已生成（已为您保留表单内容，未清空）'
-      : '✓ Inquiry Ready (Your form entries have been preserved)';
+      ? '✓ 已收到询盘（单号：' + safeTicket + '）'
+      : '✓ Inquiry Received (Ticket: ' + safeTicket + ')';
     var hintHtml = isZh
-      ? '若您的设备未自动打开邮件客户端，请点击下方一键复制询盘内容发送至 <strong>muqizb@gmail.com</strong>，或直接通过 WhatsApp 发送：'
-      : 'If your device did not automatically open an email client, click below to copy your inquiry details and send them to <strong>muqizb@gmail.com</strong>, or send directly via WhatsApp:';
+      ? '我们将在 <strong>12 个工作小时内</strong>回复至您的邮箱。您也可以保留下方询盘备份或通过 WhatsApp 即时沟通：'
+      : 'We will reply to your email within <strong>12 business hours</strong>. You can also copy a record of your inquiry or connect directly on WhatsApp:';
     var copyLabel = isZh ? '一键复制询盘内容' : 'Copy Inquiry Details';
     var copiedLabel = isZh ? '已复制 ✓' : 'Copied! ✓';
     var waLabel = isZh ? '通过 WhatsApp 发送' : 'Send via WhatsApp';
@@ -389,17 +416,32 @@
         '<a href="' + waUrl + '" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;padding:9px 16px;border-radius:8px;background:#25D366;color:#ffffff;text-decoration:none;font-weight:700;font-size:13px">' + waLabel + '</a>' +
       '</div>';
 
-    var copyBtn = box.querySelector('.mq-copy-rfq-btn');
-    if (copyBtn) {
-      copyBtn.addEventListener('click', function () {
-        copyTextToClipboard(fullText, function (ok) {
-          if (ok) {
-            copyBtn.textContent = copiedLabel;
-            setTimeout(function () { copyBtn.textContent = copyLabel; }, 2600);
-          }
-        });
-      });
-    }
+    bindCopyButton(box, fullText, copyLabel, copiedLabel);
+  }
+
+  function renderRfqFallbackBox(form, fullText, waUrl, mailtoUrl) {
+    var box = getOrCreateRfqFeedbackBox(form);
+    var titleText = isZh
+      ? '✓ 询盘内容已生成（已为您保留表单内容，未清空）'
+      : '✓ Inquiry Ready (Your form entries have been preserved)';
+    var hintHtml = isZh
+      ? '请点击下方一键复制询盘内容发送至 <strong>muqizb@gmail.com</strong>、通过 WhatsApp 直连，或打开本机邮件客户端发送：'
+      : 'Click below to copy your inquiry details and send them to <strong>muqizb@gmail.com</strong>, send directly via WhatsApp, or open your email client:';
+    var copyLabel = isZh ? '一键复制询盘内容' : 'Copy Inquiry Details';
+    var copiedLabel = isZh ? '已复制 ✓' : 'Copied! ✓';
+    var waLabel = isZh ? '通过 WhatsApp 发送' : 'Send via WhatsApp';
+    var mailLabel = isZh ? '打开邮件客户端' : 'Open Email Client';
+
+    box.innerHTML =
+      '<div style="font-weight:700;margin-bottom:6px;font-size:14.5px">' + titleText + '</div>' +
+      '<div style="margin-bottom:12px">' + hintHtml + '</div>' +
+      '<div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">' +
+        '<button type="button" class="mq-copy-rfq-btn" style="cursor:pointer;padding:9px 16px;border-radius:8px;border:none;background:#059669;color:#ffffff;font-weight:700;font-size:13px">' + copyLabel + '</button>' +
+        '<a href="' + waUrl + '" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;padding:9px 16px;border-radius:8px;background:#25D366;color:#ffffff;text-decoration:none;font-weight:700;font-size:13px">' + waLabel + '</a>' +
+        (mailtoUrl ? '<a href="' + mailtoUrl + '" style="display:inline-flex;align-items:center;padding:9px 16px;border-radius:8px;background:#0a1628;color:#ffffff;text-decoration:none;font-weight:700;font-size:13px">' + mailLabel + '</a>' : '') +
+      '</div>';
+
+    bindCopyButton(box, fullText, copyLabel, copiedLabel);
   }
 
   function initRfqForms() {
@@ -422,24 +464,43 @@
         var honeypot = form.querySelector('.mq-hp-field');
         if (honeypot && honeypot.value) { form.reset(); return; }
 
+        var submitBtns = Array.prototype.slice.call(form.querySelectorAll('button[type="submit"], input[type="submit"]'));
+        var origLabels = submitBtns.map(function (b) { return b.tagName === 'INPUT' ? b.value : b.textContent; });
+        var sendingLabel = isZh ? '正在提交询盘...' : 'Sending inquiry...';
+        submitBtns.forEach(function (b) {
+          b.disabled = true;
+          if (b.tagName === 'INPUT') { b.value = sendingLabel; } else { b.textContent = sendingLabel; }
+        });
+
+        function restoreSubmitButtons() {
+          submitBtns.forEach(function (b, idx) {
+            b.disabled = false;
+            if (b.tagName === 'INPUT') { b.value = origLabels[idx]; } else { b.textContent = origLabels[idx]; }
+          });
+        }
+
         var value = function (id) {
           var field = document.getElementById(id);
           return field ? field.value.trim() : '';
         };
         var ctx = getLeadContext();
         var lines = [];
+        var fieldsMap = {};
         var company = '';
         var name = '';
+        var email = '';
+        var phone = '';
         var interest = '';
+        var message = '';
 
         if (form.id === 'homeRfqForm' || form.id === 'b2bInquiryForm') {
           var isHome = form.id === 'homeRfqForm';
           name = isHome ? value('rfqName') : (value('firstName') + ' ' + value('lastName')).trim();
-          var email = value(isHome ? 'rfqEmail' : 'workEmail');
+          email = value(isHome ? 'rfqEmail' : 'workEmail');
           company = value(isHome ? 'rfqCompany' : 'companyName');
-          var phone = isHome ? '' : value('phoneWhatsApp');
+          phone = isHome ? '' : value('phoneWhatsApp');
           interest = value(isHome ? 'rfqMaterial' : 'interestCategory');
-          var message = value(isHome ? 'rfqMessage' : 'inquiryMessage');
+          message = value(isHome ? 'rfqMessage' : 'inquiryMessage');
           lines.push('Name: ' + name, 'Email: ' + email, 'Company: ' + company);
           if (phone) lines.push('WhatsApp/Phone: ' + phone);
           lines.push('Interest: ' + interest, 'Source Category: ' + ctx.category, 'Source Page: ' + ctx.title, 'Source URL: ' + ctx.url);
@@ -455,9 +516,15 @@
             var rawKey = (el.name || el.id || 'Field').replace(/_/g, ' ');
             var label = rawKey.charAt(0).toUpperCase() + rawKey.slice(1);
             lines.push(label + ': ' + val);
+            fieldsMap[label] = val;
             var low = rawKey.toLowerCase();
+            if (!email && (t === 'email' || low.indexOf('email') !== -1)) email = val;
             if (!name && low.indexOf('name') !== -1 && low.indexOf('company') === -1) name = val;
             if (!company && low.indexOf('company') !== -1) company = val;
+            if (!phone && (low.indexOf('phone') !== -1 || low.indexOf('whatsapp') !== -1)) phone = val;
+            if (!message && (el.tagName === 'TEXTAREA' || low.indexOf('message') !== -1 || low.indexOf('scope') !== -1 || low.indexOf('note') !== -1 || low.indexOf('quantity') !== -1 || low.indexOf('format') !== -1)) {
+              message = message ? (message + ' | ' + val) : val;
+            }
             if (!interest && (low.indexOf('category') !== -1 || low.indexOf('application') !== -1 || low.indexOf('branch') !== -1 || low.indexOf('format') !== -1 || low.indexOf('variant') !== -1 || low.indexOf('size') !== -1)) {
               interest = val;
             }
@@ -472,15 +539,77 @@
         var mailto = 'mailto:muqizb@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(bodyText);
         var waUrl = 'https://wa.me/8613964416725?text=' + encodeURIComponent(subject + '\n\n' + bodyText);
 
-        if (getConsent() === 'accepted') {
-          window.dataLayer = window.dataLayer || [];
-          window.dataLayer.push({ event: 'rfq_email_intent', form: form.id || 'mq-rfq-form', interest: interest || ctx.category });
+        var payload = {
+          name: name,
+          email: email,
+          company: company,
+          phone: phone,
+          interest: interest || ctx.category,
+          message: message || bodyText,
+          fields: fieldsMap,
+          pageUrl: window.location.href || ctx.url,
+          pageTitle: document.title || ctx.title,
+          referrer: document.referrer || ctx.ref || '',
+          formId: form.id || 'mq-rfq-form',
+          submittedAt: new Date().toISOString(),
+          _gotcha: '',
+          website_hp: ''
+        };
+
+        var successEl = document.getElementById(form.id === 'homeRfqForm' ? 'homeRfqSuccess' : (form.id === 'b2bInquiryForm' ? 'formSuccessMsg' : ''));
+
+        function handleFallback() {
+          if (getConsent() === 'accepted') {
+            window.dataLayer = window.dataLayer || [];
+            window.dataLayer.push({ event: 'rfq_email_intent', form: form.id || 'mq-rfq-form', interest: interest || ctx.category });
+          }
+          if (successEl) successEl.style.display = 'block';
+          renderRfqFallbackBox(form, fullCopyText, waUrl, mailto);
         }
 
-        var success = document.getElementById(form.id === 'homeRfqForm' ? 'homeRfqSuccess' : (form.id === 'b2bInquiryForm' ? 'formSuccessMsg' : ''));
-        if (success) success.style.display = 'block';
-        renderRfqFallbackBox(form, fullCopyText, waUrl);
-        window.location.href = mailto;
+        if (typeof window.fetch !== 'function') {
+          handleFallback();
+          restoreSubmitButtons();
+          return;
+        }
+
+        var controller = typeof window.AbortController === 'function' ? new window.AbortController() : null;
+        var timer = controller ? setTimeout(function () { controller.abort(); }, 8000) : null;
+
+        window.fetch('/api/rfq', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload),
+          signal: controller ? controller.signal : undefined
+        }).then(function (resp) {
+          return resp.json().catch(function () { return {}; }).then(function (data) {
+            return { ok: resp.ok, status: resp.status, data: data };
+          });
+        }).then(function (res) {
+          if (res.ok && res.data && res.data.ok) {
+            var ticketId = res.data.ticketId || res.data.id || 'RFQ-RECEIVED';
+            if (typeof window.gtag === 'function') {
+              window.gtag('event', 'generate_lead', {
+                event_category: 'rfq',
+                event_label: form.id || 'mq-rfq-form',
+                value: 1
+              });
+            }
+            if (getConsent() === 'accepted') {
+              window.dataLayer = window.dataLayer || [];
+              window.dataLayer.push({ event: 'rfq_api_submitted', form: form.id || 'mq-rfq-form', ticketId: ticketId, interest: interest || ctx.category });
+            }
+            if (successEl) successEl.style.display = 'block';
+            renderRfqSuccessBox(form, ticketId, fullCopyText, waUrl);
+          } else {
+            handleFallback();
+          }
+        }).catch(function () {
+          handleFallback();
+        }).then(function () {
+          if (timer) clearTimeout(timer);
+          restoreSubmitButtons();
+        });
       });
     });
   }

@@ -367,7 +367,7 @@
             id: "CERT-PATENT-37",
             name: "National Intellectual Property Administration Patent Portfolio",
             count: "37 Patents",
-            flagships: ["ZL 2018 1 0495832.X (Solid Hydrogen Generation Material)", "ZL 2020 2 1589324.8 (Microporous Sintered Alloy Ball)"],
+            flagships: ["ZL 2023 1 0033992.7 (Solid-State Hydrogen-Loaded Material)", "ZL 2015 1 0456288.8 (Hydrogen-Generating Ceramic Ball)", "ZL 2022 1 0958043.5 (Microporous Antibacterial Functional Ceramic)"],
             verificationUrl: "https://www.emuqi.com/about-functional-ceramic-ball-water-media-manufacturer.html#patents"
           }
         ];

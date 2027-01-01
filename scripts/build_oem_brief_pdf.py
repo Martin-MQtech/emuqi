@@ -264,7 +264,7 @@ HTML_DOC = """<!DOCTYPE html>
       <li><strong>CERT-SGS-NSF42:</strong> SGS water-contact heavy-metal leaching report against US NSF/ANSI 42 extraction limits (Pb, Cd, As, Hg, Cr &lt; 0.001 ppm).</li>
       <li><strong>CERT-NINGBO-CUSTOMS:</strong> Ningbo Customs Technical Center acute skin irritation inspection (non-irritating mineral ceramic powder for topical/foot-spa media).</li>
       <li><strong>CERT-SAC-TC621:</strong> First-batch standing committee member of SAC/TC621 (National Standardization Technical Committee on Antimicrobial Surface Performance, China mirror to ISO/TC 330); Partner &amp; CEO Martin Chen serves on the committee.</li>
-      <li><strong>CERT-PATENT-37:</strong> 37 CNIPA patents including ZL 2023 1 0033992.7 (solid-state hydrogen-loaded material), ZL 2018 1 0495832.X, and ZL 2020 2 1589324.8, plus 29 enterprise standards.</li>
+      <li><strong>CERT-PATENT-37:</strong> 37 CNIPA patents including ZL 2023 1 0033992.7 (Solid-State Hydrogen-Loaded Material), ZL 2015 1 0456288.8 (Hydrogen-Generating Ceramic Ball), and ZL 2022 1 0958043.5 (Microporous Antibacterial Functional Ceramic), plus 29 enterprise standards.</li>
     </ul>
   </div>
   <div class="card">
