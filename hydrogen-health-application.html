@@ -187,26 +187,31 @@
 <style>
 .b2-hero {
   background: radial-gradient(circle at 75% 30%, rgba(30, 58, 102, 0.35) 0%, transparent 55%), linear-gradient(180deg, #07111f 0%, #0a1628 100%);
-  padding: 56px 24px 52px;
+  padding: 56px 0 44px;
   text-align: center;
   color: #fff;
 }
 .b2-hero-inner {
   max-width: 1180px;
   margin: 0 auto;
+  padding: 0 24px;
 }
 .b2-hero-family {
-  max-width: 1160px;
-  margin: 28px auto 26px;
-  border-radius: 18px;
+  width: 100%;
+  margin: 34px 0 26px;
+  border-radius: 0;
   overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  box-shadow: 0 28px 68px rgba(0, 0, 0, 0.48);
-  background: #0a1628;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.42);
+  background: #07111f;
 }
 .b2-hero-family img {
   width: 100%;
   height: auto;
+  max-height: 76vh;
+  object-fit: cover;
+  object-position: center 48%;
   display: block;
 }
 .b2-hero-kicker {
@@ -272,24 +277,24 @@
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 10px;
-  max-width: 960px;
+  gap: 8px;
+  max-width: 1320px;
   margin: 0 auto;
-  padding-top: 22px;
-  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  padding: 20px 20px 0;
 }
 .b2-anchor-pill {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  padding: 7px 14px;
+  gap: 5px;
+  padding: 6px 12px;
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.08);
   border: 1px solid rgba(255, 255, 255, 0.18);
   color: #e2e8f0;
-  font-size: 13px;
+  font-size: 12.5px;
   font-weight: 600;
   text-decoration: none;
+  white-space: nowrap;
   transition: background 0.15s ease;
 }
 .b2-anchor-pill:hover {
@@ -410,7 +415,7 @@
 }
 @media (max-width: 640px) {
   .b2-hero {
-    padding: 88px 18px 54px;
+    padding: 88px 0 42px;
   }
   .b2-grid-2,
   .b2-grid-4 {
@@ -516,20 +521,20 @@
         <a href="#quickRfq" class="b2-btn-primary">Request Paid Sample Kit &amp; Proposal</a>
         <a href="solid-state-hydrogen-vs-pem-electrolysis.html" class="b2-btn-secondary">Compare Solid-State vs. PEM →</a>
       </div>
-      <div class="b2-hero-family">
-        <img src="assets/images/applications-family-hero-en.webp?v=2" srcset="assets/images/applications-family-hero-en-w800.webp?v=2 800w, assets/images/applications-family-hero-en.webp?v=2 1344w" sizes="(max-width: 1200px) 100vw, 1160px" width="1344" height="756" alt="MUQI solid-state hydrogen wellness ecosystem family portrait V2 showcasing water bottles, Youth Cup with bubble window, hydrogen water pitcher, countertop generator, facial steamer, filter cartridges, mineral wands, pyramid bags, ceramic discs and rings, bath and foot soak kits, gold-foil bath bombs, herbal salt sachets, dual-chamber and contoured face masks, Gen 2 hydrogen soap, orange heat patch box, blue foot patch box, and eye, foot, and body patches" fetchpriority="high" decoding="async">
-      </div>
-      <nav class="b2-anchor-bar" aria-label="Application categories">
-        <a href="#app-bottle" class="b2-anchor-pill">01 Water Bottle</a>
-        <a href="#app-sachet" class="b2-anchor-pill">02 Alkaline Sachet</a>
-        <a href="#app-tablet" class="b2-anchor-pill">03 Ceramic Tablet</a>
-        <a href="#app-filter" class="b2-anchor-pill">04 Filter Cartridge</a>
-        <a href="#app-foot-bath" class="b2-anchor-pill">05 Bath &amp; Foot Soak</a>
-        <a href="#app-face-mask" class="b2-anchor-pill">06 Face Mask</a>
-        <a href="#app-soap" class="b2-anchor-pill">07 Hydrogen Soap</a>
-        <a href="#app-patches" class="b2-anchor-pill">08 Heat &amp; Foot Patches</a>
-      </nav>
     </div>
+    <div class="b2-hero-family">
+      <img src="assets/images/applications-family-hero-en.webp?v=2" srcset="assets/images/applications-family-hero-en-w800.webp?v=2 800w, assets/images/applications-family-hero-en.webp?v=2 1344w" sizes="100vw" width="1344" height="756" alt="MUQI solid-state hydrogen wellness ecosystem family portrait V2 showcasing water bottles, Youth Cup with bubble window, hydrogen water pitcher, countertop generator, facial steamer, filter cartridges, mineral wands, pyramid bags, ceramic discs and rings, bath and foot soak kits, gold-foil bath bombs, herbal salt sachets, dual-chamber and contoured face masks, Gen 2 hydrogen soap, orange heat patch box, blue foot patch box, and eye, foot, and body patches" fetchpriority="high" decoding="async">
+    </div>
+    <nav class="b2-anchor-bar" aria-label="Application categories">
+      <a href="#app-bottle" class="b2-anchor-pill">01 Water Bottle</a>
+      <a href="#app-sachet" class="b2-anchor-pill">02 Alkaline Sachet</a>
+      <a href="#app-tablet" class="b2-anchor-pill">03 Ceramic Tablet</a>
+      <a href="#app-filter" class="b2-anchor-pill">04 Filter Cartridge</a>
+      <a href="#app-foot-bath" class="b2-anchor-pill">05 Bath &amp; Foot Soak</a>
+      <a href="#app-face-mask" class="b2-anchor-pill">06 Face Mask</a>
+      <a href="#app-soap" class="b2-anchor-pill">07 Hydrogen Soap</a>
+      <a href="#app-patches" class="b2-anchor-pill">08 Heat &amp; Foot Patches</a>
+    </nav>
   </section>
 
   <!-- Intro -->
@@ -610,7 +615,7 @@
   <!-- 04 / Filter Cartridge -->
   <article id="app-filter" class="application-product">
     <div class="application-product-bg">
-      <img width="2122" height="1560" src="assets/images/filter-cartridge-2.webp" alt="Technical cutaway of MUQI inline hydrogen water filter cartridge showing ceramic membrane and water flow" loading="lazy" decoding="async">
+      <img width="1344" height="756" src="assets/images/filter-cartridge-v2-hero.webp?v=2" srcset="assets/images/filter-cartridge-v2-hero-w800.webp?v=2 800w, assets/images/filter-cartridge-v2-hero.webp?v=2 1344w" sizes="(max-width: 960px) 100vw, 55vw" alt="Five MUQI solid-state hydrogen water filter cartridge formats on dark slate: 20-inch charcoal sintered cartridge, 10-inch translucent mineral-ceramic cartridge, signature crimson red-core inline T33 HYDROGEN +H2 post-RO cartridge, horizontal T33 cutaway revealing dark-grey and bronze ceramic spheres with microbubbles, and white +H2 drop-in pitcher filter cartridge" loading="lazy" decoding="async">
     </div>
     <div class="application-product-panel" data-num="04">
       <div class="application-number">04 / Purify</div>
@@ -628,7 +633,7 @@
   <!-- 05 / Bath, Foot Soak & Spa -->
   <article id="app-foot-bath" class="application-product">
     <div class="application-product-bg">
-      <img width="1600" height="1067" src="assets/images/foot-bath-v2/four-collection-sachets-muqi.webp" srcset="assets/images/foot-bath-v2/four-collection-sachets-muqi-w800.webp 800w, assets/images/foot-bath-v2/four-collection-sachets-muqi.webp 1600w" sizes="(max-width: 960px) 100vw, 55vw" alt="Four MUQI hydrogen bath and spa sachet collections — Recover, Sleep, Calm, and Soothe — on travertine stone" loading="lazy" decoding="async">
+      <img width="1600" height="900" src="assets/images/foot-bath-v2/h2-foot-bath-box-hero-en.webp" srcset="assets/images/foot-bath-v2/h2-foot-bath-box-hero-en-w800.webp 800w, assets/images/foot-bath-v2/h2-foot-bath-box-hero-en.webp 1600w" sizes="(max-width: 960px) 100vw, 55vw" alt="Brushed silver MUQI Hydrogen Bath, Foot Soak and Spa retail box beside an effervescing solid-state hydrogen tablet releasing fine microbubbles" loading="lazy" decoding="async">
     </div>
     <div class="application-product-panel" data-num="05">
       <div class="application-number">05 / Care &amp; Spa</div>
@@ -647,7 +652,7 @@
   <!-- 06 / Hydrogen Face Mask -->
   <article id="app-face-mask" class="application-product">
     <div class="application-product-bg">
-      <img width="1344" height="756" src="assets/images/mask-v2/mask-hero-drenched-skin.webp" alt="Serum-drenched translucent solid-state hydrogen sheet mask glistening with microbubbles on skin" loading="lazy" decoding="async">
+      <img width="1344" height="756" src="assets/images/mask-v2/mask-dual-chamber-scurve-dark.webp" srcset="assets/images/mask-v2/mask-dual-chamber-scurve-dark-w800.webp 800w, assets/images/mask-v2/mask-dual-chamber-scurve-dark.webp 1344w" sizes="(max-width: 960px) 100vw, 55vw" alt="Dual-chamber +H2 hydrogen facial mask pouch featuring an authentic wavy S-curve frangible center burst seal separating bubbly liquid essence from the folded dry Tencel sheet, beside an unfolded wet face-shaped mask on backlit frosted glass" loading="lazy" decoding="async">
     </div>
     <div class="application-product-panel" data-num="06">
       <div class="application-number">06 / Skincare</div>
@@ -665,8 +670,8 @@
 
   <!-- 07 / Hydrogen Soap -->
   <article id="app-soap" class="application-product">
-    <div class="application-product-bg">
-      <img width="1600" height="802" src="assets/images/blog/covers/hydrogen-soap-w1600.webp" alt="Solid-state hydrogen soap bar producing dense lather foam on water contact" loading="lazy" decoding="async">
+    <div class="application-product-bg" style="background:#0e1013">
+      <img width="1400" height="1454" src="assets/images/soap-v2/soap-gen2-hero-en.webp" alt="MUQI Gen 2 solid-state Hydrogen Soap embossed bar with matte black retail box and dense H2-rich foam" style="object-fit:contain;background:#0e1013" loading="lazy" decoding="async">
     </div>
     <div class="application-product-panel" data-num="07">
       <div class="application-number">07 / Cleansing</div>
